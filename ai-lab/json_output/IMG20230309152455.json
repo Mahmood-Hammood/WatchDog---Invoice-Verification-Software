@@ -1,0 +1,23 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issue_date": "07.03.2023",
+  "total_amount": 7.9,
+  "currency": "EUR",
+  "payment_method": null,
+  "payment_date": null,
+  "departure_time": "11:45:25",
+  "departure_date": "07.03.2023",
+  "arrival_date": "07.03.2023",
+  "destination_city": null,
+  "issuer": "Aerobus",
+  "issuer_address": "Arriba no 2. Poligono Louzaneta, Calle Cotôn de",
+  "issuer_city": null,
+  "vat_id": null,
+  "train_details": null,
+  "flight_details": null,
+  "hotel_details": null,
+  "food_details": null,
+  "supermarket_details": null,
+  "parking_details": null,
+  "other_details": null
+}

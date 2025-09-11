@@ -1,0 +1,53 @@
+{
+  "receipt_type": "PARKING",
+  "issue_date": "2024-10-30",
+  "total_amount": 17.54,
+  "currency": "EUR",
+  "payment_method": "SEPA Lastschrift",
+  "vat_id": "DE813357346",
+  "invoice_number": "403003703103",
+  "customer_name": "Felix Consbruch",
+  "customer_address": {
+    "street": "Sonnenstr. 5A",
+    "postal_code": "83022",
+    "city": "Rosenheim",
+    "country": "Germany"
+  },
+  "issuer": {
+    "name": "HandyParken München",
+    "address": {
+      "street": "Emmy-Noether-Straße 2",
+      "postal_code": "80992",
+      "city": "München",
+      "country": "Germany"
+    },
+    "phone": "+49 89 2191-0",
+    "website": "www.handyparken-muenchen.de",
+    "tax_id": "DE1077000000034030",
+    "company_name": "Münchner Verkehrsgesellschaft mbH (MVG)"
+  },
+  "charges": [
+    {
+      "description": "Parkschein",
+      "parkschein_id": "HP-241029-1860-3307",
+      "start_time": "2024-10-29T09:21",
+      "end_time": "2024-10-29T17:19",
+      "amount": 11.0,
+      "tax_rate": 0,
+      "tax_amount": 0.0
+    },
+    {
+      "description": "Parkschein",
+      "parkschein_id": "HP-241029-7932-7692",
+      "start_time": "2024-10-29T17:43",
+      "end_time": "2024-10-29T20:20",
+      "amount": 6.54,
+      "tax_rate": 0,
+      "tax_amount": 0.0
+    }
+  ],
+  "train_details": null,
+  "flight_details": null,
+  "hotel_details": null,
+  "restaurant_details": null
+}

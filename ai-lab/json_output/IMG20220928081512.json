@@ -1,0 +1,38 @@
+{
+  "receipt_type": "SUPERMARKET",
+  "issue_date": "2022-09-27",
+  "payment_date": "2022-09-27",
+  "total_amount": 24.76,
+  "currency": "EUR",
+  "vat_id": "DE127644132",
+  "supplier": {
+    "name": "Autoteile Gastl e.K.",
+    "address": {
+      "street": "Marienplatz 10",
+      "postal_code": "85229",
+      "city": "Indersdorf",
+      "country": "Germany"
+    },
+    "phone": "08136/5100",
+    "tax_id": "DE127644132"
+  },
+  "items": [
+    {
+      "name": "Ad Blue",
+      "quantity": 1,
+      "unit_price": 20.81,
+      "net_amount": 20.81
+    }
+  ],
+  "taxes": [
+    {
+      "rate": 19,
+      "amount": 3.95
+    }
+  ],
+  "total_with_taxes": 24.76,
+  "customer": {
+    "name": null,
+    "address": null
+  }
+}

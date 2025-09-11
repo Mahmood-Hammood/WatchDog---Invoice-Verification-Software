@@ -1,0 +1,299 @@
+{
+  "type": "function",
+  "function": {
+    "name": "extract_invoice_data",
+    "description": "Extracts structured invoice data from image OCR",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "document_type": {
+          "type": "string",
+          "enum": ["HOTEL", "FLIGHT", "TAXI", "RESTAURANT", "SUPERMARKET", "TRAIN", "PARKING", "OTHER"]
+        },
+        "general_info": {
+          "type": "object",
+          "properties": {
+            "invoice_number": { "type": "string", "description": "Other name Folio number" },
+            "order_number": { "type": "string" },
+            "Place_of_issue": { "type": "string" },
+            "tax_number": { "type": "string" },
+            "ust_id_nr": { "type": "string", "description": "Ensure that ust_id_nr (VAT ID, CVR-Nr) is always placed under general_info and without spaces" },
+            "issue_date": { "type": "string", "description": "Date when the invoice was issued" },
+            "total_brutto_amount": { "type": "number" },
+            "currency": { "type": "string" },
+            "total_amount": { "type": "number" },
+            "total_vat": { "type": "number" },
+            "paid": { "type": "boolean" },
+            "payment_date": { "type": "string" },
+            "tse_transaction_number": { "type": "string", "description": "Transaktionsnummer, is not terminal number" },
+            "terminal_number": { "type": "string" },
+            "payment_method": { "type": "string" },
+            "card_last_digits": { "type": "string" },
+            "note": { "type": "string" }
+          }
+        },
+        "issuer_bank_details": {
+          "type": "object",
+          "properties": {
+            "bank_account_number": { "type": "string" },
+            "iban": { "type": "string" },
+            "swift_code": { "type": "string" }
+          }
+        },
+        "hotel_details": {
+          "type": "object",
+          "properties": {
+            "hotel_name": { "type": "string" },
+            "hotel_address": {
+              "type": "object",
+              "properties": {
+                "country": { "type": "string" },
+                "city": { "type": "string" },
+                "postal_code": { "type": "string" },
+                "street_name": { "type": "string" },
+                "street_number": { "type": "string" }
+              }
+            },
+            "guest_name": { "type": "string", "description": "without herr, Mr, Mss, Mrs, frau" },
+            "booking_number": { "type": "string" },
+            "check_in": { "type": "string" },
+            "check_out": { "type": "string" },
+            "charges": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "date": { "type": "string" },
+                  "description": { "type": "string" },
+                  "amount": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "flight_details": {
+          "type": "object",
+          "properties": {
+            "airline": { "type": "string" },
+            "airline_address": {
+              "type": "object",
+              "properties": {
+                "city": { "type": "string" },
+                "postal_code": { "type": "string" },
+                "street_name": { "type": "string" },
+                "street_number": { "type": "string" }
+              }
+            },
+            "passenger": { "type": "string" },
+            "ticket_number": { "type": "number", "description": "also written as Ticketnummer" },
+            "booking_reference": { "type": "string", "description": "also written as Buchungscode" },
+            "destination_city": { "type": "string", "description": "Example, Munich→Frankfurt→Berlin. Destination is Berlin" },
+            "flights": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "flight": { "type": "string" },
+                  "date": { "type": "string" },
+                  "from_city": { "type": "string" },
+                  "to_city": { "type": "string" },
+                  "amount": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "taxi_details": {
+          "type": "object",
+          "properties": {
+            "taxi_company": { "type": "string" },
+            "taxi_company_address": {
+              "type": "object",
+              "properties": {
+                "country": { "type": "string" },
+                "city": { "type": "string" },
+                "postal_code": { "type": "string" },
+                "street_name": { "type": "string" },
+                "street_number": { "type": "string" }
+              }
+            },
+            "passenger": { "type": "string" },
+            "pickup_location": { "type": "string" },
+            "dropoff_location": { "type": "string" },
+            "distance_km": { "type": "number" },
+            "city": { "type": "string", "description": "The last dropoff_location reached in the trip" },
+            "fare_items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": { "type": "string" },
+                  "amount": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "restaurant_details": {
+          "type": "object",
+          "properties": {
+            "restaurant_name": { "type": "string" },
+            "restaurant_address": {
+              "type": "object",
+              "properties": {
+                "country": { "type": "string" },
+                "city": { "type": "string" },
+                "postal_code": { "type": "string" },
+                "street_name": { "type": "string" },
+                "street_number": { "type": "string" }
+              }
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "quantity": { "type": "number" },
+                  "unit_price": { "type": "number" },
+                  "total": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "supermarket_details": {
+          "type": "object",
+          "properties": {
+            "store_name": { "type": "string" },
+            "store_address": {
+              "type": "object",
+              "properties": {
+                "country": { "type": "string" },
+                "city": { "type": "string" },
+                "postal_code": { "type": "string" },
+                "street_name": { "type": "string" },
+                "street_number": { "type": "string" }
+              }
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "quantity": { "type": "number" },
+                  "unit_price": { "type": "number" },
+                  "total": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "train_details": {
+          "type": "object",
+          "properties": {
+            "train_company": { "type": "string" },
+            "train_company_address": {
+              "type": "object",
+              "properties": {
+                "city": { "type": "string", "description": "Location of the train company on the invoice" },
+                "postal_code": { "type": "string", "description": "Postal code of the train company on the invoice" },
+                "street_name": { "type": "string", "description": "Street's name of the train company" },
+                "street_number": { "type": "string", "description": "Street's number of the train company" }
+              }
+            },
+            "passenger": { "type": "string" },
+            "ticket_number": { "type": "string" },
+            "source_city": { "type": "string" },
+            "destination_city": { "type": "string", "description": "The last city (to_city) reached in multi-leg trips" },
+            "trip": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "from_city": { "type": "string" },
+                "to_city": { "type": "string" },
+                "departure_time": { "type": "string" },
+                "total": { "type": "number" },
+                "partner_shares": { "type": "string" }
+              }
+            }
+          }
+        },
+          "parking_details": {
+              "type": "object",
+              "properties": {
+                "entry_time": {"type": "string"},
+                "exit_time": {"type": "string"},
+                "duration": { "type": "string" },
+                "amount": { "type": "number" },
+                "currency": { "type": "string" },
+                "plate_number": { "type": "string" },
+                "parking_adress": {
+                  "type": "object",
+                  "properties": {
+                    "city": { "type": "string" },
+                    "postal_code": { "type": "string" },
+                    "street_name": { "type": "string" },
+                    "street_number": { "type": "string" }
+                  }
+                }
+              },
+              "required": ["entry_time", "exit_time", "amount"]
+            },
+        "other_document_type": {
+          "type": "object",
+          "properties": {
+            "description": { "type": "string" },
+            "category": { "type": "string" },
+            "city": { "type": "string" },
+            "postal_code": { "type": "string" },
+            "street_name": { "type": "string" },
+            "street_number": { "type": "string" },
+            "buyer": {
+              "type": "string",
+              "description": "buyer, passenger, guest name and other"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "quantity": { "type": "number" },
+                  "duration": { "type": "string" },
+                  "unit_price": { "type": "number" },
+                  "total": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "identifiers": {
+          "type": "object",
+          "properties": {
+            "passport_number": { "type": "string" },
+            "personal_id_number": { "type": "string" },
+            "buyer_company_name": {
+              "type": "string",
+              "description": "Name of the buyer's company. For example, if 'Conovum AG' appears with an address like 'Nymphenburgerstr. 13', it refers to the employeer, not the seller."
+            },
+            "issuer_email": { "type": "string" },
+            "issuer_phone": { "type": "string" },
+            "document_hash": { "type": "string" },
+            "barcode_data": { "type": "string" }
+          }
+        },
+        "confidence_notes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": [
+        "document_type",
+        "general_info"
+      ]
+}
+  
+  }
+}

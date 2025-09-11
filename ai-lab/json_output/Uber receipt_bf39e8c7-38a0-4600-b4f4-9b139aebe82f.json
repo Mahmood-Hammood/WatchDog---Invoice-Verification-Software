@@ -1,0 +1,20 @@
+{
+  "receipt_type": "TAXI",
+  "issue_date": "2025-01-14",
+  "payment_details": {
+    "payment_method": "VISA",
+    "card_last_digits": "6593"
+  },
+  "total_amount": 14.74,
+  "currency": "EUR",
+  "tax_id": null,
+  "vat_id": null,
+  "trip_details": {
+    "pickup_address": "6th St, Minneapolis, MN 55402, US",
+    "dropoff_address": "Park Place Blvd, Minneapolis, MN 55416, US",
+    "distance_km": 7.78,
+    "duration_min": 101,
+    "departure_time": "2025-01-14T19:31",
+    "arrival_time": "2025-01-14T19:41"
+  }
+}

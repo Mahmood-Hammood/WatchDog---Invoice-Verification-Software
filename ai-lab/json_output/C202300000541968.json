@@ -1,0 +1,60 @@
+{
+  "receipt_type": "FLIGHT",
+  "issuer_name": "Vueling Airlines SA",
+  "issuer_address": "Viladecans Business Park, Edif. Brasil, Carrer de Catalunya, 83, 08840 Viladecans (Barcelona), Spain",
+  "issuer_city": "Viladecans",
+  "issuer_vat_id": "DE272462476",
+  "issue_date": "05.09.2023",
+  "passenger_name": "Maximilian Klassen",
+  "passenger_address": {
+    "street": "Nymphenburger Str. 13",
+    "city": "Munchen",
+    "postal_code": "80335",
+    "phone": "17614985809"
+  },
+  "reservation_code": "CG8IXZ",
+  "ticket_number": "TKTTIEMD",
+  "departure_date": "27.09.2023",
+  "arrival_date": "28.09.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "departure_city": "MUC",
+        "destination_city": "BCN",
+        "departure_date": "27.09.2023",
+        "amount": "57.63",
+        "currency": "EUR"
+      },
+      {
+        "departure_city": "BCN",
+        "destination_city": "MUC",
+        "departure_date": "28.09.2023",
+        "amount": "165.57",
+        "currency": "EUR"
+      }
+    ],
+    "airport_fees": {
+      "amount": "62.78",
+      "currency": "EUR"
+    }
+  },
+  "totals": {
+    "tariff": "223.20",
+    "fees": "62.78",
+    "taxes": "0.00",
+    "vat": "0.00",
+    "gross": "285.98",
+    "currency": "EUR"
+  },
+  "transaction_dates": [
+    {
+      "transaction_date": "04.09.2023"
+    }
+  ],
+  "carriers_found": [
+    "Vueling Airlines"
+  ],
+  "validating_carrier": "Vueling Airlines",
+  "marketing_carrier": "Vueling Airlines",
+  "operating_carrier": "Vueling Airlines"
+}

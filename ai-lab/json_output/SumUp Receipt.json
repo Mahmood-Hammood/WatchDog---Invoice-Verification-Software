@@ -1,0 +1,39 @@
+{
+  "receipt_type": "OTHER",
+  "issue_date": "07.11.2024",
+  "transaction_dates": [
+    "06.11.2024"
+  ],
+  "total_amount": 98.0,
+  "totals": {
+    "net": 82.35,
+    "vat": 15.65,
+    "gross": 98.0
+  },
+  "seller": {
+    "name": "sumupo",
+    "address": "Sommerstr. 7, 85253 Erdweg, Deutschland",
+    "tax_id": "DE273698243"
+  },
+  "buyer": {},
+  "payment_details": {
+    "payment_method": "card",
+    "transaction_number": "TFR4HZMUNM"
+  },
+  "description": "Transfer- Und Limousinenservice",
+  "items": [
+    {
+      "description": "Individueller Betrag",
+      "quantity": 1,
+      "unit_price": 98.0,
+      "net": 82.35,
+      "vat": 15.65,
+      "gross": 98.0
+    }
+  ],
+  "additional_info": {
+    "customer_number": "MDDLYPTA",
+    "belegnummer": "1668",
+    "transaction_id": "e73666c3-435a-4999-b872-14fc13c47b60"
+  }
+}

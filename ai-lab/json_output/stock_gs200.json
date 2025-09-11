@@ -1,0 +1,22 @@
+{
+  "receipt_type": "OTHER",
+  "date": null,
+  "total_amount": null,
+  "currency": null,
+  "issuer_name": null,
+  "issuer_address": null,
+  "issuer_country": null,
+  "costumer_name": null,
+  "costumer_address": null,
+  "costumer_country": null,
+  "items": [],
+  "payment_method": null,
+  "payment_date": null,
+  "last_four_digits": null,
+  "vat_id": null,
+  "tax_id": null,
+  "place_of_issue": null,
+  "service_dates": [],
+  "trip_details": {},
+  "additional_info": {}
+}

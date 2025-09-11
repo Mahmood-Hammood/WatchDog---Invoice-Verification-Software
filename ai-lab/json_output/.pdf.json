@@ -1,0 +1,20 @@
+{
+  "receipt_type": "OTHER",
+  "issuer_name": null,
+  "issuer_address": null,
+  "issuer_city": null,
+  "issue_date": null,
+  "vat_id": null,
+  "items": [],
+  "totals": {
+    "net": null,
+    "vat": null,
+    "gross": null,
+    "total_amount": null
+  },
+  "transaction_dates": [],
+  "payment_details": {
+    "payment_method": null,
+    "payment_date": null
+  }
+}

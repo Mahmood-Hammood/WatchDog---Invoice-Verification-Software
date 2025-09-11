@@ -1,0 +1,46 @@
+streamlit
+openai
+requests
+pillow
+pdfplumber
+python-dotenv
+notebook
+
+opencv-python==4.8.1.78
+matplotlib
+numpy
+pandas
+sqlalchemy
+python-doctr
+pydantic
+torch==2.1.0
+
+
+
+
+# LangChain core + providers
+langchain
+langchain-core
+langchain-openai
+langchain_openai
+langchain-community
+langchain_text_splitters
+#langchain-experimental
+langchain_experimental
+
+
+# File parsing / unstructured inputs
+# unstructured
+# unstructured[all-docs]
+
+# To use official EU VAT validation
+zeep
+
+# PDF & document handling
+pikepdf                # Needed by unstructured for some PDFs
+
+# DB connection
+psycopg2-binary        # For PostgreSQL
+pgvector
+# NLP tools (like NER, POS tagging)
+johnsnowlabs           # Requires license key for Spark NLP

@@ -1,0 +1,113 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "name": "citadines APART'HOTEL",
+    "address": {
+      "street": "8 boulevard de Neuilly",
+      "city": "Courbevoie",
+      "postal_code": "92400",
+      "country": "France",
+      "phone": "+33 (0)1 58 13 57 57",
+      "email": "ladefense@citadines.com",
+      "website": "https://www.discoverasr.com"
+    },
+    "vat_id": "FR56321263659",
+    "reservation_number": "15228266",
+    "guest_name": "Mr Maximilian Klassen",
+    "check_in": "2025-01-22",
+    "check_out": "2025-01-25",
+    "city": "Paris",
+    "country": "France"
+  },
+  "client": {
+    "name": "Mr Maximilian Klassen",
+    "address": {
+      "street": "Nymphenburger Str. 13",
+      "city": "Munich",
+      "postal_code": "80335",
+      "country": "Germany"
+    },
+    "company": "conovum AG"
+  },
+  "charges": [
+    {
+      "date": "2025-01-22",
+      "description": "Studio Deluxe with Balcony",
+      "quantity": 1,
+      "unit_price": 0,
+      "total_ht": 0,
+      "total_ttc": 0
+    },
+    {
+      "date": "2025-01-22",
+      "description": "Paris Taxe additionnelle",
+      "quantity": 1,
+      "unit_price": 0.25,
+      "total_ht": 0.25,
+      "total_ttc": 0.25
+    },
+    {
+      "date": "2025-01-22",
+      "description": "Paris Taxe de séjour",
+      "quantity": 1,
+      "unit_price": 2.5,
+      "total_ht": 2.5,
+      "total_ttc": 2.5
+    },
+    {
+      "date": "2025-01-22",
+      "description": "Paris Taxe régionale",
+      "quantity": 1,
+      "unit_price": 5.38,
+      "total_ht": 5.38,
+      "total_ttc": 5.38
+    },
+    {
+      "date": "2025-01-23",
+      "description": "Breakfast France",
+      "quantity": 1,
+      "unit_price": 15.45,
+      "total_ht": 15.45,
+      "total_ttc": 17.0
+    },
+    {
+      "date": "2025-01-23",
+      "description": "Paris Taxe additionnelle",
+      "quantity": 1,
+      "unit_price": 0.25,
+      "total_ht": 0.25,
+      "total_ttc": 0.25
+    },
+    {
+      "date": "2025-01-23",
+      "description": "Paris Taxe de séjour",
+      "quantity": 1,
+      "unit_price": 2.5,
+      "total_ht": 2.5,
+      "total_ttc": 2.5
+    },
+    {
+      "date": "2025-01-23",
+      "description": "Paris Taxe régionale",
+      "quantity": 1,
+      "unit_price": 5.38,
+      "total_ht": 5.38,
+      "total_ttc": 5.38
+    },
+    {
+      "date": "2025-01-24",
+      "description": "Breakfast France",
+      "quantity": 1,
+      "unit_price": 15.45,
+      "total_ht": 15.45,
+      "total_ttc": 17.0
+    }
+  ],
+  "total_amount": 34.0,
+  "payment_method": "VISAJEU",
+  "payment_reference": {
+    "card_number": "#77920"
+  },
+  "issue_date": "2025-01-25",
+  "payment_date": "2025-02-24"
+}

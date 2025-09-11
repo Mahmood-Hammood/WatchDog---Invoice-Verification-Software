@@ -1,0 +1,30 @@
+{
+  "receipt_type": "CLOTHING",
+  "invoice_number": "34108072",
+  "issue_date": "2014-10-05",
+  "total_amount": 181.5,
+  "currency": "USD",
+  "seller": {
+    "name": "Arnold, Watson and Taylor",
+    "address": "251 Karen Extensions Apt. 871, 95024 Kirby Pike, Danielstad, MN 83642",
+    "tax_id": "920-98-0924"
+  },
+  "buyer": {
+    "name": "Mcclure-Thompson",
+    "address": "East Hannahfurt, AL 71725",
+    "tax_id": "922-85-6809"
+  },
+  "items": [
+    {
+      "description": "Blue Ombre Overlay Halter Maxi Dress Sz Medium",
+      "quantity": 3,
+      "unit": "each",
+      "net_price": 55.0,
+      "net_worth": 165.0,
+      "vat_percentage": 10,
+      "vat_amount": 16.5,
+      "gross_worth": 181.5
+    }
+  ],
+  "vat_id": "US920-98-0924"
+}

@@ -1,0 +1,82 @@
+{
+  "invoice_no": "94223548",
+  "issue_date": "2012-11-19",
+  "seller": {
+    "name": "Mitchell, Acevedo and Wright",
+    "address": "1578 Jennifer Cape Suite 632, Duranborough, SD 85318",
+    "tax_id": "917-85-6258",
+    "iban": "GB25RZXN80451196219485"
+  },
+  "client": {
+    "name": "Brock-Walker",
+    "address": "040 Gregory Freeway Suite 126, Lake Jonathonfurt, CO 77182",
+    "tax_id": "987-96-1917"
+  },
+  "items": [
+    {
+      "description": "Lenovo C20-00 all in one desktop computer with Wireless Mouse",
+      "quantity": 2,
+      "unit_price": 277.64,
+      "net_worth": 555.28,
+      "vat_percentage": 10,
+      "gross_worth": 610.81
+    },
+    {
+      "description": "Dell Optiplex Desktop Computer with Dual 19\" LCD Monitors, Windows 10 Pro",
+      "quantity": 2,
+      "unit_price": 149.95,
+      "net_worth": 299.9,
+      "vat_percentage": 10,
+      "gross_worth": 329.89
+    },
+    {
+      "description": "FAST Dell Windows 10 Desktop Computer Core 2 Duo 4GB RAM, 250GB, DVD, WiFi, 22\" LCD",
+      "quantity": 4,
+      "unit_price": 169.95,
+      "net_worth": 679.8,
+      "vat_percentage": 10,
+      "gross_worth": 747.78
+    },
+    {
+      "description": "Fast HP Desktop PC Computer Dual Core 3.0GHz, 8GB, 2TB, Windows 10 Pro, WiFi monitor",
+      "quantity": 4,
+      "unit_price": 201.99,
+      "net_worth": 807.96,
+      "vat_percentage": 10,
+      "gross_worth": 888.76
+    },
+    {
+      "description": "Custom Build Dell Desktop Computer i5, 16GB, 1TB SSD, HDMI, Windows 10 PC, WiFi",
+      "quantity": 3,
+      "unit_price": 99.0,
+      "net_worth": 297.0,
+      "vat_percentage": 10,
+      "gross_worth": 326.7
+    },
+    {
+      "description": "Dell Desktop Computer Intel Core i5, Windows 10 Pro 64, 250GB, 3.1GHz, 4GB RAM",
+      "quantity": 4,
+      "unit_price": 240.24,
+      "net_worth": 960.96,
+      "vat_percentage": 10,
+      "gross_worth": 1057.06
+    },
+    {
+      "description": "HP Elite 8100 Desktop Computer Package Intel Core i5, 3.2GHz, 8GB RAM, 500GB H",
+      "quantity": 2,
+      "unit_price": 209.0,
+      "net_worth": 418.0,
+      "vat_percentage": 10,
+      "gross_worth": 459.8
+    }
+  ],
+  "summary": {
+    "vat_percentage": 10,
+    "net_worth": 4018.9,
+    "vat": 401.89,
+    "gross_worth": 4420.79
+  },
+  "total_amount": 4420.79,
+  "currency": "USD",
+  "receipt_type": "OTHER"
+}

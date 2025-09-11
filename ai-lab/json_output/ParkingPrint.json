@@ -1,0 +1,29 @@
+{
+  "receipt_type": "PARKING",
+  "issuer_name": "Flughafen München GmbH",
+  "issuer_address": "Nordallee 25, 85356 München-Flughafen, Deutschland",
+  "issuer_city": "München-Flughafen",
+  "vat_id": "DE129352365",
+  "issue_date": "2024-11-03",
+  "customer_name": "Felix Consbruch",
+  "customer_address": "Nymphenburger str 13, 80335 München, Deutschland",
+  "booking_number": "M1998426",
+  "invoice_number": "PA-11620943",
+  "parking_details": {
+    "product": "Economy Parken Nord P51 Parkhaus",
+    "start_time": "2024-11-03T13:00",
+    "end_time": "2024-11-06T22:00",
+    "total_duration": "3 days 9 hours"
+  },
+  "amounts": {
+    "net_total": 50.42,
+    "tax_amount": 9.58,
+    "tax_rate": "19%",
+    "gross_total": 60.0
+  },
+  "contact_details": {
+    "phone": "+49 89 975 222",
+    "email": "kontakt.parken@munich-airport.de",
+    "website": "www.munich-airport.de"
+  }
+}

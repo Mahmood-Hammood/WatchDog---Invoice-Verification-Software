@@ -1,0 +1,37 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "Uber",
+  "issue_date": "22.01.2025",
+  "issuer_city": "Paris",
+  "transport_details": {
+    "driver_name": "Yannick",
+    "service_type": "UberX",
+    "distance_km": 9.34,
+    "duration": "40 min",
+    "pickup_location": "Place du 11 Novembre 1918 & Place Madeleine Braun, 75010 Paris",
+    "dropoff_location": "Les Saisons, 1-8 Bd de Neuilly, 92400 Courbevoie, Frankreich",
+    "start_time": "21:05",
+    "end_time": "21:45"
+  },
+  "payment_details": [
+    {
+      "payment_method": "VISA Trade Republic ...6593",
+      "amount": 21.95,
+      "payment_date": "22.01.2025 21:45"
+    },
+    {
+      "payment_method": "VISA Trade Republic ...6593",
+      "amount": 2.0,
+      "payment_date": "22.01.2025 21:58"
+    }
+  ],
+  "totals": {
+    "subtotal": 21.95,
+    "tip": 2.0,
+    "total_amount": 23.95
+  },
+  "transaction_dates": [
+    "22.01.2025 21:45",
+    "22.01.2025 21:58"
+  ]
+}

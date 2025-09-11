@@ -1,0 +1,72 @@
+{
+  "receipt_type": "CAR",
+  "issue_date": "30.10.2024",
+  "total_amount": 12.54,
+  "currency": "EUR",
+  "items": [
+    {
+      "description": "Position 1",
+      "quantity": 1,
+      "unit_price": 11.0,
+      "total_price": 11.0,
+      "vat_rate": 0,
+      "vat_amount": 0.0
+    },
+    {
+      "description": "Position 2",
+      "quantity": 1,
+      "unit_price": 6.54,
+      "total_price": 6.54,
+      "vat_rate": 0,
+      "vat_amount": 0.0
+    }
+  ],
+  "charges": [
+    {
+      "description": "Mehrwertsteuer",
+      "amount": 0.0,
+      "vat_rate": 0
+    }
+  ],
+  "seller": {
+    "name": "Munchner Verkehrsgesellschaft mbH (MVG)",
+    "address": {
+      "street": "Westenriederstr. ggu. 43",
+      "postal_code": "80287",
+      "city": "Munchen",
+      "country": "Germany"
+    },
+    "tax_id": "DE813357346"
+  },
+  "buyer": {
+    "name": "Felix Consbruch",
+    "address": {
+      "street": "Sonnenstr. 5A",
+      "postal_code": "83022",
+      "city": "Rosenheim",
+      "country": "Germany"
+    }
+  },
+  "transaction_dates": [
+    "29.10.2024 09:21",
+    "29.10.2024 17:43"
+  ],
+  "payment_method": "SEPA-Lastschriftverfahren",
+  "payment_details": {
+    "payment_date": "30.10.2024"
+  },
+  "additional_info": {
+    "parkschein_ids": [
+      "HP-241029-1860-3307",
+      "HP-241029-7932-7692"
+    ],
+    "vehicle_registration": "RO-X 640",
+    "automats": [
+      3844,
+      4570
+    ],
+    "total_net": 12.54,
+    "total_vat": 0.0,
+    "total_gross": 12.54
+  }
+}

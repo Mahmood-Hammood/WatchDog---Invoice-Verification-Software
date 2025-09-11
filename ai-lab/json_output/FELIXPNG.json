@@ -1,0 +1,43 @@
+{
+  "receipt_type": "OTHER",
+  "issue_date": null,
+  "total_amount": null,
+  "currency": null,
+  "payment_method": null,
+  "payment_date": null,
+  "vat_id": null,
+  "issuer_name": null,
+  "issuer_address": null,
+  "issuer_city": null,
+  "target_city": null,
+  "departure_date": null,
+  "arrival_date": null,
+  "hotel_details": {
+    "guest_name": null,
+    "check_in": null,
+    "check_out": null,
+    "room_type": null,
+    "total_amount": null
+  },
+  "train_details": {
+    "trips": []
+  },
+  "flight_details": {
+    "flights": []
+  },
+  "taxi_details": {
+    "pickup_time": null,
+    "dropoff_time": null,
+    "distance_km": null,
+    "total_amount": null
+  },
+  "restaurant_details": {
+    "items": [],
+    "total_amount": null
+  },
+  "supermarket_details": {
+    "store_name": null,
+    "items": [],
+    "total_amount": null
+  }
+}

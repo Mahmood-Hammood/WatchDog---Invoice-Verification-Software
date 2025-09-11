@@ -1,0 +1,36 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issuer_name": "Comercia Global Payments",
+  "issuer_city": "Tornada",
+  "issue_date": "27.09.2023",
+  "payment_details": {
+    "payment_method": "Visa Credit",
+    "card_last_four_digits": "1022",
+    "authorization_code": "773307",
+    "transaction_id": "156280",
+    "terminal_id": "00300269"
+  },
+  "transport_details": {
+    "service_type": "Bus",
+    "ticket_number": "3725311",
+    "route": "Anada i Tornada / Ida Y Vuelta / Return",
+    "departure_date": "27.09.2023",
+    "departure_time": "20:21:40",
+    "bus_number": "6114",
+    "price": {
+      "amount": 11.65,
+      "currency": "EUR",
+      "vat_included": true
+    }
+  },
+  "totals": {
+    "total_amount": 11.65,
+    "currency": "EUR"
+  },
+  "duplicates": {
+    "ticket_number": [
+      "3725311",
+      "3725311"
+    ]
+  }
+}

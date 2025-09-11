@@ -1,0 +1,14 @@
+{
+  "receipt_type": "PARKING",
+  "issue_date": "16.02.2023",
+  "payment_date": "16.02.2023",
+  "total_amount": 2.0,
+  "currency": "EUR",
+  "issuer_address": "Europa-Allee 46",
+  "issuer_city": "Europa-Allee",
+  "receipt_number": "1271",
+  "start_time": "18:16",
+  "end_time": "18:46",
+  "duration_minutes": 30,
+  "amount_paid": 2.0
+}

@@ -1,0 +1,50 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "21.05.2025",
+  "hotel_details": {
+    "name": "Maritim Hotel Ingolstadt",
+    "address": "Schloßstraße 24, 85049 Ingolstadt",
+    "phone": "0049 841 88178 220",
+    "fax": "0049 841 88178 555",
+    "email": "info.ING@maritim.de",
+    "website": "www.maritim.de",
+    "vat_id": "DE811272180"
+  },
+  "guest_name": "Felix Consbruch",
+  "check_in": "19.05.2025",
+  "check_out": "21.05.2025",
+  "total_amount": 282.0,
+  "currency": "EUR",
+  "charges": [
+    {
+      "date": "19.05.2025",
+      "description": "Arrangement",
+      "amount": 141.0,
+      "type": "debit"
+    },
+    {
+      "date": "19.05.2025",
+      "description": "Mastercard online",
+      "amount": 282.0,
+      "type": "credit"
+    },
+    {
+      "date": "20.05.2025",
+      "description": "Arrangement",
+      "amount": 141.0,
+      "type": "debit"
+    }
+  ],
+  "tax_details": {
+    "19_percent": {
+      "amount": 21.0,
+      "net": 17.65,
+      "tax": 3.35
+    },
+    "7_percent": {
+      "amount": 261.0,
+      "net": 243.93,
+      "tax": 17.07
+    }
+  }
+}

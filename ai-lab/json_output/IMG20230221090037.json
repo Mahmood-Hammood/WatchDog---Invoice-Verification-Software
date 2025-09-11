@@ -1,0 +1,37 @@
+{
+  "receipt_type": "RESTAURANT",
+  "provider": {
+    "name": "AQUAMARINA",
+    "address": "Pappenheimerstr 3, 80335 Munchen, Germany",
+    "phone": "+49 89 55079990",
+    "vat_id": null
+  },
+  "receipt_number": "042121",
+  "issue_date": "2023-02-20",
+  "total_amount": 33.0,
+  "currency": "EUR",
+  "items": [
+    {
+      "name": "Essen",
+      "quantity": 3,
+      "unit_price": 11.0,
+      "total_price": 33.0
+    }
+  ],
+  "taxes": [
+    {
+      "name": "MWST 7%",
+      "amount": 2.16
+    }
+  ],
+  "payment_method": "Bar",
+  "employee_name": null,
+  "guest_name": null,
+  "passenger_name": null,
+  "departure_time": null,
+  "destination_city": null,
+  "additional_info": {
+    "check_in": null,
+    "check_out": null
+  }
+}

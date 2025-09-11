@@ -1,0 +1,70 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "hotel_name": "PESTANA ARENA BARCELONA BOUTIQUE HOTEL",
+    "address": "C/ Consell de Cent, 51-53, 08014 Barcelona, Spain",
+    "check_in": "2023-07-03",
+    "check_out": "2023-09-03",
+    "country": "Spain",
+    "phone": "+34 932 893 921",
+    "email": "esbaceoma@pestana.com"
+  },
+  "guest_name": "Klassen, Maximilian",
+  "passport_number": "LF72C1TLM",
+  "vat_id": "DE272462476",
+  "total_amount": 280.8,
+  "currency": "EUR",
+  "issue_date": "2023-03-09",
+  "payment_date": "2023-03-09",
+  "items": [
+    {
+      "description": "Alojamiento",
+      "amount": 144.0
+    },
+    {
+      "description": "Alojamiento Descuento miembro PGC",
+      "amount": -14.4
+    },
+    {
+      "description": "Touristic Tax",
+      "amount": 1.93
+    },
+    {
+      "description": "Touristic Tax",
+      "amount": 1.87
+    },
+    {
+      "description": "Desayuno",
+      "amount": 14.0
+    },
+    {
+      "description": "Alojamiento",
+      "amount": 144.0
+    },
+    {
+      "description": "Alojamiento Descuento miembro PGC",
+      "amount": -14.4
+    },
+    {
+      "description": "Touristic Tax",
+      "amount": 1.93
+    },
+    {
+      "description": "Touristic Tax",
+      "amount": 1.87
+    }
+  ],
+  "total_amount_items": 280.8,
+  "tax_details": {
+    "vat_description": "IVA Reducido",
+    "net_amount": 255.27,
+    "tax_amount": 25.53
+  },
+  "issuer": {
+    "name": "Pestana Arena Barcelona",
+    "address": "C/ Consell de Cent, 51-53, 08014 Barcelona, Spain",
+    "phone": "+34 932 893 921",
+    "email": "esbaceoma@pestana.com",
+    "tax_id": "A83992404"
+  }
+}

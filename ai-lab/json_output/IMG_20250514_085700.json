@@ -1,0 +1,48 @@
+{
+  "receipt_type": "FOOD",
+  "issue_date": "2025-05-13",
+  "total_amount": 42.0,
+  "currency": "EUR",
+  "items": [
+    {
+      "name": "Mass Edelstoff",
+      "quantity": 2,
+      "unit_price": 8.6,
+      "total_price": 17.2
+    },
+    {
+      "name": "Mass Radler",
+      "quantity": 2,
+      "unit_price": 8.6,
+      "total_price": 17.2
+    },
+    {
+      "name": "Zitronenlimo",
+      "quantity": 1,
+      "unit_price": 3.0,
+      "total_price": 3.0
+    },
+    {
+      "name": "Rhabarberschorle",
+      "quantity": 1,
+      "unit_price": 3.9,
+      "total_price": 3.9
+    }
+  ],
+  "tax_details": {
+    "net_amount": 35.29,
+    "vat_amount": 6.71,
+    "vat_rate": 19
+  },
+  "payment_details": {
+    "method": "Visa Debit",
+    "payment_date": "2025-05-13"
+  },
+  "issuer": {
+    "name": "Augustiner Keller",
+    "address": "Arnulfstrabe 52, 80335 Munchen",
+    "phone": "+491(0)89 594393",
+    "website": "www.augustinerkeller.de",
+    "vat_id": "DE223977082"
+  }
+}

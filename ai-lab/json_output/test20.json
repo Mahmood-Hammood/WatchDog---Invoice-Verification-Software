@@ -1,0 +1,51 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "2023-06-05",
+  "departure_date": "2023-06-22",
+  "arrival_date": "2023-06-22",
+  "train_details": {
+    "trips": [
+      {
+        "origin_city": "Frankfurt(Main)Hbf",
+        "destination_city": "Munchen Hbf",
+        "departure_time": "2023-06-22T08:53",
+        "arrival_time": "2023-06-22T12:42",
+        "train_number": "ICE 527",
+        "platform": "7",
+        "coach": null,
+        "seat": null,
+        "ticket_number": "LMXH2U"
+      },
+      {
+        "origin_city": "Munchen Hbf",
+        "destination_city": "Dachau Bahnhof",
+        "departure_time": "2023-06-22T13:10",
+        "arrival_time": "2023-06-22T13:31",
+        "train_number": null,
+        "platform": null,
+        "coach": null,
+        "seat": null,
+        "ticket_number": null
+      },
+      {
+        "origin_city": "Dachau Bahnhof",
+        "destination_city": "Markt Indersdorf",
+        "departure_time": "2023-06-22T13:34",
+        "arrival_time": "2023-06-22T13:52",
+        "train_number": null,
+        "platform": null,
+        "coach": null,
+        "seat": null,
+        "ticket_number": null
+      }
+    ]
+  },
+  "total_amount": 29.9,
+  "currency": "EUR",
+  "payment_method": "Kreditkarte",
+  "card_last_four digits": "7775",
+  "payer_name": "Herr Maximilian KlaBen",
+  "issuer": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "vat_id": "DE29900160002"
+}

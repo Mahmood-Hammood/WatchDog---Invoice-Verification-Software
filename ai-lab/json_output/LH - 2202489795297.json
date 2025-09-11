@@ -1,0 +1,89 @@
+{
+  "receipt_type": "FLIGHT",
+  "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+  "ticket_number": "2202489795297",
+  "booking_reference": "KHX6M6",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "flight_number": "LH1810",
+        "departure_time": "07.03.2023 09:00",
+        "from": "Munich/MUC",
+        "to": "Barcelona/BCN",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "not_valid_before": "07.03.2023",
+        "not_valid_after": "07.03.2023",
+        "baggage_allowance": null,
+        "operated_by": null
+      },
+      {
+        "flight_number": "LH1809",
+        "departure_time": "09.03.2023 09:10",
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC",
+        "status": "Confirmed",
+        "class": "S",
+        "fare_basis": "SEULGTX2/DXEU",
+        "not_valid_before": "09.03.2023",
+        "not_valid_after": "09.03.2023",
+        "baggage_allowance": null,
+        "operated_by": null
+      }
+    ]
+  },
+  "issue_date": "10.02.2023",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln, Germany",
+  "issuer_city": "Köln",
+  "payment_details": {
+    "currency": "EUR",
+    "net_amount": 212.78,
+    "gross_amount": 212.78,
+    "fare": 107.0,
+    "national_international_charge": 43.0,
+    "airline_service_fees": 9.1,
+    "taxes_and_fees": [
+      {
+        "type": "DE",
+        "amount": 9.1
+      },
+      {
+        "type": "OY",
+        "amount": 12.73
+      },
+      {
+        "type": "RA",
+        "amount": 23.53
+      },
+      {
+        "type": "JD",
+        "amount": 13.52
+      },
+      {
+        "type": "OG",
+        "amount": 0.63
+      },
+      {
+        "type": "QV",
+        "amount": 3.27
+      }
+    ],
+    "total_amount": 212.78
+  },
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "operating_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa"
+  ],
+  "transaction_dates": [
+    "07.03.2023",
+    "09.03.2023"
+  ],
+  "fare_restrictions": "FARE RESTRICTION MAY APPLY",
+  "endorsements": "DE: GRENZUEBERSCHREITENDE BEFOERDERUNG VON PERSONEN IM LUFTVERKEHR PAR.: 26 (3) USTG"
+}

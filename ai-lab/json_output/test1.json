@@ -1,0 +1,32 @@
+{
+  "invoice_number": "3742948",
+  "payment_date": "2023-02-17",
+  "issue_date":"2023-02-17",
+  "total_amount": 1.49,
+  "currency": "EUR",
+  "items": [
+    {
+      "name": "SUPERMARKET",
+      "quantity": 1.0,
+      "unit_price": 1.49,
+      "total_price": 1.49
+    }
+  ],
+  "payment_method": "cash",
+  "amount_paid": 20.0,
+  "change": 18.51,
+  "netto_amount": 1.39,
+  "brutto_amount": 1.49,
+  "vat_id": null,
+  "store_name": "NETTO, Frankfurt",
+  "store_address": "60486 Frankfurt, Adelbertstr.",
+  "store_website": "WWW.NETTO-ONLINE.DE",
+  "transaction_id": "3742948",
+  "additional_info": {
+    "points_earned": 1,
+    "transaction_time": "17:18",
+    "date": "17.02.23",
+    "time_in_minutes": 0,
+    "customer_card": "DeutschlandCard"
+  }
+}

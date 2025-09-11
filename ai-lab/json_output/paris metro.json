@@ -1,0 +1,25 @@
+{
+  "receipt_type": "TICKET",
+  "issue_date": "2025-01-24",
+  "total_amount": 12.0,
+  "currency": "EUR",
+  "vat_amount": 1.09,
+  "vat_rate": 10,
+  "payment_method": "CB",
+  "transaction_number": "ACHIDFMO00000000000000000054125254",
+  "order_number": "1055511794",
+  "purchase_details": [
+    {
+      "item_name": "Navigo Jour zones 1-5",
+      "quantity": 1,
+      "price": 12.0
+    }
+  ],
+  "traveler_name": "Maximilian KlaBen",
+  "issuer": "Bonjour RATP",
+  "issuer_address": "Île-de-France Mobilités",
+  "issue_city": "Paris",
+  "target_city": "Paris",
+  "departure_date": "2025-01-24",
+  "arrival_date": "2025-01-24"
+}

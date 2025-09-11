@@ -1,0 +1,86 @@
+{
+  "invoice_no": "24945791",
+  "issue_date": "2015-12-15",
+  "seller": {
+    "name": "Contreras, Hunter and Cameron",
+    "address": "Unit 1483 Box 6094, DPO AE 57411",
+    "tax_id": "933-80-6478"
+  },
+  "client": {
+    "name": "Phillips, Elliott and Johnston",
+    "address": "967 Monica Drive, New Vincent, AZ 10665",
+    "tax_id": "933-85-5123"
+  },
+  "iban": "GBO6BDSB63873330309312",
+  "items": [
+    {
+      "description": "Round Rug Carpet For Living Room Decor Faux Fur Rugs Kids Room Long Plush Rugs",
+      "quantity": 2,
+      "unit_price": 9.87,
+      "net_worth": 19.74,
+      "vat_percentage": 10,
+      "gross_worth": 21.71
+    },
+    {
+      "description": "Nordic Braided Tassels Sofa Rugs Area Rug Soft Mat Palm Leaves Room Carpet",
+      "quantity": 2,
+      "unit_price": 186.54,
+      "net_worth": 373.08,
+      "vat_percentage": 10,
+      "gross_worth": 410.39
+    },
+    {
+      "description": "Moroccan Amazigh Handmade Carpet 14'2\" x 7'5\"",
+      "quantity": 1,
+      "unit_price": 342.0,
+      "net_worth": 342.0,
+      "vat_percentage": 10,
+      "gross_worth": 376.2
+    },
+    {
+      "description": "Floral Style Vintage 5X7 Handmade Bidjar Foyer Rug Oriental Home Decor Carpet",
+      "quantity": 2,
+      "unit_price": 889.62,
+      "net_worth": 1779.24,
+      "vat_percentage": 10,
+      "gross_worth": 1957.16
+    },
+    {
+      "description": "YILONG 1.2x1.7' 300L Tree And Birds Handmade Silk Rug Carpet Tapestry LH691A",
+      "quantity": 5,
+      "unit_price": 188.0,
+      "net_worth": 940.0,
+      "vat_percentage": 10,
+      "gross_worth": 1034.0
+    },
+    {
+      "description": "Yilong 6'x9' Handknotted Silk Area Rug Medallion Deep Red Home Carpet 0962",
+      "quantity": 2,
+      "unit_price": 10800.0,
+      "net_worth": 21600.0,
+      "vat_percentage": 10,
+      "gross_worth": 23760.0
+    },
+    {
+      "description": "Cotton Handmade Area Rug Home Decorative Rustic Carpet Woven Dhurrie 3X5 Runner",
+      "quantity": 2,
+      "unit_price": 44.4,
+      "net_worth": 88.8,
+      "vat_percentage": 10,
+      "gross_worth": 97.68
+    }
+  ],
+  "summary": {
+    "vat_percentage": 10,
+    "net_worth": 25142.86,
+    "vat": 2514.29,
+    "gross_worth": 27657.15
+  },
+  "total": {
+    "net_worth": 25142.86,
+    "vat": 2514.29,
+    "gross_worth": 27657.15
+  },
+  "currency": "USD",
+  "receipt_type": "OTHER"
+}

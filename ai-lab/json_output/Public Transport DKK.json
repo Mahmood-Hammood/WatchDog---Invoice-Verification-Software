@@ -1,0 +1,27 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issuer_name": "DOT - Din Offentlige Transport",
+  "issuer_address": "Gammel Koge Landevej 3, 2500 Valby",
+  "issuer_city": "Valby",
+  "vat_id": "DK38181793",
+  "issue_date": "2024-11-03",
+  "payment_details": {
+    "payment_date": "2024-11-03",
+    "payment_method": "Payment card",
+    "total_amount": 220.0,
+    "currency": "DKK",
+    "order_number": "2769048214"
+  },
+  "transport_details": {
+    "ticket_type": "City Pass Small 72 hours Adult",
+    "zones": [
+      "01",
+      "02",
+      "03",
+      "04"
+    ],
+    "valid_from": "2024-11-04T12:05",
+    "valid_to": "2024-11-07T12:05",
+    "ticket_status": "Delivered to phone number: +49 17614985809"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "11.12.2024",
+  "total_amount": 3727.49,
+  "currency": "EUR",
+  "payment_details": {
+    "payment_method": "Credit Card",
+    "payment_date": "11.12.2024"
+  },
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH95*",
+        "date": "14.01.2025",
+        "departure_time": "08:00",
+        "departure_city": "Munich",
+        "destination_city": "Frankfurt"
+      },
+      {
+        "flight_number": "LH482*",
+        "date": "14.01.2025",
+        "departure_time": "11:15",
+        "departure_city": "Frankfurt",
+        "destination_city": "Minneapolis"
+      },
+      {
+        "flight_number": "LH483*",
+        "date": "19.01.2025",
+        "departure_time": "15:45",
+        "departure_city": "Minneapolis",
+        "destination_city": "Frankfurt"
+      },
+      {
+        "flight_number": "LH98*",
+        "date": "20.01.2025",
+        "departure_time": "09:15",
+        "departure_city": "Frankfurt",
+        "destination_city": "Munich"
+      }
+    ],
+    "departure_date": "14.01.2025",
+    "arrival_date": "20.01.2025"
+  },
+  "issuer": {
+    "name": "Deutsche Lufthansa AG",
+    "address": "Venloer Straße 151-153, D-50672 Köln, Germany"
+  },
+  "vat_id": "DE596317"
+}

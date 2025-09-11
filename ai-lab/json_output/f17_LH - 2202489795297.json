@@ -1,0 +1,82 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "transaction_dates": [
+    "07.03.2023",
+    "09.03.2023"
+  ],
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "ticket_number": "KLX6M6",
+  "issuer_name": "Lufthansa",
+  "issuer_address": {
+    "street": "Venloer Straße 151-153",
+    "city": "Köln",
+    "country": "Germany",
+    "postal_code": "D-506721"
+  },
+  "issuer_city": "Köln",
+  "issuer_country": "Germany",
+  "issuer_vat_id": null,
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "passenger_name_duplicate": "KLASSEN, MAXIMILIANT Mr",
+  "destination_city": "Barcelona",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "AF1810*",
+        "departure_time": "07.03.2023 09:00",
+        "from": "Munich/MUC",
+        "to": "Barcelona/BCN"
+      },
+      {
+        "flight_number": "AF1809*",
+        "departure_time": "09.03.2023 09:10",
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC"
+      }
+    ]
+  },
+  "total_amount": 212.78,
+  "currency": "EUR",
+  "totals": {
+    "net": 107.0,
+    "vat": 43.0,
+    "gross": 212.78,
+    "total_amount": 212.78
+  },
+  "taxes_and_fees": [
+    {
+      "name": "National/International Charge",
+      "amount": 43.0
+    },
+    {
+      "name": "Airline Service Fees",
+      "amount": 9.1
+    },
+    {
+      "name": "EUR 12.73Y",
+      "amount": 12.73
+    },
+    {
+      "name": "EUR 23.53RA",
+      "amount": 23.53
+    },
+    {
+      "name": "EUR 13.52JD",
+      "amount": 13.52
+    },
+    {
+      "name": "EUR 0.63G",
+      "amount": 0.63
+    },
+    {
+      "name": "EUR 3.27QV",
+      "amount": 3.27
+    }
+  ],
+  "payment_details": {
+    "payment_method": null,
+    "payment_date": "10.02.2023"
+  }
+}

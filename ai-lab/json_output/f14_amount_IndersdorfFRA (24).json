@@ -1,0 +1,49 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "30.11.2022",
+  "transaction_dates": [
+    "01.12.2022"
+  ],
+  "departure_date": "01.12.2022",
+  "arrival_date": "01.12.2022",
+  "train_details": {
+    "trips": [
+      {
+        "departure_time": "01.12.2022 13:08",
+        "departure_station": "Markt Indersdorf",
+        "arrival_time": "01.12.2022 13:25",
+        "arrival_station": "Dachau Bahnhof"
+      },
+      {
+        "departure_time": "01.12.2022 13:30",
+        "departure_station": "Dachau Bahnhof",
+        "arrival_time": "01.12.2022 13:42",
+        "arrival_station": "Munchen Hbf"
+      },
+      {
+        "departure_time": "01.12.2022 13:51",
+        "departure_station": "Munchen Hbf",
+        "arrival_time": "01.12.2022 17:04",
+        "arrival_station": "Frankfurt(Main)Hbf"
+      }
+    ],
+    "destination_city": "Frankfurt(Main)"
+  },
+  "ticket_number": "WHHLHH",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78 - 84, 60486 Frankfurt am Main",
+  "vendor_payee": "DB Fernverkehr AG",
+  "payment_method": "Kreditkartenzahlung",
+  "card_last_digits": "7775",
+  "total_amount": 115.85,
+  "currency": "EUR",
+  "totals": {
+    "net": null,
+    "vat": null,
+    "gross": 115.85,
+    "total_amount": 115.85
+  },
+  "passenger_name": "Maximilian KlaBen",
+  "origin_city": "Markt Indersdorf",
+  "destination_city": "Frankfurt(Main)"
+}

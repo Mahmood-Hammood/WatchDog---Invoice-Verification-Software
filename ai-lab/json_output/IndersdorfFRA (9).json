@@ -1,0 +1,36 @@
+{
+  "receipt_type": "TRAIN",
+  "departure_date": "2025-03-17",
+  "arrival_date": "2025-03-17",
+  "train_details": [
+    {
+      "from": "Markt Indersdorf",
+      "to": "Frankfurt am Main",
+      "amount": 136.9,
+      "discount": 68.45
+    },
+    {
+      "from": "Frankfurt am Main",
+      "to": "Markt Indersdorf",
+      "amount": 136.9,
+      "discount": 68.45
+    },
+    {
+      "from": "Markt Indersdorf",
+      "to": "Hamburg",
+      "amount": 192.0,
+      "discount": 96.0
+    },
+    {
+      "from": "Hamburg",
+      "to": "Markt Indersdorf",
+      "amount": 192.0,
+      "discount": 96.0
+    }
+  ],
+  "total_without_bahncard": 328.9,
+  "savings_bahncard": 50.0,
+  "total_amount": 328.9,
+  "total_savings": 50.0,
+  "issue_date": "2025-03-17"
+}

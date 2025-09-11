@@ -1,0 +1,67 @@
+{
+  "receipt_type": "FOOD",
+  "issue_date": "06.05.2025",
+  "total_amount": 117.8,
+  "payment_method": "Bar",
+  "items": [
+    {
+      "name": "Handkase",
+      "quantity": 1,
+      "unit_price": 7.0,
+      "total_price": 7.0
+    },
+    {
+      "name": "Wildschw.brt. Krt/P",
+      "quantity": 1,
+      "unit_price": 16.5,
+      "total_price": 16.5
+    },
+    {
+      "name": "Schnitzel GS KS",
+      "quantity": 2,
+      "unit_price": 20.5,
+      "total_price": 41.0
+    },
+    {
+      "name": "Wasser still 0,75 l",
+      "quantity": 1,
+      "unit_price": 6.0,
+      "total_price": 6.0
+    },
+    {
+      "name": "Pils 0,2",
+      "quantity": 1,
+      "unit_price": 2.7,
+      "total_price": 2.7
+    },
+    {
+      "name": "Pils 0,4",
+      "quantity": 3,
+      "unit_price": 5.2,
+      "total_price": 15.6
+    },
+    {
+      "name": "A-Wein sauer 0,25 l",
+      "quantity": 3,
+      "unit_price": 3.0,
+      "total_price": 9.0
+    },
+    {
+      "name": "Mispelchen 2 cl",
+      "quantity": 5,
+      "unit_price": 4.0,
+      "total_price": 20.0
+    }
+  ],
+  "tax": {
+    "rate": 19.0,
+    "amount": 18.81
+  },
+  "net_amount": 98.99,
+  "payment_details": {
+    "payment_date": "06.05.2025",
+    "transaction_id": "69324203",
+    "card_type": "Mastercard",
+    "card_number_end": "9115"
+  }
+}

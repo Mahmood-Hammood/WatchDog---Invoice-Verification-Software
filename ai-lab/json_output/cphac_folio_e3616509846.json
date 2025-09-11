@@ -1,0 +1,60 @@
+{
+  "receipt_type": "HOTEL",
+  "employer_address": {
+    "company_name": "Conovum AG",
+    "address": "Nymphenburger Str. 13, 80335 Muenchen",
+    "country": "Germany"
+  },
+  "employee_address": {
+    "name": "Maximilian Klassen"
+  },
+  "issuer_address": {
+    "hotel_name": "ACBella Sky Hotel Copenhagen AS",
+    "address": "Center Boulevard 5, 2300 Kobenhavn S, Denmark",
+    "phone": "+45 3247 73000",
+    "fax": "+45 3247 3001"
+  },
+  "guest_name": "Maximilian Klassen",
+  "check_in": "2024-11-04",
+  "check_out": "2024-11-06",
+  "booking_number": "95011509",
+  "folio_no": "756128",
+  "vat_id": "DK37939838",
+  "total_amount": 2790.0,
+  "currency": "DKK",
+  "issue_date": "2024-11-06",
+  "charges": [
+    {
+      "date": "2024-11-04",
+      "description": "Arrangement",
+      "amount": 1395.0
+    },
+    {
+      "date": "2024-11-05",
+      "description": "Arrangement",
+      "amount": 1395.0
+    },
+    {
+      "date": "2024-11-06",
+      "description": "Visa Card payment",
+      "amount": 2790.0
+    }
+  ],
+  "tax_details": {
+    "vat_total": 558.0,
+    "vat_breakdown": {
+      "Food & Beverage": {
+        "VAT": 78.0,
+        "Amount excl. VAT": 312.0
+      },
+      "Accommodation": {
+        "VAT": 467.5,
+        "Amount excl. VAT": 1870.0
+      },
+      "Other services": {
+        "VAT": 12.5,
+        "Amount excl. VAT": 50.0
+      }
+    }
+  }
+}

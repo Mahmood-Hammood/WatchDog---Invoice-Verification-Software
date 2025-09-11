@@ -1,0 +1,45 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "the niu FORM",
+  "issuer_address": "Leitzstraße 52, 70469 Stuttgart, Germany",
+  "issuer_city": "Stuttgart",
+  "vat_id": "DE70469",
+  "issue_date": "2025-05-05",
+  "guest_name": "CONSBRUCH FELIX",
+  "hotel_details": {
+    "check_in": "2025-05-05",
+    "check_out": "2025-05-06",
+    "room_number": "903",
+    "confirmation_number": "83869077",
+    "rewards_number": "330984511"
+  },
+  "items": [
+    {
+      "description": "GUEST ROOM",
+      "amount": 111.6,
+      "tax": {
+        "rate": 7,
+        "amount": 7.3
+      }
+    },
+    {
+      "description": "Parking",
+      "amount": 20.0,
+      "tax": {
+        "rate": 19,
+        "amount": 3.19
+      }
+    }
+  ],
+  "total_amount": 131.6,
+  "total_tax": 10.49,
+  "payment_details": {
+    "payment_method": "DKB Credit Contactless",
+    "card_last_four_digits": "9115",
+    "payment_date": "2025-05-05",
+    "transaction_id": "63362",
+    "authorization_code": "58524934722"
+  },
+  "departure_date": "2025-05-05",
+  "arrival_date": "2025-05-06"
+}

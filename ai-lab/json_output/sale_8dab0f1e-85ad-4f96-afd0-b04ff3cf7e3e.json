@@ -1,0 +1,26 @@
+{
+  "receipt_type": "OTHER",
+  "issue_date": "2025-03-18",
+  "total_amount": 46.0,
+  "currency": "EUR",
+  "payment_method": "VISA",
+  "payment_last_digits": "6083",
+  "transaction_id": "TAAAT4T9MLM",
+  "seller_name": "SumUp",
+  "seller_address": "Mittermayerstr16, 85221 Dachau, Deutschland",
+  "client_name": "Kemal Altunkaynak",
+  "items": [
+    {
+      "name": "Individueller Betrag",
+      "quantity": 1,
+      "unit_price": 46.0,
+      "amount": 46.0
+    }
+  ],
+  "subtotal": 46.0,
+  "taxes": {
+    "rate": 0,
+    "amount": 0.0
+  },
+  "total": 46.0
+}

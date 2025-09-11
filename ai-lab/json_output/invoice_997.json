@@ -1,0 +1,35 @@
+{
+  "invoice_no": "81133446",
+  "issue_date": "2018-05-10",
+  "seller": {
+    "name": "Price and Sons",
+    "address": "357 Robert Route Apt. 144, Dawnborough, HI 76752",
+    "vat_id": "909-76-1142",
+    "iban": "GB73RAQT65882177253646"
+  },
+  "client": {
+    "name": "Espinoza-Doyle",
+    "address": "506 Miguel Circles Suite 510, East Kelseytown, MD 93597",
+    "vat_id": "993-88-5855"
+  },
+  "items": [
+    {
+      "description": "Under Armour black boys athletic shoes 7y",
+      "quantity": 3,
+      "unit": "each",
+      "net_price": 17.0,
+      "net_worth": 51.0,
+      "vat_percent": 10,
+      "gross_worth": 56.1
+    }
+  ],
+  "summary": {
+    "vat_percent": 10,
+    "net_worth": 51.0,
+    "vat": 5.1,
+    "gross_worth": 56.1
+  },
+  "total_amount": 56.1,
+  "currency": "USD",
+  "receipt_type": "CLOTHING"
+}

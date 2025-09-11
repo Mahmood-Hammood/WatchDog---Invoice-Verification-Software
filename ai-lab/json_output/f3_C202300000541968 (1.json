@@ -1,0 +1,62 @@
+{
+  "receipt_type": "FLIGHT",
+  "issuer_name": "Vueling Airlines",
+  "issuer_address": "SA Viladecans Business Park, Edif. Brasil Carrer de Catalunya, 83, 08840 Viladecans (Barcelona), Spain",
+  "issuer_city": "Viladecans",
+  "vat_id": "DE272462476",
+  "issue_date": "05.09.2023",
+  "reservation_number": "CG8IXZ",
+  "passenger_name": "Maximilian Klassen",
+  "passenger_address": {
+    "street": "Nymphenburgeri Str. 13",
+    "city": "München",
+    "postal_code": "80335",
+    "phone": "17614985809"
+  },
+  "departure_date": "27.09.2023",
+  "arrival_date": "28.09.2023",
+  "flight_details": {
+    "flights": [
+      {
+        "route": "MUC-BCN",
+        "departure_date": "27.09.2023",
+        "amount": "57.63 EUR",
+        "tax": "0.00 EUR",
+        "total": "57.63 EUR"
+      },
+      {
+        "route": "BCN-MUC",
+        "departure_date": "28.09.2023",
+        "amount": "165.57 EUR",
+        "tax": "0.00 EUR",
+        "total": "199.57 EUR"
+      }
+    ],
+    "fees": {
+      "airport_fee": "62.78 EUR",
+      "tax": "0.00 EUR",
+      "total": "62.78 EUR"
+    }
+  },
+  "totals": {
+    "tariff": "223.20 EUR",
+    "taxes": "62.78 EUR",
+    "fees": "0.00 EUR",
+    "vat": "0.00 EUR",
+    "gross": "285.98 EUR"
+  },
+  "transaction_dates": {
+    "purchase_date": "04.09.2023"
+  },
+  "tax_details": {
+    "taxable_base_vat": "0.00 EUR",
+    "taxable_base_vat_free": "0.00 EUR",
+    "taxable_base_vat_exempt": "285.98 EUR",
+    "expenses": "0.00 EUR",
+    "vat": "0.00 EUR"
+  },
+  "carriers_found": [
+    "Vueling Airlines"
+  ],
+  "currency_1": "EUR"
+}

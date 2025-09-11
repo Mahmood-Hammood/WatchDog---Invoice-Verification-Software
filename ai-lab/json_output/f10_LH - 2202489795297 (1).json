@@ -1,0 +1,72 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "transaction_dates": [
+    "07.03.2023",
+    "25.03.2023"
+  ],
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH1810",
+        "departure_date": "07.03.2023",
+        "departure_time": "09:00",
+        "departure_city": "Munich",
+        "destination_city": "Barcelona"
+      },
+      {
+        "flight_number": "LH1809",
+        "departure_date": "09.03.2023",
+        "departure_time": "09:10",
+        "departure_city": "Barcelona",
+        "destination_city": "Munich"
+      }
+    ],
+    "departure_date": "07.03.2023",
+    "arrival_date": "09.03.2023"
+  },
+  "amounts": {
+    "net": 212.78,
+    "gross": 9000.0,
+    "total": 9000.0,
+    "taxes_fees": [
+      {
+        "name": "National/International Charge",
+        "amount": 43.0
+      },
+      {
+        "name": "Airline Service Fees",
+        "amount": 9.1
+      },
+      {
+        "name": "EUR 12.73Y",
+        "amount": 12.73
+      },
+      {
+        "name": "EUR 23.53RA",
+        "amount": 23.53
+      },
+      {
+        "name": "EUR 13.52JD",
+        "amount": 13.52
+      },
+      {
+        "name": "EUR 0.63G",
+        "amount": 0.63
+      },
+      {
+        "name": "EUR 3.27QV",
+        "amount": 3.27
+      }
+    ]
+  },
+  "payment_details": {
+    "payment_method": "unknown"
+  },
+  "issuer": {
+    "name": "Deutsche Lufthansa AG",
+    "address": "Venloer Strabe 151-153, D-50672 Koln",
+    "country": "DE",
+    "vat_id": "DE596317"
+  }
+}

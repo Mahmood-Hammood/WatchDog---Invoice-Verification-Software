@@ -1,0 +1,2 @@
+# Don't upload secrets
+.env

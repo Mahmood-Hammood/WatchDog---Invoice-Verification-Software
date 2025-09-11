@@ -1,0 +1,41 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "2025-01-21",
+  "total_amount": 97.0,
+  "currency": "EUR",
+  "employer_name": "Steigenberger Airport Hotel Frankfurt",
+  "employer_address": "Unterschweinstiege 16, 60549 Frankfurt am Main, Germany",
+  "issuer_name": "Steigenberger Airport Hotel Frankfurt",
+  "issuer_address": "Unterschweinstiege 16, 60549 Frankfurt am Main, Germany",
+  "vat_id": "DE114216731",
+  "guest_name": "Maximilian KlaBen",
+  "check_in": "2025-01-21",
+  "check_out": "2025-01-22",
+  "items": [
+    {
+      "description": "Logis 7%",
+      "amount": 86.0,
+      "tax_rate": 19
+    },
+    {
+      "description": "DLP-T Tourismusabgabe",
+      "amount": 2.0,
+      "tax_rate": null
+    },
+    {
+      "description": "Restaurant - Frühstück Speisen 19%",
+      "amount": 6.75,
+      "tax_rate": 19
+    },
+    {
+      "description": "Restaurant Frühstück Getränke 19%",
+      "amount": 2.25,
+      "tax_rate": 19
+    }
+  ],
+  "payment_method": "Visa Debit",
+  "payment_details": {
+    "card_number": "XXXXXXXXXXXX6593",
+    "transaction_time": "2025-01-21T16:37:15"
+  }
+}

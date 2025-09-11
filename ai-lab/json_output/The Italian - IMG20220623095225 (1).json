@@ -1,0 +1,106 @@
+{
+  "receipt_type": "RESTAURANT",
+  "issuer": {
+    "name": "The Italian Frankfurt",
+    "address": "60549 Frankfurt Strasse",
+    "phone": "+49 (0)69 / 788 031 99",
+    "email": "info@the- italiansfrankfurt.de",
+    "tax_id": "034 244 34014",
+    "country": "Germany"
+  },
+  "invoice_number": "69496",
+  "issue_date": "2022-06-21",
+  "payment_date": "2022-06-21",
+  "total_amount": 150.0,
+  "currency": "EUR",
+  "items": [
+    {
+      "name": "Rhon Sprudel 0,75",
+      "quantity": 1,
+      "unit_price": 6.1
+    },
+    {
+      "name": "Cranberry 0,5",
+      "quantity": 1,
+      "unit_price": 5.4
+    },
+    {
+      "name": "Radeberger 0,4",
+      "quantity": 2,
+      "unit_price": 4.3
+    },
+    {
+      "name": "Radler 0,4",
+      "quantity": 1,
+      "unit_price": 4.3
+    },
+    {
+      "name": "Kunstler Riesling 0,21",
+      "quantity": 1,
+      "unit_price": 10.2
+    },
+    {
+      "name": "Blanc de Noir 0,21",
+      "quantity": 1,
+      "unit_price": 7.2
+    },
+    {
+      "name": "Bruschetta Pomodoro",
+      "quantity": 2,
+      "unit_price": 6.1
+    },
+    {
+      "name": "Insalata Avocado",
+      "quantity": 1,
+      "unit_price": 11.9
+    },
+    {
+      "name": "Italian Burger",
+      "quantity": 1,
+      "unit_price": 13.9
+    },
+    {
+      "name": "Risotto Funghi",
+      "quantity": 1,
+      "unit_price": 13.2
+    },
+    {
+      "name": "Caprese",
+      "quantity": 1,
+      "unit_price": 13.9
+    },
+    {
+      "name": "TIP",
+      "quantity": 1,
+      "unit_price": 15.3
+    }
+  ],
+  "subtotal": 122.9,
+  "tax_details": [
+    {
+      "tax_type": "19% Mwst",
+      "net": 35.13,
+      "vat": 6.67,
+      "gross": 41.8
+    },
+    {
+      "tax_type": "7% Mwst",
+      "net": 86.82,
+      "vat": 6.08,
+      "gross": 92.9
+    },
+    {
+      "tax_type": "0% Mwst",
+      "net": 15.3,
+      "vat": 0.0,
+      "gross": 15.3
+    }
+  ],
+  "tip": 15.3,
+  "transaction_id": "249150",
+  "start_time": "2022-06-21 17:21:02",
+  "end_time": "2022-06-21 22:21:02",
+  "employee": "Levin",
+  "signature": "WUMMIRANGRAPAMBRINBRABRANN",
+  "vat_id": "034 244 34014"
+}

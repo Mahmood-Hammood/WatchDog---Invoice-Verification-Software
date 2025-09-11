@@ -1,0 +1,23 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "2023-06-05",
+  "payment_date": "2023-06-05",
+  "total_amount": 29.9,
+  "currency": "EUR",
+  "payment_method": "Kreditkarte",
+  "last_four_digits": "7775",
+  "issuer": "DB Fernverkehr. AG",
+  "issuer_city": "Frankfurt am Main",
+  "train_details": {
+    "departure_city": "Frankfurt(Main)Hbf",
+    "destination_city": "München Hbf",
+    "departure_time": "2023-06-22T08:53",
+    "arrival_time": "2023-06-22T12:42",
+    "train_number": "ICE 527",
+    "class": "1. Klasse",
+    "seat": "Gleis 7"
+  },
+  "passenger_name": "Maximilian KlaBen",
+  "passenger_address": null,
+  "vat_id": "DE29900160002"
+}

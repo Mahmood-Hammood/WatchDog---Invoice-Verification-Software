@@ -1,0 +1,65 @@
+FACTURE
+Adresse
+Mr Maximilian Klassen
+conovum AG
+Nymphenburger Str. 13
+Muenchen 80335 Germany
+Reservation : 15228266 Facture : 12069499
+Client : Mr Maximilian Klassen To / PO Reference :
+Appartement : 0307 Date de la Facture : 25/01/2025
+Type : Studio Deluxe with Balcony Date de Reglement : 24/02/2025
+Date d'Arrivée : 22/01/2025 Page : 1 de 2
+Date de Départ : 25/01/2025
+DATE Qté DESIGNATION PUHT € Total HT € Total TTC € TVA%
+22/Jan/ 2025 1 Credit Card (Gateway) #77831, VISA|EU -24.39 24.39 -24.39
+- AuthNo : 517377 AuthNoExpiry : 2025/02/21
+21:47:49.431+0100 PaymentTerminalNo:
+26109932
+22/Jan/ 2025 1 - Paris Taxe additionnelle 0.25. 0.25 0.25 0.25
+Redirected From - Res No: 15228266, Acc No:
+36523253
+22/Jan/ 2025 1 - Paris Taxe de séjour 2.50. 2.50 2.50 2.50
+Redirected From - Res No: 15228266, Acc No:
+36523253
+22/Jan/ 2025 1 - Paris Taxe régionale 5.38. 5.38 5.38 5.38
+Redirected From - Res No: 15228266, Acc No:
+36523253
+23/Jan/ 2025 1 Breakfast France. 15.45 15.45 17.00 10%
+23/Jan/ 2025 1 - Paris Taxe additionnelle 0.25. 0.25 0.25 0.25
+Redirected From - Res No: 15228266, Acc No:
+36523253
+23/Jan/ 2025 1 - Paris Taxe de séjour 2.50. 2.50 2.50 2.50
+Redirected From - Res No: 15228266, Acc No:
+36523253
+23/Jan/ 2025 1 - Paris Taxe régionale 5.38. 5.38 5.38 5.38
+Redirected From - Res No: 15228266, Acc No:
+36523253
+24/Jan/ 2025 1 Breakfast France. 15.45 15.45 17.00 10%
+Citadines La Défense Paris - La Défense 1 - 8 boulevard de Neuilly Courbevoie 92400 France
+Tel.: +33 (0)1 58 13 57 57 - Fax: +33 (0)1 47 78 95 00 - Email: ladefense@citadines.com - Website: https://www.discoverasr.com
+VATID: FR56321263659 SIRET: 321 263 659 00021
+RCS: Nanterre 321 263 659 NAF: 6832A
+Forme Légale: S.A.S - Capital Social: 156 245 €
+City of the Registry Office:Nanterre
+Indemnité forfaitaire en cas de retard de paiement = 40€
+Taux des pénalités de retard en l'absence de paiement:
+Intérêt de retard mensuel de 3 fois le taux d'intérêt légal sur toute somme échue non réglée. Escompte pour paiement anticipé: néant.
+Résidence de Tourisme classée 4 étoiles gérée par Citadines SA pour le compte de UGEREL (UNION DE GESTION ET D'EXPLOITATION DE
+RESIDENCES LOCATIVES ET D'HOTELS)
+Siège Social : Tour Majunga-La Défense 9 - 6 Place de la Pyramide - 92800 Puteaux
+RCS: Nanterre 321 263 659
+IBAN CITADINES LA DEFENSE pour le compte de UGEREL: FR 76 3000 4013 2800 0116 1924 704 - Swift/BIC BNPAFRPPXXX
+Citadines La Défense Paris | Facture # 12069499 | (NF525):B0385--HJ3 | Version 11.24.239.52 | Page 1 / 2FACTURE
+Adresse
+Mr Maximilian Klassen
+conovum AG
+Nymphenburger Str. 13
+Muenchen 80335 Germany
+Reservation : 15228266 Facture : 12069499
+Client : Mr Maximilian Klassen To / PO Reference :
+Appartement : 0307 Date de la Facture : 25/01/2025
+Type : Studio Deluxe with Balcony Date de Reglement : 24/02/2025
+Date d'Arrivée : 22/01/2025 Page : 2 de 2
+Date de Départ : 25/01/2025
+DATE Qté DESIGNATION PUHT € Total HT € Total TTC € TVA%
+24/Jan/ 2025 1 Credit Card (Gateway) #77920, VISA|EU -34.00 34.00 -34.00

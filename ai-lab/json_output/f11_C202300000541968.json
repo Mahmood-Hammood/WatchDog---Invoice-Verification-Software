@@ -1,0 +1,41 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "05.09.2023",
+  "transaction_dates": [
+    "27.09.2023",
+    "28.09.2023"
+  ],
+  "departure_date": "27.09.2023",
+  "arrival_date": "28.09.2023",
+  "total_amount": 260.98,
+  "amounts": {
+    "net": 285.98,
+    "vat": 62.78,
+    "gross": 260.98,
+    "total": 260.98
+  },
+  "seller": {
+    "name": "Vueling Airlines",
+    "address": "SA Viladecans Business Park, Edif. Brasil Carrer de Catalunya, 83 08840 Viladecans, Barcelona, Spain",
+    "vat_id": "ES63422141"
+  },
+  "buyer": {
+    "name": "Maximilian KlaBen",
+    "address": "Nymphenburgeri Str. 13, Minchen 80335",
+    "phone": "+49 17614985809"
+  },
+  "flight_details": {
+    "segments": [
+      {
+        "from": "MUC",
+        "to": "BCN",
+        "date": "27.09.2023"
+      },
+      {
+        "from": "BCN",
+        "to": "MUC",
+        "date": "28.09.2023"
+      }
+    ]
+  }
+}

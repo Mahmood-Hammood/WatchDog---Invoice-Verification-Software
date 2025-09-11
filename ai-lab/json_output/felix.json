@@ -1,0 +1,37 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "08.04.2025",
+  "departure_date": "09.04.2025",
+  "arrival_date": "08.04.2025",
+  "hotel_details": {
+    "name": "ANI IHGI HOTEL",
+    "guest_name": "CONSBRUCH FELIX",
+    "address": "Sonnenstr. 5A, Rosenheim, Bayern, 83022, Germany",
+    "room_type": "2 Twin Standard",
+    "room_number": "Not specified",
+    "check_in": "08.04.2025",
+    "check_out": "09.04.2025"
+  },
+  "issuer": {
+    "name": "Garner",
+    "address": "Nymphenburgerstr. 13, Munchen, Bayern, 80335, Germany",
+    "tax_id": "DE4674702782"
+  },
+  "total_amount": 118.04,
+  "currency": "EUR",
+  "taxes": {
+    "total_without_vat": 118.04,
+    "vat": 0.0
+  },
+  "payment_details": {
+    "date": "08.04.2025",
+    "method": "Mastercard",
+    "transaction_id": "MASTER-9115"
+  },
+  "additional_info": {
+    "booking_reference": "IKMEO",
+    "iata_number": "Not specified",
+    "purchase_order": "Not specified"
+  },
+  "vat_id": "DE4674702782"
+}

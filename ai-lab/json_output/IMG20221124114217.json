@@ -1,0 +1,19 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "2022-11-22",
+  "payment_date": "2022-11-23",
+  "hotel_details": {
+    "name": "Hyatt Place Frankfurt Airport",
+    "address": "De-Saint-Exupéry-Strasse 4, 60549 Frankfurt, Germany",
+    "room_number": "254",
+    "check_in": "2022-11-22",
+    "check_out": "2022-11-23"
+  },
+  "guest_name": "Maximilian Klassen",
+  "issuer": {
+    "name": "Hyatt Place Frankfurt Airport",
+    "address": "De-Saint-Exupéry-Stasso 4, 60549 Frankfurt, Germany"
+  },
+  "employer_address": "Nymphenburger Str. 13, Munich, 80335, Germany",
+  "vat_id": "DE292110698"
+}
