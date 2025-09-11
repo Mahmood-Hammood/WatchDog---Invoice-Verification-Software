@@ -1,0 +1,18 @@
+{
+  "name": "node-app",
+  "version": "1.0.0",
+  "main": "server-app.js",
+  "scripts": {
+    "start": "node server-app.js",
+    "dev": "nodemon --inspect=0.0.0.0:9229 server-app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "lodash": "^4.17.21",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

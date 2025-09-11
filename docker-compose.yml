@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  node-app:
+    build:
+      context: ./node-app
+    ports:
+      - "${PORT}:${PORT}"         # z. B. 3000:3000 für HTTP
+      - "9229:9229"               # für chrome://inspect
+    env_file:
+      - .env
+    volumes:
+      - ./node-app:/usr/src/app
+      - ./utilitieslib:/usr/src/app/node_modules/utilitieslib
+
+    working_dir: /usr/src/app
+    command: npm run dev
+    restart: unless-stopped
+
+  ai-lab:
+    build:
+      context: ./ai-lab
+    ports:
+      - "8501:8501"   #  Streamlit
+      - "8888:8888"   # Jupyter 
+    volumes:
+      - ./ai-lab:/home/jupyter
+      #- ./node-app/.env:/home/jupyter/.env   #  mount the .env file
+    restart: unless-stopped
+      
+  
+
+  
+  ollama:
+    build:
+      context: ./ollama-lab
+    ports:
+      - "11434:11434"
+    volumes:                    #  used to mount a Docker volume into the container.
+      - ollama_data:/root/.ollama  # 🧠 Stores your models/data
+    restart: unless-stopped
+
+volumes:           #used to define that named volume (ollama_data) so Docker knows to create it.
+      ollama_data:

@@ -1,0 +1,16 @@
+zum starten:
+docker-compose up --build
+
+Dann öffne: http://localhost:3000
+
+
+
+#### Datenbank
+Auf Datenbank zugreifen mit:
+https://conovum-adminer.azurewebsites.net/?pgsql=conovum-db1.postgres.database.azure.com&username=cc_user_watchdog-dev&db=cc_watchdog-dev&ns=public&select=CC_Cust_Watchdog
+
+Login Daten aus ENV Datei
+- wichtig: Postgres auswählen
+
+Bei Fehler: connect ECONNREFUSED xx.xx.xx.xx:5432 ----- Tried: SELECT * FROM "CC_Cust_Watchdog"
+-> auf azure unter conovum-db1 unter "Settings" "Networking" eigene IP hinzufügen
