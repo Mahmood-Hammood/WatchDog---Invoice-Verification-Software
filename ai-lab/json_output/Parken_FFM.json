@@ -1,0 +1,50 @@
+{
+  "receipt_type": "PARKING",
+  "issue_date": "07.05.2025",
+  "total_amount": 4.0,
+  "currency": "EUR",
+  "payment_details": {
+    "method": "App",
+    "payment_date": "07.05.2025"
+  },
+  "parking_details": {
+    "parking_ticket_numbers": [
+      "291006171",
+      "290929900",
+      "290910605",
+      "290984448"
+    ],
+    "parking_operator": "Parkster GmbH",
+    "operator_address": "Leopoldstraße 240, 80807 München",
+    "operator_company_registration": "Amtsgericht München, HRB 233310",
+    "managers": [
+      "Patrik Lundberg",
+      "Lars Andersson"
+    ],
+    "vat_id": "DE315745792",
+    "parking_location": "Frankfurt, Stadt Frankfurt am Main",
+    "vehicle_license_plate": "ROX640",
+    "start_time": [
+      "07.05.2025 14:14",
+      "07.05.2025 10:23",
+      "07.05.2025 13:04"
+    ],
+    "end_time": [
+      "07.05.2025 14:44",
+      "07.05.2025 11:23",
+      "07.05.2025 14:04"
+    ],
+    "duration_hours": [
+      0.5,
+      0.33,
+      1
+    ],
+    "costs": [
+      2.0,
+      4.0,
+      4.0
+    ],
+    "total_cost": 4.0,
+    "tax_included": 0.0
+  }
+}

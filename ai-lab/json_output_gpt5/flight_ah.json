@@ -1,0 +1,153 @@
+{
+  "receipt_type": "FLIGHT",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer StraRe 151-153, D-50672 Koln",
+  "issuer_city": "Koln",
+  "target_city": "Koln",
+  "issuer_country": "Germany",
+  "issue_date": "10.02.2023",
+  "place_of_issue": "FRANKFURT GERMANY",
+  "issuing_office": "23499221",
+  "booking_reference": "KHX6M6",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "ticket_numbers": [
+    "0572489795297",
+    "2202489795297"
+  ],
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "destination_city": "Barcelona",
+  "flight_details": {
+    "validating_carrier": "Lufthansa",
+    "marketing_carrier": "AH",
+    "carriers_found": [
+      "Lufthansa",
+      "AH"
+    ],
+    "trips": [
+      {
+        "segment_number": 1,
+        "flight_number": "AH1810",
+        "date": "07.03.2023",
+        "departure_city": "Munich",
+        "departure_airport_code": "MUC",
+        "departure_time": "09:00",
+        "arrival_city": "Barcelona",
+        "arrival_airport_code": "BCN",
+        "status": "Confirmed",
+        "class": "W",
+        "baggage_allowance": "OPC",
+        "fare_basis": "WEULGTX2/DXEU",
+        "not_valid_after": "07.03.2023"
+      },
+      {
+        "segment_number": 2,
+        "flight_number": "AH1809",
+        "date": "09.03.2023",
+        "departure_city": "Barcelona",
+        "departure_airport_code": "BCN",
+        "departure_time": "09:10",
+        "arrival_city": "Munich",
+        "arrival_airport_code": "MUC",
+        "status": "Confirmed",
+        "class": "S",
+        "baggage_allowance": "OPC",
+        "fare_basis": "SEULGTX2/DXEU",
+        "not_valid_before": "09.03.2023",
+        "not_valid_after": "09.03.2023"
+      }
+    ],
+    "ticket_number": "0572489795297"
+  },
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "09.03.2023",
+    "currency_1": "EUR"
+  },
+  "fare_details": {
+    "fare": {
+      "amount": 107.0,
+      "currency": "EUR"
+    },
+    "national_international_charge": {
+      "amount": 43.0,
+      "currency": "EUR"
+    },
+    "total": {
+      "amount": 212.78,
+      "currency": "EUR"
+    },
+    "grand_total": {
+      "amount": 212.78,
+      "currency": "EUR"
+    },
+    "gross_brutto": {
+      "amount": 212.0,
+      "currency": "EUR"
+    },
+    "netto": {
+      "amount": 212.0,
+      "currency": "EUR"
+    },
+    "tax_details": [
+      {
+        "code": "QV",
+        "amount": 3.27,
+        "currency": "EUR"
+      },
+      {
+        "code": "DE",
+        "amount": 9.1,
+        "currency": "EUR"
+      },
+      {
+        "code": "0Y",
+        "amount": 12.73,
+        "currency": "EUR"
+      },
+      {
+        "code": "RA",
+        "amount": 23.53,
+        "currency": "EUR"
+      },
+      {
+        "code": "JD",
+        "amount": 13.52,
+        "currency": "EUR"
+      },
+      {
+        "code": "0G",
+        "amount": 0.63,
+        "currency": "EUR"
+      }
+    ]
+  },
+  "notes": [
+    "DE: GRENZUEBERSCHREITENDE BEFOERDERUNG VON PERSONEN IM LUFTVERKEHR PAR. 26 (3) USTG",
+    "FARE RESTRICTION MAY APPLY"
+  ],
+  "transaction_dates": {
+    "transaction_begin_date": "07.03.2023",
+    "transaction_end_date": "09.03.2023",
+    "all_dates": [
+      "10.02.2023",
+      "07.03.2023",
+      "09.03.2023",
+      "09.03.2023"
+    ]
+  },
+  "duplicates": {
+    "ticket_number": [
+      "0572489795297",
+      "2202489795297"
+    ],
+    "issuer_address": [
+      "Venloer StraRe 151-153, D-50672 Koln",
+      "Venloer StraRe 151-153, D-50672 Koln"
+    ],
+    "printed_date": [
+      "09.03.2023",
+      "09.03.2023"
+    ]
+  }
+}

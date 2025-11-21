@@ -1,0 +1,125 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issuer_name": "Uber",
+  "issue_date": "14.01.2025",
+  "payment_date": "14.01.2025",
+  "vendor_payee": "Uber",
+  "target_city": "Minneapolis",
+  "currency_1": "USD",
+  "currency_2": "EUR",
+  "exchange_rate": "1 USD = 0.9751 EUR",
+  "exchange_rate_value": 0.9751,
+  "passenger_name": "Maximilian",
+  "driver_name": "Heyder",
+  "tip_amount": "1.50 USD",
+  "transport_details": {
+    "service_type": "UberX",
+    "distance_miles": 4.84,
+    "duration_minutes": 10,
+    "start_time": "19:31",
+    "end_time": "19:41",
+    "pickup_address": "16S 6th St, Minneapolis, MN 55402, US",
+    "dropoff_address": "11500 Park Place Blvd, Minneapolis, MN 55416, US",
+    "payment_methods": [
+      {
+        "method": "VISA Trade Republic",
+        "last4": "6593",
+        "transaction_date": "14.01.2025",
+        "transaction_time": "19:41"
+      },
+      {
+        "method": "VISA Trade Republic",
+        "last4": "6593",
+        "transaction_date": "14.01.2025",
+        "transaction_time": "19:45"
+      }
+    ],
+    "charges": [
+      {
+        "label": "Fahrpreis",
+        "amount": "13.13 USD"
+      },
+      {
+        "label": "Fahrpreis",
+        "amount": "13.13 USD"
+      },
+      {
+        "label": "Buchungsgebühr",
+        "amount": "1.77 USD"
+      },
+      {
+        "label": "Trinkgeld",
+        "amount": "1.50 USD"
+      }
+    ]
+  },
+  "payment_details": {
+    "note": "Transaktion in EUR umgerechnet",
+    "lines": [
+      {
+        "method": "VISA Trade Republic",
+        "last4": "6593",
+        "transaction_date": "14.01.2025",
+        "transaction_time": "19:41"
+      },
+      {
+        "method": "VISA Trade Republic",
+        "last4": "6593",
+        "transaction_date": "14.01.2025",
+        "transaction_time": "19:45"
+      }
+    ],
+    "amounts_eur": [
+      "0.21 EUR",
+      "15.99 EUR",
+      "14.74 EUR",
+      "1.46 EUR"
+    ],
+    "amounts_usd": [
+      "15.12 USD",
+      "1.50 USD"
+    ]
+  },
+  "totals": {
+    "total_amount": "16.40 USD",
+    "fare": "13.13 USD",
+    "booking_fee": "1.77 USD",
+    "tip_amount": "1.50 USD"
+  },
+  "amounts_captured": [
+    "16.40 USD",
+    "13.13 USD",
+    "13.13 USD",
+    "1.77 USD",
+    "1.50 USD",
+    "0.21 EUR",
+    "15.99 EUR",
+    "14.74 EUR",
+    "1.46 EUR",
+    "15.12 USD",
+    "1.50 USD",
+    "1.461 EUR"
+  ],
+  "transaction_dates": {
+    "transaction_begin_date": "14.01.2025",
+    "transaction_begin_time": "19:31",
+    "transaction_end_date": "14.01.2025",
+    "transaction_end_time": "19:41",
+    "transactions": [
+      {
+        "transaction_date": "14.01.2025",
+        "transaction_time": "19:41"
+      },
+      {
+        "transaction_date": "14.01.2025",
+        "transaction_time": "19:45"
+      }
+    ]
+  },
+  "duplicates": {
+    "fare": [
+      "13.13 USD",
+      "13.13 USD"
+    ]
+  }
+}

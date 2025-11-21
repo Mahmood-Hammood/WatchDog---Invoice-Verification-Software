@@ -1,0 +1,60 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "guest_name": "CONSBRUCH FELIX",
+    "check_in": "08.04.2025",
+    "check_out": "09.04.2025",
+    "room_type": "2Twin Standard",
+    "room_number": "330984511",
+    "adults": 1,
+    "children": 0,
+    "issuer_name": "Garner Hotel Berlin Charlottenburg",
+    "issuer_city": "Berlin",
+    "issuer_address": "FranklinstraBe 22, 10587, Berlin, Germany",
+    "issuer_phone": "+49 30 1202400",
+    "issuer_email": "Dersy.garnerenovum-hospitalty.com",
+    "issuer_vat_id": "DE288656698",
+    "issuer_tax_id": "46/747/02782105",
+    "issuer_iban": "DE13 20040000020202899100181",
+    "issuer_bic": "COBADEFFXXX",
+    "issuer_company": "Novum Hotels Berlin West GmbH",
+    "issuer_address_company": "An der Alster 63 120099 Hamburg",
+    "issuer_registered_office": "Amtsgericht Charlottenburg HRB 1272181",
+    "issuer_managing_directors": "Samira Said, Christian Moll, Dr. Stefan Gneuss",
+    "issuer_supervisory_board_chairman": "Alexander Boye",
+    "issuer_license": "Six Continents Limited"
+  },
+  "employee_details": {
+    "name": "David Etmenan",
+    "employer_name": "Conovum AG",
+    "employer_address": "Nymphenburgerstr. 13, Munchen Bayern 80335, DE"
+  },
+  "issue_date": "08.04.2025",
+  "transaction_dates": [
+    "08.04.2025",
+    "08.04.2025",
+    "08.04.2025"
+  ],
+  "payment_details": {
+    "card_type": "MASTER",
+    "card_number": "9115",
+    "amount": 118.04,
+    "currency": "EUR"
+  },
+  "totals": {
+    "net": 0.0,
+    "vat": 0.0,
+    "gross": 0.0,
+    "total_amount": 0.0
+  },
+  "duplicates": {
+    "total_amount": [
+      0.0,
+      0.0
+    ],
+    "vat": [
+      0.0,
+      0.0
+    ]
+  }
+}

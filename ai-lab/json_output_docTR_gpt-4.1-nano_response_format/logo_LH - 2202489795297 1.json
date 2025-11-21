@@ -1,0 +1,50 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH1810",
+        "departure_time": "07.03.2023 09:00",
+        "departure_city": "Munich",
+        "destination_city": "Barcelona",
+        "destination_airport": "BCN"
+      },
+      {
+        "flight_number": "LH1809",
+        "departure_time": "09.03.2023 09:10",
+        "departure_city": "Barcelona",
+        "destination_city": "Munich",
+        "destination_airport": "MUC"
+      }
+    ],
+    "issuer_name": "Lufthansa",
+    "issuer_address": "Venloer Strale 151-153, D-50672 Koln, GERMANY",
+    "issuer_city": "Koln",
+    "issuer_country": "Germany"
+  },
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "ticket_number": "2202489795297",
+  "total_amount": 212.78,
+  "currency": "EUR",
+  "taxes_fees": 3.27,
+  "net_amount": 107.0,
+  "gross_amount": 212.78,
+  "payment_details": {
+    "payment_method": "Unknown",
+    "payment_date": "10.02.2023"
+  },
+  "tax_id": "DE5067221",
+  "transaction_dates": [
+    "10.02.2023"
+  ],
+  "additional_info": {
+    "booking_reference": "KHX6M6",
+    "status": "Confirmed",
+    "baggage_allowance": "WEULGTX2/DXEU",
+    "restrictions": "Einschrankungen",
+    "tour_code": "PKI Number"
+  }
+}

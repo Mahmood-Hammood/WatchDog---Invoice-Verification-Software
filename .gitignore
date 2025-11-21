@@ -48,3 +48,18 @@ Thumbs.db
 *.mov
 *.wmv
 
+
+# Ignore specific ai-lab files and folders
+ai-lab/json_output_4o/
+ai-lab/json_output_docTR_gpt-4.1-nano/
+ai-lab/json_output_docTR_gpt-4o_response_format/
+ai-lab/json_output_nano_only/
+ai-lab/notebook_mistral.ipynb
+ai-lab/notebook_nano_only.ipynb
+ai-lab/notebook_paddleocr.ipynb
+ai-lab/notebook_streamlit.py
+ai-lab/notebook_1.ipynb
+ai-lab/pydantic_model.py
+ai-lab/commands.md
+ai-lab/ex.ipynb
+

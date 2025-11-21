@@ -1,0 +1,98 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+    "issuer_city": "Frankfurt am Main",
+    "guest_name": "Klalsen, Mr Maximilian",
+    "check_in": "16.02.2023",
+    "check_out": "17.02.2023",
+    "room_number": "111",
+    "invoice_number": "150750",
+    "invoice_date": "17.02.2023",
+    "payment_method": "Master Card",
+    "payment_date": "16.02.2023",
+    "currency_1": "EUR",
+    "currency_2": "EUR",
+    "exchange_rate": "1",
+    "total_amount": 80.0,
+    "netto": 74.48,
+    "vat": 5.52,
+    "gross": 80.0,
+    "tax_details": [
+      {
+        "label": "VATF&B",
+        "rate": "7.00%",
+        "net": 75.42,
+        "vat": 5.52,
+        "currency": "EUR"
+      },
+      {
+        "label": "VATF F&B",
+        "rate": "7.00%",
+        "net": 0.0,
+        "vat": 0.0,
+        "currency": "EUR"
+      },
+      {
+        "label": "VAT Room",
+        "rate": "0.00%",
+        "net": 0.0,
+        "vat": 0.0,
+        "currency": "EUR"
+      },
+      {
+        "label": "USt0%",
+        "rate": "0.00%",
+        "net": 0.0,
+        "vat": 0.0,
+        "currency": "EUR"
+      }
+    ],
+    "duplicates": {
+      "total_amount": [
+        80.0,
+        80.0
+      ],
+      "netto": [
+        74.48,
+        74.48
+      ],
+      "vat": [
+        5.52,
+        5.52
+      ]
+    }
+  },
+  "employee_details": {
+    "name": "Klalsen, Mr Maximilian",
+    "address": "111"
+  },
+  "employer_details": {
+    "name": "Conovum Ag",
+    "address": "Nymphenburger Strasse 13, 80335 Munchen"
+  },
+  "issuer_details": {
+    "name": "Frasers Hospitality Frankfurt GmbH",
+    "address": "Europa-Allee 42, Frankfurt am Main 60327",
+    "bank_details": {
+      "account_name": "Frasers Hospitality Germany GmbH",
+      "bank_address": "Commerzbank, NeB 7-9, 20457 Hamburg",
+      "blz": "20040000",
+      "account_number": "621187400",
+      "iban": "DE21 2004 0000 0621187400",
+      "bic": "COBADEFFXXX"
+    },
+    "vat_id": "DE298890431",
+    "phone": "+49 69 1338877-888",
+    "fax": "+49 69 133887-999",
+    "email": "reservations.frankfurt@capribyfraser.com",
+    "website": "www.capribyfraser.com",
+    "registration_number": "HRB100989",
+    "court": "District Court Frankfurt am Main",
+    "directors": "Boon Kiong Chan, Khong Shoong Chia, Guus Bakker, Rebecca Hollants Van Loocke"
+  },
+  "transaction_dates": [
+    "16.02.2023",
+    "17.02.2023"
+  ]
+}

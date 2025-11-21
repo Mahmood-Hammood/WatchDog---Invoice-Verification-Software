@@ -1,0 +1,169 @@
+{
+  "receipt_type": "FLIGHT",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln",
+  "issuer_city": "Köln",
+  "issuer_country": "Germany",
+  "issue_date": "11.12.2024",
+  "validating_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa",
+    "Deutsche Lufthansa AG"
+  ],
+  "validating_data": "LUFTHANSA",
+  "vendor_payee": "Deutsche Lufthansa AG",
+  "booking_reference": "JRTUI3",
+  "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+  "ticket_number": [
+    "2202217302760",
+    "2202217302760"
+  ],
+  "departure_date": "14.01.2025",
+  "arrival_date": "20.01.2025",
+  "destination_city": "Minneapolis",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH95",
+        "marketing_carrier": "Lufthansa",
+        "operating_carrier": "Lufthansa",
+        "date": "14.01.2025",
+        "departure_city": "Munich",
+        "departure_airport_code": "MUC",
+        "departure_time": "08:00",
+        "arrival_city": "Frankfurt",
+        "arrival_airport_code": "FRA",
+        "status": "Confirmed",
+        "class": "P",
+        "baggage_allowance": "2PC",
+        "fare_basis": "PNCT4",
+        "not_valid_after": "14.01.2025"
+      },
+      {
+        "flight_number": "LH482",
+        "marketing_carrier": "Lufthansa",
+        "operating_carrier": "Lufthansa",
+        "date": "14.01.2025",
+        "departure_city": "Frankfurt",
+        "departure_airport_code": "FRA",
+        "departure_time": "11:15",
+        "arrival_city": "Minneapolis",
+        "arrival_airport_code": "MSP",
+        "status": "Confirmed",
+        "class": "P",
+        "baggage_allowance": "2PC",
+        "fare_basis": "PNCT4",
+        "not_valid_before": "14.01.2025"
+      },
+      {
+        "flight_number": "LH483",
+        "marketing_carrier": "Lufthansa",
+        "operating_carrier": "Lufthansa",
+        "date": "19.01.2025",
+        "departure_city": "Minneapolis",
+        "departure_airport_code": "MSP",
+        "departure_time": "15:45",
+        "arrival_city": "Frankfurt",
+        "arrival_airport_code": "FRA",
+        "status": "Confirmed",
+        "class": "P",
+        "baggage_allowance": "2PC",
+        "fare_basis": "PNCT4",
+        "not_valid_before": "19.01.2025"
+      },
+      {
+        "flight_number": "LH98",
+        "marketing_carrier": "Lufthansa",
+        "operating_carrier": "Lufthansa",
+        "date": "20.01.2025",
+        "departure_city": "Frankfurt",
+        "departure_airport_code": "FRA",
+        "departure_time": "09:15",
+        "arrival_city": "Munich",
+        "arrival_airport_code": "MUC",
+        "status": "Confirmed",
+        "class": "P",
+        "baggage_allowance": "2PC",
+        "fare_basis": "PNCT4",
+        "not_valid_before": "20.01.2025"
+      }
+    ]
+  },
+  "payment_details": {
+    "form_of_payment": "CCAX",
+    "payment_method": "Credit Card (American Express)",
+    "issuing_office": "23494332",
+    "place_of_issue": "FRANKFURT GERMANY"
+  },
+  "fare_breakdown": {
+    "fare": "EUR 2644.00",
+    "national_charge": "EUR 830.00",
+    "taxes_and_fees": [
+      {
+        "label": "XF",
+        "gross": "4.27"
+      },
+      {
+        "label": "DE",
+        "gross": "EUR 32.69"
+      },
+      {
+        "label": "0Y",
+        "gross": "EUR 70.83"
+      },
+      {
+        "label": "RA",
+        "gross": "EUR 27.11"
+      },
+      {
+        "label": "RD",
+        "gross": "EUR 54.25"
+      },
+      {
+        "label": "AY",
+        "gross": "EUR 5.31"
+      },
+      {
+        "label": "US",
+        "gross": "EUR 21.03"
+      },
+      {
+        "label": "US",
+        "gross": "EUR 21.03"
+      },
+      {
+        "label": "XA",
+        "gross": "EUR 3.52"
+      },
+      {
+        "label": "XY",
+        "gross": "EUR 6.63"
+      },
+      {
+        "label": "YC",
+        "gross": "EUR 6.82"
+      }
+    ],
+    "total": "EUR 3727.49",
+    "grand_total": "EUR 3727.49"
+  },
+  "totals": {
+    "net": "EUR 3727.49",
+    "vat": "",
+    "gross": "EUR 3727.49",
+    "total_amount": "EUR 3727.49",
+    "grand_total": "EUR 3727.49"
+  },
+  "currency_1": "EUR",
+  "transaction_dates": {
+    "transaction_begin_date": "14.01.2025",
+    "transaction_end_date": "20.01.2025",
+    "dates": [
+      "11.12.2024",
+      "14.01.2025",
+      "19.01.2025",
+      "20.01.2025",
+      "21.01.2025"
+    ]
+  }
+}

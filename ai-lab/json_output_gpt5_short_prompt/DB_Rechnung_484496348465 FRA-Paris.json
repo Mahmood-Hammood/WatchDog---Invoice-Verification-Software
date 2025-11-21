@@ -1,0 +1,87 @@
+{
+  "receipt_type": "TRAIN",
+  "invoice_number": "2024-484496348465",
+  "order_number": "484496348465",
+  "issue_date": "11.12.2024",
+  "payment_date": "11.12.2024",
+  "total_amount": "76,50€",
+  "issuer": {
+    "name": "DB Fernverkehr AG",
+    "address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+    "contact": "www.bahn.de/hilfe",
+    "vat_id": "DE260656754",
+    "tax_number": "29/001/60002",
+    "register_court": "Frankfurt am Main",
+    "register_number": "HRB 83 173",
+    "seat": "Frankfurt am Main"
+  },
+  "customer": {
+    "company": "conovum AG",
+    "contact_person": "Maximilian Klalen",
+    "address": "Nymphenburger Str. 13, 80335 Munchen"
+  },
+  "payment_details": {
+    "transaction_type": "Zahlung",
+    "payment_date": "11.12.2024",
+    "amount": "76,50€",
+    "payment_method": "Kreditkarte",
+    "card_masked": "475211XXXXXX6593"
+  },
+  "items": [
+    {
+      "date": "11.12.2024",
+      "description": "Fahrkarte Sparpreis Europa, Frankfurt(M) Flughafen Fernbf -> Paris Est, 2. Klasse, 1 Person (27-64. Jahre)",
+      "price": "71,30€",
+      "service_date": "22.01.2025",
+      "vat_rate": "17%(D)"
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierung Frankfurt(M) Flughafen Fernbf -> Mannheim Hbf, 1 Person (ab 15 Jahre)",
+      "price": "0,00€",
+      "service_date": "22.01.2025"
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierung Mannheim Hbf -> Paris Est, 1 Person (ab 15 Jahre)",
+      "price": "0,00€",
+      "service_date": "22.01.2025"
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierungsentgelt 2. Klasse",
+      "price": "5,20€",
+      "service_date": "22.01.2025",
+      "vat_rate": "17%(D)"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt (D)",
+      "rate": "7%",
+      "net": "23,60€",
+      "vat": "1,65€"
+    }
+  ],
+  "vat_breakdown": [
+    {
+      "vat": "1,31€",
+      "net": "18,74€",
+      "gross": "20,05€"
+    },
+    {
+      "vat": "0,34€",
+      "net": "4,86€",
+      "gross": "5,20€"
+    }
+  ],
+  "summary": {
+    "sum_net": "23,60€",
+    "vat_7_percent": "1,65€",
+    "partner_share": "51,25€",
+    "sum_gross": "76,50€"
+  },
+  "notes": [
+    "Dieses Dokument berechtigt nicht zur Fahrt."
+  ]
+}

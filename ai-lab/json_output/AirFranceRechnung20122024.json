@@ -1,52 +1,47 @@
 {
   "receipt_type": "FLIGHT",
-  "issuer_name": "Air France",
-  "issuer_address": "45, rue de Paris, 95747 Roissy Charles de Gaulle, Frankreich",
-  "issuer_city": "Roissy Charles de Gaulle",
-  "vat_id": "DE114105653",
   "issue_date": "23.01.2025",
-  "passenger_name": "Maximilian Klassen",
-  "employer_name": "Conovum AG",
-  "employer_address": "Nymphenburger Str. 13, 80335 München, Deutschland",
-  "employer_city": "München",
-  "employee_address": "De-Saint-Exupéry-Straße 10, 60549 Frankfurt, Deutschland",
-  "employee_city": "Frankfurt",
-  "iata_number": "23494774",
-  "ticket_number": "0572329816091",
-  "departure_date": "20.12.2024",
-  "arrival_date": "25.01.2025",
-  "flight_details": {
-    "route": "Paris / Munich",
-    "service_type": "International Air Ticket",
-    "net_amount": 78.0,
-    "vat": 0.0,
-    "surcharge": 1.5,
-    "other_taxes": 33.93,
-    "gross_amount": 113.43
-  },
-  "totals": {
-    "net": 78.0,
-    "vat": 0.0,
-    "surcharge": 1.5,
-    "other_taxes": 33.93,
-    "gross": 113.43,
-    "total_amount": 113.43
-  },
-  "payment_details": {
-    "payment_method": "American Express Karte",
-    "payment_date": "23.01.2025",
-    "paid_amount": 113.43
-  },
   "transaction_dates": [
-    {
-      "transaction_date": "20.12.2024"
-    },
-    {
-      "transaction_date": "25.01.2025"
-    }
+    "23.01.2025"
   ],
-  "carriers_found": [
+  "departure_date": "25.01.2025",
+  "arrival_date": "25.01.2025",
+  "issuer_name": "Air France",
+  "issuer_address": "45, rue de Paris, 95747 Roissy Charles de Gaulle, FRANKREICH",
+  "issuer_city": "Roissy Charles de Gaulle",
+  "issuer_country": "France",
+  "issuer_vat_id": "FR420495178",
+  "vendor_payee": "Air France",
+  "passenger_name": "MAXIMILIAN KLASSEN",
+  "destination_city": "Munchen",
+  "total_amount": 113.43,
+  "currency": "EUR",
+  "taxes": {
+    "vat": 33.93,
+    "vat_rate": "19%"
+  },
+  "amounts": {
+    "net": 78.0,
+    "vat": 33.93,
+    "gross": 113.43
+  },
+  "payment_method": "American Express Karte",
+  "payment_amount": 113.43,
+  "total_amounts": {
+    "net": 78.0,
+    "vat": 33.93,
+    "gross": 113.43
+  },
+  "tax_details": {
+    "tax_id": "DE-Mehrwertsteuersatz 19%",
+    "tax_amount": 33.93
+  },
+  "carrier_names": [
     "Air France"
   ],
-  "currency": "EUR"
+  "carrier_found": [
+    "Air France"
+  ],
+  "document_number": "AFDE0024574396",
+  "document_date": "20.12.2024"
 }

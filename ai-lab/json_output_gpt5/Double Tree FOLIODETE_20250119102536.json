@@ -1,0 +1,207 @@
+{
+  "vendor": {
+    "name": "DoubleTree by Hilton Minneapolis - Park Place",
+    "address": {
+      "street": "1500 Park Place Blvd",
+      "city": "Minneapolis",
+      "state": "MN",
+      "postalCode": "55416",
+      "country": "United States of America"
+    },
+    "telephone": "952-542-8600",
+    "fax": "952-542-8068",
+    "reservations": "www.doubletree.com or 1-800-222-TREE"
+  },
+  "guest": {
+    "name": "KLASSEN, MAXIMILIAN",
+    "company": "CONOVUM",
+    "addressLine1": "NYMPHENBURGER STR. 13",
+    "city": "MUNCHEN",
+    "postalCode": "80335",
+    "country": "GERMANY"
+  },
+  "stay": {
+    "roomNumber": "1102",
+    "ratePlanCode": "NK1",
+    "arrivalDateTime": "1/14/2025 4:11:00 PM",
+    "departureDateTime": "1/19/2025 10:25:00 AM",
+    "adults": 1,
+    "children": 0,
+    "roomRate": 126.65,
+    "confirmationNumber": "83808007",
+    "cashierId": "QCOOPERWOOD"
+  },
+  "hiltonHonors": {
+    "number": "2331938247",
+    "tier": "BLUE"
+  },
+  "folioNumber": "1179956.A",
+  "charges": [
+    {
+      "date": "1/14/2025",
+      "description": "GUEST ROOM",
+      "referenceNumber": "5298372",
+      "amount": 126.65,
+      "currency": "USD"
+    },
+    {
+      "date": "1/14/2025",
+      "description": "STATE SALES TAX",
+      "referenceNumber": "5298372",
+      "amount": 10.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/14/2025",
+      "description": "OCCUPANCY TAX",
+      "referenceNumber": "5298372",
+      "amount": 3.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/14/2025",
+      "description": "DOVER #3528",
+      "referenceNumber": "5298646",
+      "amount": 24.79,
+      "currency": "USD"
+    },
+    {
+      "date": "1/15/2025",
+      "description": "GUEST ROOM",
+      "referenceNumber": "5298827",
+      "amount": 126.65,
+      "currency": "USD"
+    },
+    {
+      "date": "1/15/2025",
+      "description": "STATE SALES TAX",
+      "referenceNumber": "5298827",
+      "amount": 10.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/15/2025",
+      "description": "OCCUPANCY TAX",
+      "referenceNumber": "5298827",
+      "amount": 3.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/15/2025",
+      "description": "DOVER #3565",
+      "referenceNumber": "5299050",
+      "amount": 22.79,
+      "currency": "USD"
+    },
+    {
+      "date": "1/15/2025",
+      "description": "DOVER #3564",
+      "referenceNumber": "5299051",
+      "amount": 24.79,
+      "currency": "USD"
+    },
+    {
+      "date": "1/16/2025",
+      "description": "GUEST ROOM",
+      "referenceNumber": "5299221",
+      "amount": 109.65,
+      "currency": "USD"
+    },
+    {
+      "date": "1/16/2025",
+      "description": "STATE SALES TAX",
+      "referenceNumber": "5299221",
+      "amount": 9.35,
+      "currency": "USD"
+    },
+    {
+      "date": "1/16/2025",
+      "description": "OCCUPANCY TAX",
+      "referenceNumber": "5299221",
+      "amount": 3.29,
+      "currency": "USD"
+    },
+    {
+      "date": "1/16/2025",
+      "description": "DOVER #3587",
+      "referenceNumber": "5299406",
+      "amount": 24.79,
+      "currency": "USD"
+    },
+    {
+      "date": "1/17/2025",
+      "description": "GUEST ROOM",
+      "referenceNumber": "5299553",
+      "amount": 126.65,
+      "currency": "USD"
+    },
+    {
+      "date": "1/17/2025",
+      "description": "STATE SALES TAX",
+      "referenceNumber": "5299553",
+      "amount": 10.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/17/2025",
+      "description": "OCCUPANCY TAX",
+      "referenceNumber": "5299553",
+      "amount": 3.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/18/2025",
+      "description": "GUEST ROOM",
+      "referenceNumber": "5299785",
+      "amount": 126.65,
+      "currency": "USD"
+    },
+    {
+      "date": "1/18/2025",
+      "description": "STATE SALES TAX",
+      "referenceNumber": "5299785",
+      "amount": 10.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/18/2025",
+      "description": "OCCUPANCY TAX",
+      "referenceNumber": "5299785",
+      "amount": 3.8,
+      "currency": "USD"
+    },
+    {
+      "date": "1/19/2025",
+      "description": "DOVER #3621",
+      "referenceNumber": "5299930",
+      "amount": 22.79,
+      "currency": "USD"
+    }
+  ],
+  "payments": [
+    {
+      "date": "1/19/2025",
+      "method": "American Express",
+      "maskedCard": "AX *1004",
+      "amount": 807.24,
+      "currency": "USD",
+      "referenceNumber": "5299945",
+      "approvalCode": "189823",
+      "transactionId": "5299945",
+      "merchantId": "3221164858",
+      "expDate": "12/28",
+      "transactionType": "Sale"
+    }
+  ],
+  "totals": {
+    "roomChargesTotal": 616.25,
+    "stateSalesTaxTotal": 52.55,
+    "occupancyTaxTotal": 18.49,
+    "otherChargesTotal": 119.95,
+    "totalCharges": 807.24,
+    "totalPayments": 807.24,
+    "balance": 0
+  },
+  "currency": "USD",
+  "notes": "Hilton Honors stays are posted within 72 hours of checkout."
+}

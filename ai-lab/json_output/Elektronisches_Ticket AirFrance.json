@@ -1,0 +1,30 @@
+{
+  "receipt_type": "FLIGHT",
+  "flight_details": {
+    "passenger_name": "MAXIMILIAN KLASSEN",
+    "ticket_number": "0572329816091",
+    "booking_reference": "WC6D89",
+    "departure_date": "25.01.2023",
+    "departure_time": "08:30",
+    "departure_city": "Paris",
+    "departure_airport": "Aéroport Charles de Gaulle 2F",
+    "arrival_date": "25.01.2023",
+    "arrival_time": "10:00",
+    "destination_city": "Munich",
+    "destination_airport": "Munich Airport",
+    "flight_number": "AF1422",
+    "operating_carrier": "Air France",
+    "marketing_carrier": "Air France",
+    "class": "Economy",
+    "status": "OK",
+    "baggage_allowance": "No baggage"
+  },
+  "issuer_name": "Air France",
+  "issuer_website": "http://www.airfrance.com",
+  "issuer_phone": "+49(0)6929993772",
+  "issue_date": null,
+  "totals": {
+    "total_amount": null
+  },
+  "transaction_dates": []
+}

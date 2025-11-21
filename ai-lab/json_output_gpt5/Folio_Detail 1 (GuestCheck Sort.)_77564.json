@@ -1,0 +1,87 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "Maritim Hotel Ingolstadt",
+  "issuer_address": "Schloflande 24, 85049 Ingolstadt",
+  "issuer_city": "Ingolstadt",
+  "target_city": "Ingolstadt",
+  "issuer_country": "Germany",
+  "issuer_phone": "0049 841 88178220",
+  "issuer_fax": "0049 8418 88178 555",
+  "issuer_website": "www.maritim.de",
+  "document_title": "Rechnung",
+  "invoice_number": "ING 77564",
+  "issue_date": "21.05.2025",
+  "page": "1/1",
+  "buyer_name": "conovum Rosenheim",
+  "buyer_address": "Sonnenstr. 3, 83022 Rosenheim",
+  "buyer_city": "Rosenheim",
+  "buyer_country": "Germany",
+  "guest_name": "Herr Felix Consbruch",
+  "hotel_details": {
+    "check-in": "19.05.2025",
+    "check-out": "21.05.2025",
+    "room_number": "527",
+    "items": [
+      {
+        "date": "19.05.2025",
+        "description": "Arrangement",
+        "debit": "141.00€"
+      },
+      {
+        "date": "19.05.2025",
+        "description": "Mastercard online",
+        "credit": "282.00€"
+      },
+      {
+        "date": "20.05.2025",
+        "description": "Arrangement",
+        "debit": "141.00€"
+      }
+    ]
+  },
+  "payment_details": {
+    "payment_method": "Kreditkarte",
+    "card_type": "Mastercard",
+    "card_mask": "XXXXXXXXXXXX9115",
+    "card_last4": "9115",
+    "payment_date": "19.05.2025",
+    "payment_time": "16:09:43",
+    "approval_code": "69237900",
+    "transaction_number": "154052X27821"
+  },
+  "transaction_dates": {
+    "transaction_begin_date": "21.05.2025",
+    "transaction_begin_time": "10:29:54",
+    "transaction_end_date": "21.05.2025",
+    "transaction_end_time": "10:29:54",
+    "transaction_date": "19.05.2025"
+  },
+  "taxes_and_fees": [
+    {
+      "label": "MwSt. 19 %",
+      "rate": "19%",
+      "net": "17.65€",
+      "gross": "21.00€",
+      "vat": "3.35€"
+    },
+    {
+      "label": "MwSt. 7%",
+      "rate": "7%",
+      "net": "243.93€",
+      "gross": "261.00€",
+      "vat": "17.07€"
+    }
+  ],
+  "totals": {
+    "total_amount": "282.00€",
+    "open_balance": "0.00€"
+  },
+  "currency_1": "€",
+  "iban": "DE40 1001 0010 0834 9241 31",
+  "bic": "PBNKDEFF",
+  "tax_number": "5313/5729/0016",
+  "issuer_legal_name": "Maritim Hotelgesellschaft mbH",
+  "issuer_legal_city": "Timmendorfer Strand",
+  "register_court": "AGI Lubeck",
+  "tse_id": "9f1a4c78"
+}

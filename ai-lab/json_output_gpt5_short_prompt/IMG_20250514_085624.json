@@ -1,0 +1,85 @@
+{
+  "receipt_type": "FOOD",
+  "issuer": {
+    "name": "Augustiner Keller",
+    "address": "Arnulfstrabe 52, 80385 Munchen",
+    "phone": "+49 (0189 594393",
+    "website": "WIW. auoustinerkeller.d de"
+  },
+  "vat_id": "DE223977082",
+  "waiter_id": "203",
+  "table": "4203",
+  "operator": "Bediener 3",
+  "items": [
+    {
+      "description": "Keller Kas",
+      "quantity": "1",
+      "price": "3,90"
+    },
+    {
+      "description": "Wui stsalat",
+      "quantity": "1",
+      "price": "6,90"
+    },
+    {
+      "description": "Ketchup",
+      "quantity": "3",
+      "price": "0,20"
+    },
+    {
+      "description": "- Portion Pommes",
+      "quantity": "2",
+      "price": "7,8"
+    },
+    {
+      "description": "Breze gross",
+      "quantity": "2",
+      "price": "13,80"
+    },
+    {
+      "description": "Mass Edelstoff",
+      "quantity": "1",
+      "price": "8,60"
+    },
+    {
+      "description": "Mass Radler",
+      "quantity": "1",
+      "price": "8,60"
+    },
+    {
+      "description": "Kleines Wasser",
+      "quantity": "1",
+      "price": "2,90"
+    },
+    {
+      "description": "Rhabarberschorle",
+      "quantity": "1",
+      "price": "3,90"
+    },
+    {
+      "description": "WW-Schorle",
+      "quantity": "10.5",
+      "price": "7,50"
+    }
+  ],
+  "subtotal": "78,10",
+  "total_amount": "78,10",
+  "payment_method": "Karte",
+  "paid_amount": "78,10",
+  "taxes_and_fees": [
+    {
+      "label": "MwSt.",
+      "rate": "19",
+      "net": "65,63",
+      "gross": "78,10",
+      "vat": "12,47"
+    }
+  ],
+  "net_amount": "65,63",
+  "vat_amount": "12,47",
+  "gross_amount": "78,10",
+  "issue_date": "13.05.2025",
+  "issue_time": "17:17",
+  "receipt_number": "2980086",
+  "message": "Wir danken fur Ihren Besuch!"
+}

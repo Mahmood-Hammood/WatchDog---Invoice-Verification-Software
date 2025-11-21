@@ -1,0 +1,113 @@
+{
+  "receipt_type": "FLIGHT",
+  "flight_details": {
+    "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+    "ticket_number": [
+      "2352489795297",
+      "2202489795297"
+    ],
+    "booking_reference": "KHX6M6",
+    "issuer_name": "Lufthansa",
+    "marketing_carrier": "LH",
+    "operating_carrier": [
+      "LH",
+      "LH"
+    ],
+    "validating_carrier": "LH",
+    "carriers_found": [
+      "Lufthansa"
+    ],
+    "trips": [
+      {
+        "departure_date": "07.03.2023",
+        "departure_time": "09:00",
+        "departure_city": "Munich/MUC",
+        "destination_city": "Barcelona/BCN",
+        "flight_number": "LH1810",
+        "fare_basis": "WEULGTX2/DXEU",
+        "status_class": "W",
+        "baggage_allowance": "OPC"
+      },
+      {
+        "departure_date": "09.03.2023",
+        "departure_time": "09:10",
+        "departure_city": "Barcelona/BCN",
+        "destination_city": "Munich/MUC",
+        "flight_number": "LH1809",
+        "fare_basis": "SEULGTX2/DXEU",
+        "status_class": "S",
+        "baggage_allowance": "OPC"
+      }
+    ]
+  },
+  "transaction_dates": [
+    "07.03.2023",
+    "09.03.2023",
+    "10.02.2023",
+    "09.03.2023"
+  ],
+  "issue_date": "09.03.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "destination_city": "Barcelona",
+  "payment_details": {
+    "payment_method": "MSIB",
+    "currency_1": "EUR",
+    "currency_2": "EUR",
+    "exchange_rate": "1",
+    "total_amount": 212.78,
+    "net": 212.78,
+    "vat": 0,
+    "gross": 212.78,
+    "taxes_and_fees": [
+      {
+        "label": "QV",
+        "rate": 3.27
+      },
+      {
+        "label": "DE",
+        "rate": 9.1
+      },
+      {
+        "label": "OY",
+        "rate": 12.73
+      },
+      {
+        "label": "RA",
+        "rate": 23.53
+      },
+      {
+        "label": "JD",
+        "rate": 13.52
+      },
+      {
+        "label": "OG",
+        "rate": 0.63
+      }
+    ]
+  },
+  "issuer_details": {
+    "issuer_name": "Deutsche Lufthansa AG",
+    "issuer_address": "Venloer Str. 151-153, D-50672 Köln",
+    "issuer_city": "Köln",
+    "vat_id": "DE",
+    "email": "www.lufthansa.com",
+    "website": "www.lufthansa.com"
+  },
+  "totals": {
+    "net": 212.78,
+    "vat": 0,
+    "gross": 212.78,
+    "total_amount": 212.78
+  },
+  "duplicates": {
+    "ticket_number": [
+      "2352489795297",
+      "2202489795297"
+    ],
+    "date_of_issue": [
+      "09.03.2023",
+      "09.03.2023"
+    ]
+  }
+}

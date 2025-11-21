@@ -1,0 +1,56 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "25.01.2025",
+  "total_amount": 24.39,
+  "currency": "EUR",
+  "payment_details": {
+    "payment_method": "Credit Card",
+    "card_type": "VISA",
+    "card_last_digits": "77831",
+    "auth_no": "517377",
+    "auth_expiry": "2025/02/21"
+  },
+  "client": {
+    "name": "Mr Maximilian Klassen",
+    "address": "Nymphenburger Str. 13, Muenchen 80335, Germany"
+  },
+  "issuer": {
+    "name": "citadines",
+    "address": "1-81 boulevard de Neuilly Courbevoie 92400",
+    "city": "Courbevoie",
+    "country": "France",
+    "vat_id": "FR56321263659",
+    "siret": "32126365900021",
+    "rcs": "Nanterre 321 263659"
+  },
+  "hotel_details": {
+    "reservation_number": "12069499",
+    "check_in": "22.01.2025",
+    "check_out": "25.01.2025",
+    "guest_name": "Mr Maximilian Klassen",
+    "room_type": "Studio Deluxe with Balcony",
+    "address": "Nymphenburger Str. 13, Muenchen 80335, Germany"
+  },
+  "charges": [
+    {
+      "date": "24.01.2025",
+      "description": "Breakfast France",
+      "quantity": 1,
+      "unit_price": 24.39,
+      "total_ht": 24.39,
+      "total_ttc": 24.39,
+      "vat": 0.25,
+      "taxes": {
+        "Paris Taxe additionnelle": 0.25,
+        "Paris Taxe de séjour": 2.5,
+        "Paris Taxe régionale": 5.38
+      }
+    }
+  ],
+  "taxes": {
+    "total_taxes": 8.38
+  },
+  "transaction_dates": [
+    "24.01.2025"
+  ]
+}

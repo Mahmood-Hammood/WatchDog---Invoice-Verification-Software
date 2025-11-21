@@ -1,0 +1,198 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "DOUBLETREE BY HILTON MINNEAPOLIS-PARK PLACE",
+  "issuer_address": "1500 Park Place Blvd, Minneapolis, MN 55416, United States of America",
+  "issuer_city": "Minneapolis",
+  "issuer_country": "United States of America",
+  "issuer_phone": "+1-952-542-8600",
+  "issuer_email_or_website": "www.doubletree.com",
+  "issue_date": "19.01.2025",
+  "confirmation_number": "83808007",
+  "cashier_id": "1102/NK1",
+  "guest_name": "Maximilian Klassen",
+  "guest_address": "Nymphenburger Str. 13, 80335 München, Germany",
+  "company_name": "Conovum",
+  "room_number": "2331938247",
+  "room_rate": "126.65",
+  "check_in": "14.01.2025",
+  "check_out": "19.01.2025",
+  "adults_children": "1/0",
+  "vat_id": null,
+  "payment_method": {
+    "card_type": "AX",
+    "card_last_four_digits": "1004",
+    "approval_code": "189823",
+    "transaction_id": "5299945",
+    "merchant_id": "3221164858",
+    "expiration_date": "12/28",
+    "transaction_type": "Sale"
+  },
+  "items": [
+    {
+      "date": "14.01.2025",
+      "description": "GUEST ROOM",
+      "reference_number": "5298372",
+      "charges": "126.65 USD"
+    },
+    {
+      "date": "14.01.2025",
+      "description": "STATE SALES TAX",
+      "reference_number": "5298372",
+      "charges": "10.80 USD"
+    },
+    {
+      "date": "14.01.2025",
+      "description": "OCCUPANCY TAX",
+      "reference_number": "5298372",
+      "charges": "3.80 USD"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "DOVER #3528",
+      "reference_number": "5298372",
+      "charges": "24.79 USD"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "GUEST ROOM",
+      "reference_number": "5298646",
+      "charges": "126.65 USD"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "STATE SALES TAX",
+      "reference_number": "5298827",
+      "charges": "10.80 USD"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "OCCUPANCY TAX",
+      "reference_number": "5298827",
+      "charges": "3.80 USD"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "DOVER #3565",
+      "reference_number": "5298827",
+      "charges": "22.79 USD"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "DOVER #3564",
+      "reference_number": "5299050",
+      "charges": "24.79 USD"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "GUEST ROOM",
+      "reference_number": "5299051",
+      "charges": "109.65 USD"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "STATE SALES TAX",
+      "reference_number": "5299221",
+      "charges": "9.35 USD"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "OCCUPANCY TAX",
+      "reference_number": "5299221",
+      "charges": "3.29 USD"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "DOVER #3587",
+      "reference_number": "5299221",
+      "charges": "24.79 USD"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "GUEST ROOM",
+      "reference_number": "5299406",
+      "charges": "126.65 USD"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "STATE SALES TAX",
+      "reference_number": "5299553",
+      "charges": "10.80 USD"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "OCCUPANCY TAX",
+      "reference_number": "5299553",
+      "charges": "3.80 USD"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "GUEST ROOM",
+      "reference_number": "5299785",
+      "charges": "126.65 USD"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "STATE SALES TAX",
+      "reference_number": "5299785",
+      "charges": "10.80 USD"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "OCCUPANCY TAX",
+      "reference_number": "5299785",
+      "charges": "3.80 USD"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "DOVER #3621",
+      "reference_number": "5299785",
+      "charges": "22.79 USD"
+    }
+  ],
+  "totals": {
+    "total_amount": "$807.24 USD",
+    "balance": "$0.00 USD"
+  },
+  "transaction_dates": [
+    {
+      "transaction_date": "14.01.2025",
+      "transaction_id": "5298372"
+    },
+    {
+      "transaction_date": "15.01.2025",
+      "transaction_id": "5298646"
+    },
+    {
+      "transaction_date": "15.01.2025",
+      "transaction_id": "5298827"
+    },
+    {
+      "transaction_date": "15.01.2025",
+      "transaction_id": "5299050"
+    },
+    {
+      "transaction_date": "16.01.2025",
+      "transaction_id": "5299051"
+    },
+    {
+      "transaction_date": "16.01.2025",
+      "transaction_id": "5299221"
+    },
+    {
+      "transaction_date": "17.01.2025",
+      "transaction_id": "5299406"
+    },
+    {
+      "transaction_date": "17.01.2025",
+      "transaction_id": "5299553"
+    },
+    {
+      "transaction_date": "18.01.2025",
+      "transaction_id": "5299785"
+    },
+    {
+      "transaction_date": "19.01.2025",
+      "transaction_id": "5299945"
+    }
+  ]
+}

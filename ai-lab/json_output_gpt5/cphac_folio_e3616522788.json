@@ -1,0 +1,122 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "Sky Hotel Copenhagen AS",
+  "brand_name": "AC Hotels Marriott",
+  "invoice_title": "INFORMATION INVOICE",
+  "issuer_address": "Center Boulevard 5, 2300 Kobenhavns S",
+  "issuer_city": "Kobenhavns S",
+  "target_city": "Kobenhavns S",
+  "country_of_issuer": "Denmark",
+  "issuer_tax_id": "CVR-nr. 3793983 38",
+  "issue_date": "06.11.2024",
+  "currency_1": "DKK",
+  "hotel_details": {
+    "guest_name": "Felix Consbruch",
+    "guest_address": "Sonnenstrasse 5a, 83022 Rosenheim, Germany",
+    "room_no": "1114",
+    "booking_no": "74520495",
+    "cashier": "2714",
+    "folio_no": "756366",
+    "invoice_number": "756366",
+    "loyalty_program": "Marriott Rewards XXXXX0386",
+    "check_in": "03.11.2024",
+    "check_out": "06.11.2024",
+    "items": [
+      {
+        "date": "03.11.2024",
+        "description": "Accommodation",
+        "currency": "DKK",
+        "amount": "904.40 DKK"
+      },
+      {
+        "date": "04.11.2024",
+        "description": "Accommodation",
+        "currency": "DKK"
+      },
+      {
+        "date": "05.11.2024",
+        "description": "Accommodation",
+        "currency": "DKK"
+      },
+      {
+        "date": "04.11.2024",
+        "description": "\"Breakfast\" Breakfast Food",
+        "currency": "DKK",
+        "amount": "195.00 DKK",
+        "room_check": "Room# 1114 CHECK# 1011005"
+      },
+      {
+        "date": "05.11.2024",
+        "description": "\"Breakfast\" Breakfast Food",
+        "currency": "DKK",
+        "amount": "195.00 DKK",
+        "room_check": "Room# 1114: CHECK# 1011075"
+      },
+      {
+        "date": "06.11.2024",
+        "description": "\"Breakfast\" Breakfast Food",
+        "currency": "DKK",
+        "amount": "195.00 DKK",
+        "room_check": "Room# 1114: CHECK# 1011121"
+      }
+    ],
+    "payments": [
+      {
+        "date": "06.11.2024",
+        "method": "Master Card / Euro Card",
+        "card_number_masked": "XXXXXXXXXXXX5588",
+        "card_expiry": "XX/XX"
+      }
+    ]
+  },
+  "totals": {
+    "gross": "4186.45 DKK",
+    "net": "3349.16 DKK",
+    "vat": "837.29 DKK",
+    "total_amount": "4186.45 DKK",
+    "balance": "0.00 DKK"
+  },
+  "taxes_and_fees": [
+    {
+      "label": "Food & Beverage VAT 25%",
+      "amount_incl": "585.00 DKK",
+      "amount_excl": "468.00 DKK",
+      "vat": "117.00 DKK"
+    },
+    {
+      "label": "Other services VAT 25%",
+      "amount_incl": "3507.70 DKK",
+      "amount_excl": "2806.16 DKK",
+      "vat": "701.54 DKK"
+    },
+    {
+      "label": "VAT 25%",
+      "amount_incl": "93.75 DKK",
+      "amount_excl": "75.00 DKK",
+      "vat": "18.75 DKK"
+    }
+  ],
+  "other_visible_amounts": [
+    "904.40 DKK",
+    "195.00 DKK",
+    "1388.90 DKK",
+    "195.00 DKK",
+    "1308.15 DKK",
+    "195.00 DKK",
+    "4186.45 DKK",
+    "0.00 DKK",
+    "3,349.1 .16 DKK",
+    "4,186.45",
+    "3,349.16"
+  ],
+  "transaction_dates": {
+    "transaction_begin_date": "03.11.2024",
+    "transaction_end_date": "06.11.2024",
+    "dates": [
+      "03.11.2024",
+      "04.11.2024",
+      "05.11.2024",
+      "06.11.2024"
+    ]
+  }
+}

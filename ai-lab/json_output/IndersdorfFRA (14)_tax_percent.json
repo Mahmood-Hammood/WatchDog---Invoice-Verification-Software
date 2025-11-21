@@ -1,0 +1,40 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "24.11.2022",
+  "transaction_dates": {
+    "transaction_date": "22.11.2022"
+  },
+  "train_details": {
+    "trip_segments": [
+      {
+        "date": "22.11.2022",
+        "from": "Frankfurt (Main) Hauptbahnhof tief",
+        "to": "unknown",
+        "time": "22:24"
+      }
+    ],
+    "destination_city": "Frankfurt (Main)"
+  },
+  "seller": {
+    "name": "DB Vertrieb GmbH",
+    "address": "Europa-Allee 78. 84, 60486 Frankfurt a. M.",
+    "tax_id": "DE814160246"
+  },
+  "buyer": {
+    "name": "Herr Maximilian KlaBen",
+    "address": "Ludwig-Thoma-Str. 41, 85229 Markt Indersdorf"
+  },
+  "amounts": {
+    "net_amount": 5.23,
+    "vat": 0.57,
+    "gross_amount": 5.8
+  },
+  "totals": {
+    "net": 5.23,
+    "vat": 0.57,
+    "gross": 5.8,
+    "total_amount": 5.8
+  },
+  "payment_method": "Lastschrift",
+  "currency": "EUR"
+}

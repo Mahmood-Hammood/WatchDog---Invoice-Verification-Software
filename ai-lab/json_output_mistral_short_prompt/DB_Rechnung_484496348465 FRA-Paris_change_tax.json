@@ -1,0 +1,79 @@
+{
+  "receipt_type": "TRAIN",
+  "total_amount": "76,50 €",
+  "vat_id": "29/001/60002",
+  "issue_date": "11.12.2024",
+  "payment_date": "11.12.24",
+  "order_number": "484496348465",
+  "invoice_number": "2024-48449634846",
+  "issuer": {
+    "name": "DB Fernverkehr AG",
+    "address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+    "contact": "www.bahn.de/hilfe",
+    "tax_id": "USt-IdNr",
+    "registration_number": "HRB 83 173"
+  },
+  "customer": {
+    "name": "Maximilian KlaBen",
+    "address": "Nymphenburger Str. 13, 80335 Munchen"
+  },
+  "items": [
+    {
+      "description": "Fahrkarte Sparpreis Europa, 71,30 €",
+      "date": "11.12.24",
+      "net_amount": "71,30 €",
+      "gross_amount": "78,05 €",
+      "vat_amount": "6,75 €",
+      "details": "Frankfurt (M) Flughafen Fernbf to Paris Est, 2. Klasse, 1 Person (27-64 Jahre)"
+    },
+    {
+      "description": "Reservierung Frankfurt (M)",
+      "date": "11.12.24",
+      "net_amount": "0,00 €",
+      "gross_amount": "0,00 €",
+      "vat_amount": "0,00 €"
+    },
+    {
+      "description": "Reservierung Mannheim Hbf",
+      "date": "11.12.24",
+      "net_amount": "0,00 €",
+      "gross_amount": "0,00 €",
+      "vat_amount": "0,00 €"
+    },
+    {
+      "description": "Reservierungsentgelt 2. Klasse",
+      "date": "11.12.24",
+      "net_amount": "5,20 €",
+      "gross_amount": "5,20 €",
+      "vat_amount": "0,00 €"
+    },
+    {
+      "description": "Partneranteile",
+      "date": "11.12.24",
+      "net_amount": "51,25 €",
+      "gross_amount": "51,25 €",
+      "vat_amount": "0,00 €"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt",
+      "rate": "7%",
+      "net": "71,30 €",
+      "gross": "78,05 €",
+      "vat": "6,75 €"
+    }
+  ],
+  "payment_information": {
+    "date": "11.12.24",
+    "type": "Zahlung",
+    "amount": "76,50 €",
+    "method": "Kreditkarte 475211XXXXXX6593"
+  },
+  "departure_date": "22.01.25",
+  "arrival_date": "",
+  "check_in": "",
+  "check_out": "",
+  "flight_number": "",
+  "flight_details": ""
+}

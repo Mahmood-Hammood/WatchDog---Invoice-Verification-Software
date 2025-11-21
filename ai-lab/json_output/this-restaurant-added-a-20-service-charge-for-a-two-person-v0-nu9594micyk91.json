@@ -1,0 +1,68 @@
+{
+  "receipt_type": "FOOD",
+  "issue_date": "30.08.2022",
+  "transaction_dates": [
+    "30.08.2022 20:14"
+  ],
+  "restaurant_name": "Mai Thai",
+  "restaurant_address": "6 King St., Alexandria, VA 22314",
+  "phone_number": "(703) 548-0600",
+  "fax_number": "(703) 548-6060",
+  "tax_id": null,
+  "payment_method": "VISA",
+  "card_type": "VISA",
+  "transaction_type": "SALE",
+  "table_number": "92",
+  "guest": 15,
+  "transaction_number": "22",
+  "server": "Ann15",
+  "items": [
+    {
+      "name": "Singha",
+      "quantity": 1,
+      "unit_price": 6.95,
+      "total_price": 16.95
+    },
+    {
+      "name": "HONEY CHICKEN",
+      "quantity": 1,
+      "unit_price": 16.95,
+      "total_price": 16.95
+    },
+    {
+      "name": "CHICKEN PEANUT",
+      "quantity": 1,
+      "unit_price": 20.0,
+      "total_price": 20.0
+    }
+  ],
+  "subtotal": 40.85,
+  "taxes_and_fees": [
+    {
+      "label": "Tax",
+      "rate": null,
+      "net": 40.85,
+      "vat": null
+    }
+  ],
+  "total_amount": 53.51,
+  "gratuitiy": 0,
+  "tip_amount": null,
+  "total_due": 63.51,
+  "gratuity_suggestion": [
+    {
+      "percentage": 20.0,
+      "amount": 10.7
+    },
+    {
+      "percentage": 18.0,
+      "amount": 9.63
+    }
+  ],
+  "totals": {
+    "net": 40.85,
+    "vat": null,
+    "gross": 53.51,
+    "total_amount": 53.51
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "receipt_type": "FLIGHT",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "brand": "Lufthansa",
+  "issuer_address": [
+    "Venloer StraRe 151-153, D-50672 Koln",
+    "Venloer StraRe 151-153, D-50672 Koln"
+  ],
+  "issuer_city": "Koln",
+  "issuer_country": "Germany",
+  "place_of_issue": "FRANKFURT GERMANY",
+  "issuing_office": "23499221",
+  "issue_date": "10.02.2023",
+  "vendor_payee": "Deutsche Lufthansa AG",
+  "validating_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa"
+  ],
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "booking_reference": "KHX6M6",
+  "ticket_number": [
+    "0572489795297",
+    "2202489795297"
+  ],
+  "destination_city": "Barcelona",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "from_city": "Munich",
+        "from_airport_code": "MUC",
+        "to_city": "Barcelona",
+        "to_airport_code": "BCN",
+        "flight_number": "AH1810",
+        "date": "07.03.2023",
+        "departure_time": "09:00",
+        "status": "Confirmed",
+        "class": "W",
+        "baggage_allowance": "OPC",
+        "not_valid_after": "07.03.2023",
+        "fare_basis": "WEULGTX2/DXEU"
+      },
+      {
+        "from_city": "Barcelona",
+        "from_airport_code": "BCN",
+        "to_city": "Munich",
+        "to_airport_code": "MUC",
+        "flight_number": "AH1809",
+        "date": "09.03.2023",
+        "departure_time": "09:10",
+        "status": "Confirmed",
+        "class": "S",
+        "baggage_allowance": "OPC",
+        "not_valid_before": "09.03.2023",
+        "fare_basis": "SEULGTX2/DXEU"
+      }
+    ]
+  },
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "09.03.2023"
+  },
+  "fare_details": {
+    "fare": "EUR 107.00",
+    "national_international_charge": "EUR 43.00",
+    "total": "EUR 212.78",
+    "airline_service_fees": "EUR 212.78"
+  },
+  "taxes_and_fees": [
+    {
+      "label": "QV",
+      "gross": "EUR 3.27"
+    },
+    {
+      "label": "DE",
+      "gross": "EUR 90.1"
+    },
+    {
+      "label": "OY",
+      "gross": "EUR 12.73"
+    },
+    {
+      "label": "RA",
+      "gross": "EUR 23.53"
+    },
+    {
+      "label": "JD",
+      "gross": "EUR 13.52"
+    }
+  ],
+  "totals": {
+    "net": "EUR 212",
+    "gross": "EUR 212",
+    "total_amount": "EUR 212.78"
+  },
+  "currency_1": "EUR",
+  "transaction_dates": [
+    {
+      "label": "date_of_issue",
+      "date": "10.02.2023"
+    },
+    {
+      "label": "travel_date_outbound",
+      "date": "07.03.2023"
+    },
+    {
+      "label": "travel_date_return",
+      "date": "09.03.2023"
+    },
+    {
+      "label": "not_valid_after_outbound",
+      "date": "07.03.2023"
+    },
+    {
+      "label": "not_valid_before_return",
+      "date": "09.03.2023"
+    },
+    {
+      "label": "printed_date",
+      "date": "09.03.2023"
+    }
+  ]
+}

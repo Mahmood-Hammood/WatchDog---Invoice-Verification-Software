@@ -1,0 +1,97 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "Augustiner Keller",
+  "issuer_address": "Arnulfstrabe 52, 80385 Munchen",
+  "issuer_city": "Munchen",
+  "target_city": "Munchen",
+  "issuer_phone": "+49 (0189 594393",
+  "issuer_website": "WIW. auoustinerkeller.d de",
+  "issuer_country": "Germany",
+  "vat_id": "DE223977082",
+  "issue_date": "13.05.2025",
+  "payment_date": "13.05.2025",
+  "payment_method": "Karte",
+  "receipt_number": "2980086",
+  "table_number": "4203",
+  "waiter": "Kellner 203",
+  "operator": "KELLNER SB Bediener 3 S",
+  "currency_1": "EUR",
+  "food_details": {
+    "items": [
+      {
+        "description": "Keller Kas",
+        "quantity": 1
+      },
+      {
+        "description": "Wui stsalat",
+        "quantity": 1
+      },
+      {
+        "description": "Ketchup",
+        "quantity": 3
+      },
+      {
+        "description": "Portion Pommes",
+        "quantity": 2
+      },
+      {
+        "description": "Breze gross",
+        "quantity": 2
+      },
+      {
+        "description": "Mass Edelstoff",
+        "quantity": 1
+      },
+      {
+        "description": "Mass Radler",
+        "quantity": 1
+      },
+      {
+        "description": "Kleines Wasser",
+        "quantity": 1
+      },
+      {
+        "description": "Rhabarberschorle",
+        "quantity": 1
+      },
+      {
+        "description": "WW-Schorle",
+        "quantity": 1,
+        "size": "0.5"
+      }
+    ],
+    "subtotal": 78.1
+  },
+  "totals": {
+    "net": 65.63,
+    "vat": 12.47,
+    "vat_rate_percent": 19,
+    "gross": 78.1,
+    "total_amount": 78.1,
+    "subtotal": 78.1,
+    "paid_total": 78.1
+  },
+  "transaction_dates": [
+    {
+      "transaction_date": "13.05.2025",
+      "transaction_time": "17:17"
+    }
+  ],
+  "amounts_listed": [
+    0.2,
+    3.9,
+    6.9,
+    7.8,
+    13.8,
+    8.6,
+    8.6,
+    2.9,
+    3.9,
+    7.5,
+    78.1,
+    78.1,
+    78.1,
+    65.63,
+    12.47
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "16.02.2023",
+  "total_amount": 80.0,
+  "currency": "EUR",
+  "amounts": {
+    "net": 74.48,
+    "vat": 5.52,
+    "gross": 80.0
+  },
+  "vat_id": "DE298890431",
+  "seller": {
+    "name": "Frasers Hospitality Frankfurt GmbH",
+    "address": "Europa-Allee 42 Frankfurt am Main 60327",
+    "country": "Germany",
+    "tax_id": "DE298890431"
+  },
+  "buyer": {
+    "name": "Klalsen, Mr Maximilian",
+    "address": "Nymphenburger Strasse 13, 80335 Munich",
+    "country": "Germany"
+  },
+  "hotel_details": {
+    "guest_name": "Klalsen, Mr Maximilian",
+    "check_in": "16.02.2023",
+    "check_out": "17.02.2023"
+  },
+  "payment_method": "Master Card",
+  "transaction_dates": [
+    "16.02.2023",
+    "17.02.2023"
+  ],
+  "reference": "61651608-1",
+  "additional_info": {
+    "revenue_code": "Gesamt",
+    "debtor_reference": "Debitoren-Abrechnungsreferenz",
+    "printed_at": "17-FEB-2023 06:31"
+  }
+}

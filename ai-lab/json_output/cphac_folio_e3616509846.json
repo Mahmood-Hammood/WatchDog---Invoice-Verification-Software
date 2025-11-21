@@ -1,60 +1,57 @@
 {
   "receipt_type": "HOTEL",
-  "employer_address": {
-    "company_name": "Conovum AG",
-    "address": "Nymphenburger Str. 13, 80335 Muenchen",
-    "country": "Germany"
-  },
-  "employee_address": {
-    "name": "Maximilian Klassen"
-  },
-  "issuer_address": {
-    "hotel_name": "ACBella Sky Hotel Copenhagen AS",
-    "address": "Center Boulevard 5, 2300 Kobenhavn S, Denmark",
-    "phone": "+45 3247 73000",
-    "fax": "+45 3247 3001"
-  },
   "guest_name": "Maximilian Klassen",
-  "check_in": "2024-11-04",
-  "check_out": "2024-11-06",
-  "booking_number": "95011509",
-  "folio_no": "756128",
-  "vat_id": "DK37939838",
-  "total_amount": 2790.0,
-  "currency": "DKK",
-  "issue_date": "2024-11-06",
-  "charges": [
+  "issuer_name": "AC Hotels Marriott",
+  "issuer_address": "ACE Bella Sky Center, Copenhagen AIS, Kobenhavns",
+  "issuer_city": "Copenhagen",
+  "issuer_country": "Denmark",
+  "vat_id": null,
+  "issue_date": "04.11.2024",
+  "check_in": "04.11.2024",
+  "check_out": "06.11.2024",
+  "room_no": "0332",
+  "booking_no": "95011509",
+  "folio_no": "2713-756128",
+  "payment_details": {
+    "payment_method": "Visa Card",
+    "payment_date": "06.11.2024",
+    "balance": 0.0
+  },
+  "totals": {
+    "total_incl_vat": 2790.0,
+    "total_excl_vat": 2232.0,
+    "total_vat": 558.0,
+    "currency": "DKK"
+  },
+  "vat_details": {
+    "vat_25_percent": {
+      "amount_incl_vat": 2790.0,
+      "amount_excl_vat": 2232.0,
+      "vat_amount": 558.0
+    },
+    "food_and_beverage_vat_25_percent": {
+      "amount_incl_vat": 2370.0,
+      "amount_excl_vat": 1870.0,
+      "vat_amount": 312.0
+    },
+    "other_services_vat_25_percent": {
+      "amount_incl_vat": 467.5,
+      "amount_excl_vat": 390.0,
+      "vat_amount": 78.0
+    }
+  },
+  "items": [
     {
-      "date": "2024-11-04",
       "description": "Arrangement",
-      "amount": 1395.0
+      "date": "04.11.2024",
+      "amount": 1395.0,
+      "currency": "DKK"
     },
     {
-      "date": "2024-11-05",
       "description": "Arrangement",
-      "amount": 1395.0
-    },
-    {
-      "date": "2024-11-06",
-      "description": "Visa Card payment",
-      "amount": 2790.0
+      "date": "05.11.2024",
+      "amount": 1395.0,
+      "currency": "DKK"
     }
-  ],
-  "tax_details": {
-    "vat_total": 558.0,
-    "vat_breakdown": {
-      "Food & Beverage": {
-        "VAT": 78.0,
-        "Amount excl. VAT": 312.0
-      },
-      "Accommodation": {
-        "VAT": 467.5,
-        "Amount excl. VAT": 1870.0
-      },
-      "Other services": {
-        "VAT": 12.5,
-        "Amount excl. VAT": 50.0
-      }
-    }
-  }
+  ]
 }

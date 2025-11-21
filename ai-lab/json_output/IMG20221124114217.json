@@ -1,19 +1,38 @@
 {
   "receipt_type": "HOTEL",
-  "issue_date": "2022-11-22",
-  "payment_date": "2022-11-23",
+  "issue_date": "22.11.2022",
+  "total_amount": 23721.58,
+  "currency": "EUR",
   "hotel_details": {
     "name": "Hyatt Place Frankfurt Airport",
-    "address": "De-Saint-Exupéry-Strasse 4, 60549 Frankfurt, Germany",
-    "room_number": "254",
-    "check_in": "2022-11-22",
-    "check_out": "2022-11-23"
+    "address": "De-SaintExupéry-Strasse 4, 60549 Frankfurt",
+    "city": "Frankfurt",
+    "country": "Germany"
   },
   "guest_name": "Maximilian Klassen",
-  "issuer": {
-    "name": "Hyatt Place Frankfurt Airport",
-    "address": "De-Saint-Exupéry-Stasso 4, 60549 Frankfurt, Germany"
+  "check_in": "22.11.2022",
+  "check_out": "23.11.2022",
+  "invoice_number": "1354",
+  "vat_id": "DE292110698",
+  "issuer_name": "Hyatt Place Frankfurt Airport",
+  "issuer_address": "De-SaintExupéry-Strasse 4, 60549 Frankfurt",
+  "issuer_city": "Frankfurt",
+  "issuer_country": "Germany",
+  "payment_method": null,
+  "transaction_dates": [
+    "22.11.2022",
+    "23.11.2022"
+  ],
+  "amounts": {
+    "net": null,
+    "vat": null,
+    "gross": 23721.58,
+    "total_amount": 23721.58
   },
-  "employer_address": "Nymphenburger Str. 13, Munich, 80335, Germany",
-  "vat_id": "DE292110698"
+  "duplicates": {
+    "total_amount": [
+      23721.58,
+      23721.58
+    ]
+  }
 }

@@ -1,0 +1,63 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "ticket_number": [
+      "2352489795297"
+    ],
+    "issuer_name": "Lufthansa",
+    "issuer_address": "Venloer Straße 151-153, D-50672 Köln, Germany",
+    "issuer_city": "Köln",
+    "issuer_country": "Germany",
+    "issuer_vat_id": null,
+    "flight_numbers": [
+      "LH1810",
+      "LH1809"
+    ],
+    "departure_city": "Barcelona",
+    "destination_city": "Munich",
+    "departure_time": "07MAR23",
+    "arrival_time": "09MAR23",
+    "departure_airport": "Barcelona/BCN",
+    "destination_airport": "Munich/MUC",
+    "status": [
+      "Confirmed W",
+      "Confirmed S"
+    ],
+    "operated_by": null
+  },
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "total_amount": "EUR 212.78",
+  "taxes_and_fees": [
+    {
+      "label": "Taxes and Fees",
+      "amount": "EUR 3.27"
+    },
+    {
+      "label": "Nationall International Charge",
+      "amount": "EUR 43.00"
+    }
+  ],
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "10FEB23"
+  },
+  "transaction_dates": [
+    "10FEB23"
+  ],
+  "additional_info": {
+    "booking_reference": "KHX6M6",
+    "booking_code": "KHX6M6",
+    "booking_reference_code": "KHX6M6",
+    "place_of_issue": "FRANKFURT GERMANY",
+    "original_document": "Original Ticket",
+    "issued_in": "Exchangef for Originaldokument",
+    "fare_basis": "WEULGTX2/DXEU",
+    "fare_basis_2": "SEULGTX2/DXEU",
+    "valid_from": "07MAR23",
+    "valid_until": "09MAR23",
+    "issued_date": "10FEB23"
+  }
+}

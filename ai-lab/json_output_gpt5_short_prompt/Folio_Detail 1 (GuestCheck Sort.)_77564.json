@@ -1,0 +1,73 @@
+{
+  "receipt_type": "HOTEL",
+  "invoice_number": "ING 77564",
+  "issue_date": "21.05.2025",
+  "check_in": "19.05.2025",
+  "check_out": "21.05.2025",
+  "room_number": "527",
+  "total_amount": "282,00",
+  "open_balance": "0,00€",
+  "issuer": {
+    "name": "Maritim Hotel Ingolstadt",
+    "address": "Schloflande 24, 85049 Ingolstadt",
+    "phone": "0049 841 88178220",
+    "fax": "0049 8418 88178 555",
+    "email": "info. INGG",
+    "website": "www.maritim.de",
+    "company": "Maritim Hotelgesellschaft mbH",
+    "registered_city": "Timmendorfer Strand",
+    "court": "AGI Lubeck",
+    "tax_number": "5313/5729/0016",
+    "iban": "DE40 1001 0010 0834 9241 31",
+    "bic": "PBNKDEFF"
+  },
+  "customer": {
+    "name": "Herr Felix Consbruch",
+    "company": "conovum Rosenheim",
+    "address": "Sonnenstr. 3, 83022 Rosenheim"
+  },
+  "items": [
+    {
+      "date": "19.05.2025",
+      "description": "Arrangement",
+      "amount": "141,00"
+    },
+    {
+      "date": "20.05.2025",
+      "description": "Arrangement",
+      "amount": "141,00"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt. 19 %",
+      "rate": "19%",
+      "net": "17,65€",
+      "gross": "21,00",
+      "vat": "3,35 €"
+    },
+    {
+      "label": "MwSt. 7%",
+      "rate": "7%",
+      "net": "243,93 €",
+      "gross": "261,00",
+      "vat": "17,07 €"
+    }
+  ],
+  "payments": [
+    {
+      "payment_method": "Mastercard online",
+      "card_type": "MCO",
+      "card_mask": "XXXXXXXXXXXX9115",
+      "approval_code": "69237900",
+      "transaction_id": "154052X27821",
+      "transaction_date": "19.05.2025",
+      "transaction_time": "16:09:43",
+      "amount": "282,00",
+      "expiry_date": "02/26"
+    }
+  ],
+  "tse": "9f1a4c78",
+  "transaction_start": "21.05.20251 10:29:54",
+  "transaction_end": "21.05.20251 10:29:54"
+}

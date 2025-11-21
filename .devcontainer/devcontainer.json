@@ -1,0 +1,9 @@
+{
+  "name": "watchdog-ai-lab",
+  "dockerComposeFile": [
+    "../docker-compose.yml"
+  ],
+  "service": "ai-lab",
+  "workspaceFolder": "/workspaces/watchdog"
+
+}

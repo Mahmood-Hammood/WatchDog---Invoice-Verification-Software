@@ -1,0 +1,54 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer": {
+    "name": "the niu FORM",
+    "address": "Leitzstrabe 52, 70469 Stuttgart",
+    "email": "form@the.niu.de",
+    "phone": "+490 107114280",
+    "swift_code": "NSACERT",
+    "issuer_additional_info": "ASTIDT RB mburg 585249472 ll; Gesellschafter: Stuttgart, David German; 999100022; Gneuss underl License from IHG Hotels Alexander Limited Boye GmbH"
+  },
+  "invoice_number": "330984511",
+  "ar_number": "141013074",
+  "issue_date": "05.05.2025",
+  "customer_name": "CONSBRUCHI FELIX",
+  "room_number": "903",
+  "check_in": "05.05.2025",
+  "check_out": "06.05.2025",
+  "reservation_number": "83869077",
+  "items": [
+    {
+      "description": "GUEST ROOM",
+      "amount": "EUR 111,60"
+    },
+    {
+      "description": "Parking",
+      "amount": "EUR 20,00"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt19%",
+      "rate": "19%",
+      "vat": "EUR 3,19"
+    },
+    {
+      "label": "MwSt7%",
+      "rate": "7%",
+      "vat": "EUR 7,30"
+    }
+  ],
+  "total_amount": "EUR 131,60",
+  "payment_date": "05.05.2025",
+  "payment_method": "DKB Credit Contactless",
+  "card_masked": "XXXXXXXXXXXX9115",
+  "payment_details": {
+    "total_eft": "EUR 131.60",
+    "transaction_id": "250025",
+    "aid": "A0000019",
+    "trx_ref_n": "0000 1001 4088 56",
+    "auth_code": "2105",
+    "start_time": "20250505T1948400002",
+    "time": "21:48:43"
+  }
+}

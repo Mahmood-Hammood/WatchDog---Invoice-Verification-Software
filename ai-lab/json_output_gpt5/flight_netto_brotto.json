@@ -1,0 +1,141 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": [
+    "Venloer Straße 151-153, D-50672 Köln",
+    "Venloer Straße 151-153, D-50672 Köln"
+  ],
+  "issuer_city": "Köln",
+  "issuer_country": "Germany",
+  "target_city": "Köln",
+  "vendor_payee": "Lufthansa",
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa",
+    "Deutsche Lufthansa AG",
+    "STAR ALLIANCE"
+  ],
+  "booking_reference": "KHX6M6",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "ticket_numbers": [
+    "0572489795297",
+    "2202489795297"
+  ],
+  "destination_city": "Barcelona",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "origin_city": "Munich",
+        "origin_airport_code": "MUC",
+        "destination_city": "Barcelona",
+        "destination_airport_code": "BCN",
+        "flight_number": "AH1810",
+        "departure_date": "07.03.2023",
+        "departure_time": "09:00",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "not_valid_after": "07.03.2023",
+        "baggage_allowance": "OPC"
+      },
+      {
+        "origin_city": "Barcelona",
+        "origin_airport_code": "BCN",
+        "destination_city": "Munich",
+        "destination_airport_code": "MUC",
+        "flight_number": "AH1809",
+        "departure_date": "09.03.2023",
+        "departure_time": "09:10",
+        "status": "Confirmed",
+        "class": "S",
+        "fare_basis": "SEULGTX2/DXEU",
+        "not_valid_before": "09.03.2023",
+        "not_valid_after": "09.03.2023",
+        "baggage_allowance": "OPC"
+      }
+    ]
+  },
+  "validating_data": {
+    "issued_by": "Lufthansa",
+    "place_of_issue": "Frankfurt, Germany",
+    "issuing_office": "23499221",
+    "date_of_issue": "10.02.2023"
+  },
+  "amounts": {
+    "currency": "EUR",
+    "fare": 107.0,
+    "national_international_charge": 43.0,
+    "grand_total": 212.78,
+    "total": 212.78,
+    "gross_brutto": 212.0,
+    "netto": 230.0
+  },
+  "tax_details": [
+    {
+      "code": "QV",
+      "amount": 3.27,
+      "currency": "EUR"
+    },
+    {
+      "code": "DE",
+      "amount": 9.1,
+      "currency": "EUR"
+    },
+    {
+      "code": "OY",
+      "amount": 12.73,
+      "currency": "EUR"
+    },
+    {
+      "code": "RA",
+      "amount": 23.53,
+      "currency": "EUR"
+    },
+    {
+      "code": "JD",
+      "amount": 13.52,
+      "currency": "EUR"
+    },
+    {
+      "code": "0G",
+      "amount": 0.63,
+      "currency": "EUR"
+    }
+  ],
+  "totals": {
+    "currency": "EUR",
+    "gross": 212.0,
+    "total_amount": 212.78
+  },
+  "payment_details": {
+    "payment_method": "MSIB",
+    "payment_date": "09.03.2023",
+    "currency": "EUR"
+  },
+  "transaction_dates": {
+    "transaction_begin_date": "07.03.2023",
+    "transaction_end_date": "09.03.2023",
+    "other_dates": [
+      {
+        "label": "Printed/Address date",
+        "date": "09.03.2023"
+      },
+      {
+        "label": "Printed/Address date (duplicate)",
+        "date": "09.03.2023"
+      },
+      {
+        "label": "Issue date",
+        "date": "10.02.2023"
+      }
+    ]
+  },
+  "notes": [
+    "FARE RESTRICTION MAY APPLY"
+  ],
+  "currency_1": "EUR"
+}

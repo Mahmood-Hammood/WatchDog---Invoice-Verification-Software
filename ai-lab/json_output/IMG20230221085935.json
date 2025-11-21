@@ -1,22 +1,29 @@
 {
   "receipt_type": "PARKING",
   "issue_date": "17.02.2023",
-  "payment_details": {
-    "total_amount": 16.2,
-    "currency": "EUR",
-    "change": 0.3,
-    "tax_amount": 2.59,
-    "tax_rate": 19.0
+  "transaction_dates": [
+    "17.02.2023 08:40",
+    "17.02.2023 16:58"
+  ],
+  "total_amount": 16.2,
+  "currency": "EUR",
+  "amounts": {
+    "net": 16.2,
+    "vat": 2.59,
+    "gross": 16.2
   },
-  "parking_details": {
-    "location": "Adalbertsrtabe 10, Frankfurt am Main",
-    "operator": "Apcoa Parking Deutschland GmbH",
-    "phone": "01805/903310",
+  "vat_percentage": 19.0,
+  "seller": {
+    "name": "Apcoa Parking Deutschland GmbH",
+    "address": "Adalbertsrtale 10, Frankfurt am Main",
+    "tax_id": "DE227818589"
+  },
+  "payment_details": {
+    "change": 0.3
+  },
+  "additional_info": {
     "beleg_nr": "1809/0603/00603",
-    "beleg_date": "17.02.23",
-    "start_time": "08:40",
-    "end_time": "16:58",
-    "duration": "0 Tg., 8 Std., 18 Min.",
-    "ticket_number": "02490792539011013048312050"
+    "parking_duration": "8h 18m",
+    "ticket_number": "020792530101208120602"
   }
 }

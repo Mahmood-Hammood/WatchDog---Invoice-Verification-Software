@@ -1,0 +1,84 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_details": {
+    "name": "Maritim Hotel Ingolstadt",
+    "address": "SchloBlande 24, 85049 Ingolstadt",
+    "phone": "+49 84188178220",
+    "fax": "+49 84188178555",
+    "email": "info.ING@maritim.de",
+    "website": "www.maritim.de",
+    "vat_id": "DE70ING00000497095",
+    "issuer_city": "Ingolstadt"
+  },
+  "guest_details": {
+    "guest_name": "Herr Felix Consbruch",
+    "employer": {
+      "name": "conovum Rosenheim",
+      "address": "Sonnenstr. 3, 83022 Rosenheim"
+    }
+  },
+  "invoice_details": {
+    "invoice_number": "ING 77564",
+    "issue_date": "21.05.2025"
+  },
+  "hotel_details": {
+    "check_in": "19.05.2025",
+    "check_out": "21.05.2025",
+    "room_number": "527",
+    "total_amount": "310.00€",
+    "vat": [
+      {
+        "rate": "25%",
+        "gross": "32.00€",
+        "net": "17.65€"
+      },
+      {
+        "rate": "7%",
+        "gross": "261.00€",
+        "net": "243.93€"
+      }
+    ],
+    "tips": "28.00€",
+    "items": [
+      {
+        "description": "Arrangement",
+        "date": "19.05.2025",
+        "debit": "141.00€",
+        "credit": "0.00€"
+      },
+      {
+        "description": "Arrangement",
+        "date": "20.05.2025",
+        "debit": "141.00€",
+        "credit": "0.00€"
+      },
+      {
+        "description": "Mastercard online",
+        "date": "19.05.2025",
+        "credit": "282.00€"
+      }
+    ],
+    "totals": {
+      "gross": "310.00€",
+      "net": "261.58€",
+      "vat": "28.00€"
+    }
+  },
+  "payment_details": {
+    "payment_method": "Mastercard online",
+    "transaction_amount": "310.00€",
+    "transaction_date": "19.05.2025 16:09:43",
+    "card_expiry": "02/26",
+    "approval_code": "69237900",
+    "terminal_id": "154052"
+  },
+  "transaction_dates": {
+    "transaction_begin_date": "19.05.2025 10:29:54",
+    "transaction_end_date": "21.05.2025 10:29:54"
+  },
+  "company_details": {
+    "name": "Maritim Hotelgesellschaft mbH",
+    "address": "Strand, AGL Lubeck",
+    "tax_id": "5313/5729/0016"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "receipt_type": "FLIGHT",
+  "invoice_number": "C202300000541968",
+  "issue_date": "05.09.2023",
+  "payment_date": "04.09.2023",
+  "departure_date": "27.09.2023",
+  "arrival_date": "28.09.2023",
+  "total_amount": "285,98 EUR",
+  "customer_name": "Maximilian Klassen",
+  "customer_name_alt": "Maximilian KlaBen",
+  "customer_address": "Nymphenburger Str. 13",
+  "customer_postcode": "80335",
+  "customer_city": null,
+  "customer_phone": "17614985809",
+  "customer_vat": null,
+  "reservation_code": "CG8IXZ",
+  "flight_segments": [
+    {
+      "route": "MUC-BCN",
+      "date": "27.09.2023"
+    },
+    {
+      "route": "BCN-MUC",
+      "date": "28.09.2023"
+    }
+  ],
+  "breakdown": {
+    "Tarif": "223,20 EUR",
+    "Steuern": "62,78 EUR",
+    "Gebuhren": "0,00 EUR",
+    "Mehrwertsteuer": "0,00 EUR",
+    "Gesamt": "285,98 EUR"
+  },
+  "airline": "Vueling Airlines SA",
+  "airline_address": "Viladecans Business Park, Edif. Brasil Carrer de Catalunya, 83 08840 Viladecans (Barcelona): Spain",
+  "airline_vat": "CIF A-63422141",
+  "airline_registry": "Registro mercantil de Barcelona, tomo 36.403, folio 184, hoja B-279224 Inscripcion 1a",
+  "airline_phone": "T+349 93378 78 78",
+  "airline_website": "www.vueling.com",
+  "tax_details": {
+    "Bemessungsgrundlage_mehrwertsteuerplichug": "0,00EUR",
+    "Bemessungsgrundlage": "0,00EUR",
+    "Bemessungsgrundlage_mehrwertsteuerbefreit": "285,98EUR",
+    "Auslagen": "0,00EUR",
+    "Mehrwertsteuer": "0,00EUR"
+  }
+}

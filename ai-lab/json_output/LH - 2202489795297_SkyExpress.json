@@ -1,0 +1,66 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "invoice_number": "23499221",
+  "issuer_name": "Lufthansa",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln, GERMANY",
+  "issuer_city": "Köln",
+  "issuer_country": "Germany",
+  "total_amount": 212.78,
+  "currency": "EUR",
+  "gross_amount": 212.78,
+  "net_amount": 212.78,
+  "taxes_and_fees": [
+    {
+      "label": "VAT",
+      "rate": "unknown",
+      "net": null,
+      "vat": "EUR 3.27"
+    },
+    {
+      "label": "Additional Fees",
+      "rate": "unknown",
+      "net": null,
+      "vat": "EUR 12.73"
+    },
+    {
+      "label": "Additional charges",
+      "rate": "unknown",
+      "net": null,
+      "vat": "EUR 23.53"
+    },
+    {
+      "label": "JD fee",
+      "rate": "unknown",
+      "net": null,
+      "vat": "EUR 13.52"
+    },
+    {
+      "label": "G fee",
+      "rate": "unknown",
+      "net": null,
+      "vat": "EUR 0.63"
+    }
+  ],
+  "transaction_dates": [
+    "10.02.2023"
+  ],
+  "ticket_number": [
+    "KHX6M6"
+  ],
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "flight_number": "GQ1810",
+        "departure_city": "Barcelona",
+        "destination_city": "Munich",
+        "departure_time": "07.03.2023 09:00",
+        "arrival_time": "09.03.2023 09:10"
+      }
+    ]
+  },
+  "passenger_name": "MAXIMILIANT KHX6M6",
+  "payment_method": "unknown"
+}

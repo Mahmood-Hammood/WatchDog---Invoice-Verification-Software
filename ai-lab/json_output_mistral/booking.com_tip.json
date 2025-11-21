@@ -1,0 +1,23 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "guest_name": "Maximilian Klassen",
+    "booking_number": "4493643031",
+    "check_in": "22.01.2025",
+    "check_out": "25.01.2025",
+    "hotel_name": "Citadines La Défense Paris",
+    "hotel_address": "8 Boulevard De Neuilly, La Défense 1, Courbevole, France, 92400",
+    "tip_amount": "25 euro"
+  },
+  "transaction_dates": {
+    "transaction_date": "20.12.2024"
+  },
+  "totals": {
+    "total_amount": "560 euro"
+  },
+  "issuer_name": "Booking.com",
+  "issue_date": "29.01.2025",
+  "issuer_city": "Paris",
+  "payment_method": "credit card",
+  "currency_1": "euro"
+}

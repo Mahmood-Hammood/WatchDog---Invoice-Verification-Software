@@ -3,48 +3,47 @@
   "issue_date": "21.05.2025",
   "hotel_details": {
     "name": "Maritim Hotel Ingolstadt",
-    "address": "Schloßstraße 24, 85049 Ingolstadt",
-    "phone": "0049 841 88178 220",
-    "fax": "0049 841 88178 555",
+    "address": "Schloßlande 24, 85049 Ingolstadt",
+    "phone": "0049 84188178220",
+    "fax": "004984188178555",
     "email": "info.ING@maritim.de",
-    "website": "www.maritim.de",
-    "vat_id": "DE811272180"
+    "website": "www.r maritim. de"
   },
-  "guest_name": "Felix Consbruch",
+  "guest_name": "Herr Felix Consbruch",
   "check_in": "19.05.2025",
   "check_out": "21.05.2025",
-  "total_amount": 282.0,
-  "currency": "EUR",
   "charges": [
     {
       "date": "19.05.2025",
       "description": "Arrangement",
-      "amount": 141.0,
-      "type": "debit"
-    },
-    {
-      "date": "19.05.2025",
-      "description": "Mastercard online",
-      "amount": 282.0,
-      "type": "credit"
+      "net_amount": 17.65,
+      "tax_amount": 3.35,
+      "gross_amount": 21.0,
+      "currency": "€"
     },
     {
       "date": "20.05.2025",
       "description": "Arrangement",
-      "amount": 141.0,
-      "type": "debit"
+      "net_amount": 243.93,
+      "tax_amount": 17.07,
+      "gross_amount": 261.0,
+      "currency": "€"
     }
   ],
-  "tax_details": {
-    "19_percent": {
-      "amount": 21.0,
-      "net": 17.65,
-      "tax": 3.35
-    },
-    "7_percent": {
-      "amount": 261.0,
-      "net": 243.93,
-      "tax": 17.07
-    }
-  }
+  "total_amount": 282.0,
+  "totals": {
+    "net": 261.58,
+    "vat": 20.42,
+    "gross": 282.0
+  },
+  "transaction_details": {
+    "transaction_begin_date": "21.05.2025",
+    "transaction_end_date": "21.05.2025",
+    "transaction_date": "21.05.2025",
+    "payment_method": "Mastercard online",
+    "card_expiry": "02/26",
+    "approval_code": "900074093",
+    "transaction_time": "16:09:43"
+  },
+  "vat_id": "DE70ING00000497095"
 }

@@ -1,0 +1,96 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "guest_name": "Klassen, Maximilian",
+    "check_in": "07.03.2023",
+    "check_out": "09.03.2023",
+    "room_number": "406",
+    "adults": 1,
+    "children": 0,
+    "invoice_number": "PAB 3459",
+    "confirmation_number": "38095826",
+    "hotel_name": "Pestana Arena Barcelona",
+    "hotel_address": "C/ Consell de Cent, 51-53, 08014 Barcelona, Espana",
+    "hotel_phone": "+34932893921",
+    "hotel_fax": "+34934254525",
+    "hotel_email": "res.barcelona@pestana.com",
+    "hotel_website": "www.pestana.com",
+    "hotel_registration_number": "CIF A83992404",
+    "hotel_registration_details": "Inscrita en el Registro de Madrid, tomo 20.056, folio 52, seccion 8, hoja M-353838",
+    "items": [
+      {
+        "description": "Alojamiento",
+        "quantity": 1,
+        "unit_price": 144.0,
+        "total_price": 144.0
+      },
+      {
+        "description": "Desayuno",
+        "quantity": 1,
+        "unit_price": 14.0,
+        "total_price": 14.0
+      },
+      {
+        "description": "Touristic Tax",
+        "quantity": 1,
+        "unit_price": 1.93,
+        "total_price": 1.93
+      },
+      {
+        "description": "Touristic Tax",
+        "quantity": 1,
+        "unit_price": 1.87,
+        "total_price": 1.87
+      },
+      {
+        "description": "Alojamiento Descuento miembro PGC",
+        "quantity": 1,
+        "unit_price": 266.8,
+        "total_price": 266.8
+      }
+    ]
+  },
+  "issuer_name": "Pestana Arena Barcelona",
+  "issuer_city": "Barcelona",
+  "issue_date": "09.03.2023",
+  "transaction_dates": [
+    "07.03.2023",
+    "08.03.2023",
+    "09.03.2023"
+  ],
+  "payment_method": "Mastercard",
+  "payment_details": {
+    "iban": "ES02 0081 5213 2400 0101 1209",
+    "swift_code": "BSABESBBXXX"
+  },
+  "employer": {
+    "name": "Conovum AG",
+    "address": "Nymphenburger Strase 13, 80335 Munchen, BA, Germany"
+  },
+  "employee": {
+    "name": "Klassen, Maximilian",
+    "passport_id": "LF72C1TLM",
+    "tax_id": "DE272462476",
+    "guest_club_member": "705084527"
+  },
+  "totals": {
+    "net_amount": 255.27,
+    "vat": 25.53,
+    "total_amount": 280.8
+  },
+  "duplicates": {
+    "net_amount": [
+      255.27,
+      255.27
+    ],
+    "vat": [
+      25.53,
+      25.53
+    ],
+    "total_amount": [
+      280.8,
+      280.8
+    ]
+  },
+  "currency_1": "EUR"
+}

@@ -1,0 +1,103 @@
+{
+  "receipt_type": "FLIGHT",
+  "flight_details": {
+    "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+    "ticket_number": [
+      "2202489795297",
+      "0572489795297"
+    ],
+    "booking_reference": "KHX6M6",
+    "departure_date": "07.03.2023",
+    "arrival_date": "09.03.2023",
+    "flights": [
+      {
+        "flight_number": "GQ1810",
+        "departure_time": "09:00",
+        "departure_city": "Munich",
+        "departure_airport": "MUC",
+        "arrival_city": "Barcelona",
+        "arrival_airport": "BCN",
+        "operating_carrier": "operated by",
+        "status": "Confirmed",
+        "status_class": "W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "valid_from": "07.03.2023",
+        "valid_until": "09.03.2023"
+      },
+      {
+        "flight_number": "GQ1809",
+        "departure_time": "09:10",
+        "departure_city": "Barcelona",
+        "departure_airport": "BCN",
+        "arrival_city": "Munich",
+        "arrival_airport": "MUC",
+        "operating_carrier": "operated by",
+        "status": "Confirmed",
+        "status_class": "S",
+        "fare_basis": "SEULGTX2/DXEU",
+        "valid_from": "09.03.2023",
+        "valid_until": "09.03.2023"
+      }
+    ],
+    "baggage_allowance": "OPC",
+    "destination_city": "Barcelona",
+    "carriers_found": [
+      "Lufthansa"
+    ]
+  },
+  "issuer_name": "Lufthansa",
+  "issuer_city": "Frankfurt",
+  "issue_date": "10.02.2023",
+  "transaction_dates": [
+    "09.03.2023",
+    "10.02.2023"
+  ],
+  "payment_details": {
+    "payment_method": "MSIB",
+    "form_of_payment": "Form of Payment",
+    "total_amount": 212.78,
+    "currency_1": "EUR",
+    "currency_2": "EUR",
+    "net_amount": 212.78,
+    "vat": 0,
+    "gross": 212.78,
+    "total": 212.78,
+    "fare": 107.0,
+    "national_international_charge": 43.0,
+    "taxes_and_fees": [
+      {
+        "label": "QV",
+        "rate": 3.27
+      },
+      {
+        "label": "DE",
+        "rate": 9.1
+      },
+      {
+        "label": "OY",
+        "rate": 12.73
+      },
+      {
+        "label": "RA",
+        "rate": 23.53
+      },
+      {
+        "label": "JD",
+        "rate": 13.52
+      },
+      {
+        "label": "OG",
+        "rate": 0.63
+      }
+    ],
+    "grand_total": 212.78
+  },
+  "issuer_address": "Venloer StraRe 151-153, D-50672 Koln",
+  "vat_id": "DE596317",
+  "duplicates": {
+    "ticket_number": [
+      "2202489795297",
+      "0572489795297"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Strale 151-153, D-50672 Koln",
+  "issuer_city": "Koln",
+  "target_city": "Koln",
+  "place_of_issue": "FRANKFURT GERMANY",
+  "issuing_office": "23499221",
+  "vendor_payee": "Deutsche Lufthansa AG",
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "carriers_found": [
+    "AIRFRANCE",
+    "Lufthansa"
+  ],
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "booking_reference": "KHX6M6",
+  "ticket_number": [
+    "0572489795297",
+    "2202489795297"
+  ],
+  "destination_city": "Barcelona",
+  "flight_details": {
+    "trips": [
+      {
+        "from_city": "Munich",
+        "from_airport_code": "MUC",
+        "to_city": "Barcelona",
+        "to_airport_code": "BCN",
+        "flight_number": "LH1810",
+        "date": "07.03.2023",
+        "departure_time": "09:00",
+        "status": "Confirmed",
+        "booking_class": "W",
+        "baggage_allowance": "OPC",
+        "fare_basis": "WEULGTX2/DXEU",
+        "not_valid_after": "07.03.2023"
+      },
+      {
+        "from_city": "Barcelona",
+        "from_airport_code": "BCN",
+        "to_city": "Munich",
+        "to_airport_code": "MUC",
+        "flight_number": "LH1809",
+        "date": "09.03.2023",
+        "departure_time": "09:10",
+        "status": "Confirmed",
+        "booking_class": "S",
+        "baggage_allowance": "OPC",
+        "fare_basis": "SEULGTX2/DXEU",
+        "not_valid_before": "09.03.2023"
+      }
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "QV",
+      "gross": "EUR 3.27"
+    },
+    {
+      "label": "DE",
+      "gross": "EUR 9.10"
+    },
+    {
+      "label": "OY",
+      "gross": "EUR 12.73"
+    },
+    {
+      "label": "RA",
+      "gross": "EUR 23.53"
+    },
+    {
+      "label": "JD",
+      "gross": "EUR 13.52"
+    },
+    {
+      "label": "OG",
+      "gross": "EUR 0.63"
+    }
+  ],
+  "fare_details": {
+    "fare": "EUR 107.00",
+    "national_international_charge": "EUR 43.00",
+    "total": "EUR 212.78",
+    "grand_total": "EUR 212.78"
+  },
+  "totals": {
+    "net": "EUR212",
+    "gross": "EUR2 212",
+    "total_amount": "EUR 212.78"
+  },
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "09.03.2023",
+    "currency": "EUR"
+  },
+  "transaction_dates": [
+    {
+      "label": "Date of issue",
+      "date": "10.02.2023"
+    },
+    {
+      "label": "Travel date outbound",
+      "date": "07.03.2023"
+    },
+    {
+      "label": "Travel date return",
+      "date": "09.03.2023"
+    },
+    {
+      "label": "Printed date near issuer",
+      "date": "09.03.2023"
+    },
+    {
+      "label": "Printed date near issuer",
+      "date": "09.03.2023"
+    }
+  ],
+  "duplicates": {
+    "issuer_name": [
+      "Deutsche Lufthansa AG",
+      "Deutsche Lufthansa AG"
+    ],
+    "issuer_address": [
+      "Venloer Strale 151-153, D-50672 Koln",
+      "Venloer Strale 151-153, D-50672 Koln"
+    ]
+  },
+  "notes": [
+    "FARE RESTRICTION MAY APPLY",
+    "DE: GRENZUEBERSCHREITENDE BEFOERDERUNG VON PERSONEN IMI LUFTVERKEHR PAR. 26 (3)USTG"
+  ]
+}

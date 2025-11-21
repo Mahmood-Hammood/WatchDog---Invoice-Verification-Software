@@ -1,0 +1,179 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "Gaststatte Mutter Ernst",
+  "vendor_payee": "Gaststatte Mutter Ernst",
+  "issuer_address": "Rahmhofstr. 2-4, D-60313 Frankfurt",
+  "issuer_city": "Frankfurt",
+  "target_city": "Frankfurt",
+  "issuer_phone": "069 15341610",
+  "owner_name": "Inh. Herr Stephan Ullrich",
+  "tax_id": [
+    "01487632829",
+    "01487632829"
+  ],
+  "issue_date": "06.05.2025",
+  "invoice_number": "73882",
+  "server_name": "Moni",
+  "table_number": "18/",
+  "currency_1": "EUR",
+  "food_details": {
+    "items": [
+      {
+        "quantity": 1,
+        "name": "Handkase",
+        "unit_price": 7.0,
+        "unit_price_currency": "EUR",
+        "line_total": 7.0,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 1,
+        "name": "Wildschw.brt. Krt/P",
+        "unit_price": 16.5,
+        "unit_price_currency": "EUR",
+        "line_total": 16.5,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 2,
+        "name": "Schnitzel GS KS",
+        "unit_price": 20.5,
+        "unit_price_currency": "EUR",
+        "line_total": 41.0,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 1,
+        "name": "Wasser still",
+        "unit_size": 0.75,
+        "unit_size_unit": "l",
+        "unit_price": 6.0,
+        "unit_price_currency": "EUR",
+        "line_total": 6.0,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 1,
+        "name": "Pils",
+        "unit_size": 0.21,
+        "unit_size_unit": "l",
+        "unit_price": 2.7,
+        "unit_price_currency": "EUR",
+        "line_total": 2.7,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 3,
+        "name": "Pils",
+        "unit_size": 0.4,
+        "unit_size_unit": "l",
+        "unit_price": 5.2,
+        "unit_price_currency": "EUR",
+        "line_total": 15.6,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 3,
+        "name": "A-Wein sauer",
+        "unit_size": 0.25,
+        "unit_size_unit": "l",
+        "unit_price": 3.0,
+        "unit_price_currency": "EUR",
+        "line_total": 9.0,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      },
+      {
+        "quantity": 5,
+        "name": "Mispelchen",
+        "unit_size": 2.0,
+        "unit_size_unit": "cl",
+        "unit_price": 4.0,
+        "unit_price_currency": "EUR",
+        "line_total": 20.0,
+        "line_total_currency": "EUR",
+        "tax_group": "(1)"
+      }
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "MwSt",
+      "rate": "19,0%",
+      "net": 98.99,
+      "gross": 117.8,
+      "vat": 18.81,
+      "currency": "EUR"
+    }
+  ],
+  "totals": {
+    "net": 98.99,
+    "vat": 18.81,
+    "gross": 117.8,
+    "total_amount": 117.8,
+    "currency": "EUR"
+  },
+  "duplicates": {
+    "total_amount": [
+      {
+        "value": 117.8,
+        "currency": "EUR"
+      },
+      {
+        "value": 117.8,
+        "currency": "EUR"
+      }
+    ],
+    "tax_id": [
+      "01487632829",
+      "01487632829"
+    ]
+  },
+  "payments": [
+    {
+      "payment_method": "Bar"
+    },
+    {
+      "payment_method": "Mastercard",
+      "amount": 130.0,
+      "currency": "EUR",
+      "payment_date": "06.05.2025",
+      "time": "21:40",
+      "terminal_id": "69324203",
+      "transaction_id": "024157",
+      "receipt_number": "0431",
+      "masked_card_number": "####*#######91 15 00",
+      "contactless": true,
+      "authorization_number": "771982",
+      "authorization_approved": true,
+      "emv_data": [
+        "0000048001 1/0000711 1/420300//06",
+        "000022020000004000 78/80 00001/184663",
+        "AS-Proc-Code - 00 075 00",
+        "Capt. -Ref. E0000"
+      ],
+      "online_reference": "9269436",
+      "signature_base64": "ry9yAWRFhA=="
+    }
+  ],
+  "payment_date": "06.05.2025",
+  "transaction_dates": {
+    "transaction_begin_date": "06.05.2025 19:16:40",
+    "transaction_date": "06.05.2025 21:40"
+  },
+  "security": {
+    "tse_signature": [
+      "18E140F005752A1A09A",
+      "F68CD2877F1DF710C55C",
+      "967F"
+    ],
+    "ecr_serial": "3.1b.0.s.Ub.I.l",
+    "tse_serial": "BEsB1AssF0ib"
+  }
+}

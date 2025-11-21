@@ -1,0 +1,47 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "AF1810",
+        "departure_city": "Barcelona",
+        "destination_city": "Munich",
+        "departure_time": "07.03.2023 09:00",
+        "arrival_time": "09.03.2023 09:10"
+      },
+      {
+        "flight_number": "AF1809",
+        "departure_city": "Munich",
+        "destination_city": "Seul",
+        "departure_time": "09.03.2023 09:10",
+        "arrival_time": "09.03.2023 09:10"
+      }
+    ],
+    "ticket_number": "2202489795297",
+    "issuer_name": "Lufthansa",
+    "issuer_address": "Venloer Straße 151-153, D-50672 Köln",
+    "issuer_city": "Köln",
+    "vat_id": null,
+    "passenger_name": "KLASSEN, MAXIMILIANT Mr"
+  },
+  "amounts": {
+    "gross": 350.0,
+    "net": 212.0,
+    "vat": 43.0,
+    "total_amount": 350.0
+  },
+  "transaction_dates": [
+    "10.02.2023"
+  ],
+  "payment_method": "MSIB",
+  "additional_info": {
+    "taxes_and_fees": 3.27,
+    "fare": 107.0,
+    "national_international_charge": 43.0,
+    "airline_service_fees": 212.78,
+    "grand_total": 212.78
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "receipt_type": "FLIGHT",
+  "flight_details": {
+    "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+    "ticket_number": [
+      "2202217302760",
+      "11"
+    ],
+    "booking_reference": "JRTUI3",
+    "departure_date": "14.01.2025",
+    "arrival_date": "20.01.2025",
+    "trips": [
+      {
+        "flight_number": "LH95",
+        "departure_date": "14.01.2025",
+        "departure_time": "08:00",
+        "source_city": "Munich",
+        "source_airport": "MUC",
+        "destination_city": "Frankfurt",
+        "destination_airport": "FRA",
+        "status": "Confirmed P",
+        "baggage": "2PC",
+        "operating_carrier": "LH482",
+        "validating_carrier": "PNCT4"
+      },
+      {
+        "flight_number": "LH482",
+        "departure_date": "14.01.2025",
+        "departure_time": "11:15",
+        "source_city": "Frankfurt",
+        "source_airport": "FRA",
+        "destination_city": "Minneapolis",
+        "destination_airport": "MSP",
+        "status": "Confirmed P",
+        "baggage": "2PC",
+        "operating_carrier": "LH482",
+        "validating_carrier": "PNCT4"
+      },
+      {
+        "flight_number": "LH483",
+        "departure_date": "19.01.2025",
+        "departure_time": "15:45",
+        "source_city": "Minneapolis",
+        "source_airport": "MSP",
+        "destination_city": "Frankfurt",
+        "destination_airport": "FRA",
+        "status": "Confirmed P",
+        "baggage": "2PC",
+        "operating_carrier": "LH483",
+        "validating_carrier": "PNCT4"
+      },
+      {
+        "flight_number": "LH98",
+        "departure_date": "20.01.2025",
+        "departure_time": "09:15",
+        "source_city": "Frankfurt",
+        "source_airport": "FRA",
+        "destination_city": "Munich",
+        "destination_airport": "MUC",
+        "status": "Confirmed P",
+        "baggage": "2PC",
+        "operating_carrier": "LH98",
+        "validating_carrier": "PNCT4"
+      }
+    ]
+  },
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer StraBe 151- 153, D-50672 Koln",
+  "issuer_city": "Koln",
+  "issue_date": "21.01.2025",
+  "payment_details": {
+    "payment_date": "11.12.2024",
+    "payment_method": "CCAX",
+    "form_of_payment": "Original Ticket",
+    "currency_1": "EUR",
+    "currency_2": "EUR",
+    "exchange_rate": "1:1",
+    "net": "3727.49 EUR",
+    "vat": "0.00 EUR",
+    "gross": "3727.49 EUR",
+    "fare": "2644.00 EUR",
+    "taxes_and_fees": [
+      {
+        "label": "DE",
+        "rate": "32.69",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "OY",
+        "rate": "70.83",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "RA",
+        "rate": "27.11",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "RD",
+        "rate": "54.25",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "AY",
+        "rate": "5.31",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "US",
+        "rate": "21.03",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "XA",
+        "rate": "3.52",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "XY",
+        "rate": "6.63",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      },
+      {
+        "label": "YC",
+        "rate": "6.82",
+        "net": "",
+        "gross": "",
+        "vat": ""
+      }
+    ],
+    "total": "3727.49 EUR",
+    "grand_total": "3727.49 EUR"
+  }
+}

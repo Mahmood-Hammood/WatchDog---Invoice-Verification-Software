@@ -1,0 +1,136 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "Mai Thai",
+  "vendor_payee": "Mai Thai",
+  "issuer_address": [
+    "6K King St., Alexandria, VA22314",
+    "6 King St., Alexandria, VA22314"
+  ],
+  "issuer_city": "Alexandria",
+  "issuer_phone": [
+    "(703)548-0600",
+    "(703)548-0600",
+    "(703)548-3566"
+  ],
+  "issuer_fax": "(703)548-6060",
+  "issuer_website": [
+    "htp/mathalcomogtowm",
+    "htplImathalicon/odtown"
+  ],
+  "issue_date": "30.08.2022",
+  "payment_details": {
+    "payment_method": "VISA CREDIT",
+    "card_type": "VISA",
+    "trans_type": "SALE",
+    "payment_date": "30.08.2022",
+    "check_number": "104",
+    "transaction_number": "22",
+    "auth_code": "042681",
+    "table_number": "92",
+    "server": "Ann15",
+    "guest_count": 15,
+    "aid": "A0000000031010",
+    "tsi": "012C",
+    "atc": "0000008000",
+    "tc": "1DDA500900E92E4B",
+    "tvr": "E800"
+  },
+  "food_details": {
+    "dining_type": "Dining",
+    "table_number": "92",
+    "check_number": "104",
+    "server": "Ann15",
+    "guest_count": 15,
+    "items": [
+      {
+        "quantity": 1,
+        "item": "Singha",
+        "unit_price": 6.95,
+        "currency": "$"
+      },
+      {
+        "quantity": 1,
+        "item": "18.HONEY CHICKEN",
+        "unit_price": 16.95,
+        "currency": "$"
+      },
+      {
+        "quantity": 1,
+        "item": "20.CHICKEN PEANUT",
+        "unit_price": 16.95,
+        "currency": "$"
+      },
+      {
+        "quantity": 1,
+        "item": "20.CHICKEN PEANUT",
+        "unit_price": 16.95,
+        "currency": "$"
+      }
+    ],
+    "gratuity_suggestions": [
+      {
+        "rate": "20.00%",
+        "amount": 10.7,
+        "currency": "$"
+      },
+      {
+        "rate": "18.00%",
+        "amount": 9.63,
+        "currency": "$"
+      }
+    ]
+  },
+  "amounts": [
+    {
+      "label": "Amount",
+      "value": 53.51,
+      "currency": "$"
+    },
+    {
+      "label": "Amount",
+      "value": 53.51,
+      "currency": "$"
+    },
+    {
+      "label": "Sub Total",
+      "value": 40.85
+    },
+    {
+      "label": "aes vax",
+      "value": 49
+    },
+    {
+      "label": "Total Amount",
+      "value": 45.34
+    },
+    {
+      "label": "20% Service Charge",
+      "value": 8.17
+    },
+    {
+      "label": "Total Due",
+      "value": 63.51,
+      "currency": "$"
+    }
+  ],
+  "totals": {
+    "net": 40.85,
+    "vat": 49,
+    "gross": 45.34,
+    "service_charge": 8.17,
+    "total_amount": 45.34,
+    "total_due": 63.51,
+    "currency": "$"
+  },
+  "transaction_dates": [
+    {
+      "date": "30.08.2022",
+      "time": "21:01"
+    },
+    {
+      "date": "30.08.2022",
+      "time": "20:14"
+    }
+  ],
+  "currency_1": "$"
+}

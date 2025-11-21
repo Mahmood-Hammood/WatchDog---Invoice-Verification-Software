@@ -1,0 +1,80 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+    "issuer_city": "Frankfurt am Main",
+    "guest_name": "Klalsen, Mr Maximilian",
+    "check_in": "16.02.2023",
+    "check_out": "17.02.2023",
+    "room_number": "111",
+    "invoice_number": "150750",
+    "invoice_date": "17.02.2023",
+    "payment_method": "Master Card",
+    "payment_date": "16.02.2023",
+    "currency_1": "EUR",
+    "currency_2": "EUR",
+    "exchange_rate": 1,
+    "vat_id": "DE298890431",
+    "items": [
+      {
+        "description": "Package Charge",
+        "quantity": 1,
+        "unit_price": 80.0,
+        "total_price": 80.0,
+        "tax_details": [
+          {
+            "rate": 7.0,
+            "net": 74.48,
+            "vat": 5.52
+          }
+        ]
+      }
+    ],
+    "totals": {
+      "net": 74.48,
+      "vat": 5.52,
+      "gross": 80.0
+    },
+    "duplicates": {
+      "total_amount": [
+        80.0,
+        80.0
+      ],
+      "vat": [
+        5.52,
+        5.52
+      ]
+    },
+    "transaction_dates": [
+      "16.02.2023",
+      "17.02.2023"
+    ]
+  },
+  "employer": {
+    "name": "Conovum Ag",
+    "address": "Nymphenburger Strasse 13, 80335 München"
+  },
+  "employee": {
+    "name": "Klalsen, Mr Maximilian",
+    "address": "111"
+  },
+  "issue_date": "17.02.2023",
+  "payment_details": {
+    "account_name": "Frasers Hospitality Germany GmbH",
+    "bank_address": "Commerzbank, NeB 7-9,20457 Hamburg",
+    "blz": "20040000",
+    "account_number": "621187400",
+    "iban": "DE21200400000621187400",
+    "bic": "COBADEFFXXX",
+    "phone": "+49 69 1338877-888",
+    "fax": "+49 69 133887-999",
+    "email": "reservations.frankturt@capribyraser.com",
+    "website": "www.caprlb,yraser.com",
+    "directors": [
+      "Boon Kiong Chan",
+      "Khong Shoong Chia",
+      "Guus Bakker",
+      "Rebecca Hollants Van Loocke"
+    ]
+  }
+}

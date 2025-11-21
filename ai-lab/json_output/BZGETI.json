@@ -1,0 +1,64 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "guest_name": "KlaBen, Mr Maximilian",
+    "check_in": "16.02.2023",
+    "check_out": "17.02.2023",
+    "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+    "issuer_city": "Frankfurt am Main",
+    "issuer_address": "Europa-Allee 42, 60327 Frankfurt am Main",
+    "issuer_website": "www.capriby/raser.com",
+    "issuer_email": "reservations.frankfurt@capribyfraser.com",
+    "issuer_phone": "+4969 1338877-888",
+    "issuer_fax": "+49 69 133887-999",
+    "issuer_vat_id": "DE298890431",
+    "issuer_bank_account_name": "Frasers Hospitality Germany GmbH",
+    "issuer_bank_address": "Commerzbank, Nels 7-9, 20457 Hamburg",
+    "issuer_bank_blz": "200 40000",
+    "issuer_bank_account_number": "621187400",
+    "issuer_bank_iban": "DE21 2004 0000 0621 187400",
+    "issuer_bank_bic": "COBADEFFXXX",
+    "issuer_hrb": "HRB100989",
+    "issuer_district_court": "District Court Frankfurt am Main",
+    "employee_name": "KlaBen, Mr Maximilian",
+    "employee_address": "Nymphenburger Strasse 13, 80335 München",
+    "employee_company": "Conovum Ag",
+    "payment_method": "Master Card",
+    "payment_reference": "16-FEB-2023 Master Card PG Online",
+    "package_charge": "16-FEB-2023 Package Charge",
+    "invoice_number": "150750",
+    "invoice_date": "17.02.2023",
+    "invoice_reference": "61651608-1",
+    "invoice_print_date": "17.02.2023",
+    "invoice_print_time": "06:31",
+    "invoice_page": "1 von 1",
+    "invoice_cashier_name": "CFGSGK",
+    "invoice_currency": "EUR",
+    "invoice_total_amount": 80.0,
+    "invoice_net_amount": 74.48,
+    "invoice_vat_amount": 5.52,
+    "invoice_vat_rate": 7.0,
+    "invoice_description": "VATF&B",
+    "invoice_vat_details": {
+      "vat_fb": {
+        "net_amount": 65.42,
+        "vat_amount": 4.58,
+        "total_amount": 70.0
+      },
+      "vat_room": {
+        "net_amount": 9.06,
+        "vat_amount": 0.94,
+        "total_amount": 10.0
+      }
+    },
+    "invoice_payment_summary": {
+      "costs": -80.0,
+      "payments": 80.0,
+      "balance": 0.0
+    },
+    "invoice_transaction_dates": [
+      "16.02.2023",
+      "17.02.2023"
+    ]
+  }
+}

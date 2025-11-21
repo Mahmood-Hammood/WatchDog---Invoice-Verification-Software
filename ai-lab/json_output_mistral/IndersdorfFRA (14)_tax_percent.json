@@ -1,0 +1,64 @@
+{
+  "receipt_type": "TRAIN",
+  "issuer_name": "DB Vertrieb GmbH",
+  "issuer_city": "Frankfurt am Main",
+  "issue_date": "24.11.2022",
+  "transaction_date": "22.11.2022",
+  "transaction_dates": [
+    "22.11.2022"
+  ],
+  "departure_date": "22.11.2022",
+  "arrival_date": "22.11.2022",
+  "train_details": {
+    "trips": [
+      {
+        "departure_time": "22:24",
+        "source_city": "Frankfurt (Main) Hauptbahnhof tief 5090",
+        "destination_city": "Frankfurt (Main) Hauptbahnhof tief 5090",
+        "ticket_number": "221124628694",
+        "carriers_found": [
+          "DB Fernverkehr AG",
+          "DB Regio AG"
+        ]
+      }
+    ]
+  },
+  "guest_name": "Herr Maximilian KlaBen",
+  "guest_address": "Ludwig-Thoma-Str. 41, 85229 Markt Indersdorf",
+  "order_number": "DCRY7F",
+  "payment_method": "Lastschrift",
+  "payment_details": {
+    "iban": "DE16xxXXXXXXX3171",
+    "bic": ""
+  },
+  "vat_id": "DE 8141 60246",
+  "taxes_and_fees": [
+    {
+      "label": "MwSt",
+      "rate": "7%",
+      "net": "5.23€",
+      "vat": "0.57€"
+    }
+  ],
+  "totals": {
+    "net": "5.23€",
+    "vat": "0.57€",
+    "gross": "5.80€",
+    "total_amount": "5.80€"
+  },
+  "duplicates": {
+    "total_amount": [
+      "5.80€",
+      "5.80€"
+    ]
+  },
+  "items": [
+    {
+      "description": "RMV-Tarif, Einzelfahrt Erw., Frankfurt (Main) Hauptbahnhof tief 5090, gultig von: 22.11.2022",
+      "quantity": 1,
+      "netto": "5.23€",
+      "brutto": "5.80€",
+      "vat": "0.57€"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "ticket_number": "0572489795297",
+  "issuer_name": "Lufthansa",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln, GERMANY",
+  "issuer_city": "Köln",
+  "vat_id": "DE212",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "origin_city": "Barcelona",
+  "destination_city": "Munich",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "AH1810",
+        "date": "07MAR23",
+        "departure_time": "09:00",
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC"
+      },
+      {
+        "flight_number": "AH1809",
+        "date": "09MAR23",
+        "departure_time": "09:10",
+        "from": "Munich/MUC",
+        "to": "Seoul/SEULGTX2/DXEU"
+      }
+    ]
+  },
+  "total_amount": 212.78,
+  "currency": "EUR",
+  "tax_details": [
+    {
+      "rate": "0.630",
+      "net": 3.27,
+      "vat": 0.63
+    }
+  ],
+  "payment_details": {
+    "amount": 212.78,
+    "form_of_payment": "MSIB"
+  },
+  "transaction_dates": [
+    "10FEB23"
+  ],
+  "additional_info": {
+    "booking_reference": "KHX6M6",
+    "status": [
+      "Confirmed W",
+      "Confirmed S"
+    ],
+    "baggage_allowance": "WEULGTX2/DXEU",
+    "fare_basis": [
+      "OPC",
+      "OPC"
+    ],
+    "issued_by": "Lufthansa",
+    "issued_in": "FRANKFURT GERMANY",
+    "place_of_issuance": "FRANKFURT GERMANY",
+    "issuing_office": "23499221",
+    "fare_restriction": "FARE RESTRICTION MAY APPLY",
+    "tour_code": "PKI Number IPKI Nummer",
+    "additional_info": "Deutsche Lufthansa AG, Venloer Straße 151-153, D-50672 Köln"
+  }
+}

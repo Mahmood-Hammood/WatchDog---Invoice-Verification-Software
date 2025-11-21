@@ -1,0 +1,35 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "issuer_name": "HYATT PLACE FRANKFURT AIRPORT",
+    "issuer_city": "Frankfurt",
+    "guest_name": "Maximilian Klassen",
+    "check_in": "22.11.2022",
+    "check_out": "23.11.2022",
+    "room_number": "254",
+    "vat_id": "DE292110698",
+    "invoice_number": "202175",
+    "invoice_date": "22.11.2022"
+  },
+  "employer": {
+    "name": "conovum AG",
+    "address": "Nymphenburger Str. 13, Munchen BA 80335, Germany"
+  },
+  "issuer": {
+    "name": "Europahotel Baufeld 11.3 GmbH & Co. KG",
+    "address": "Bardo Feuring Mainz HRA 42016, 6/200/00469, Finanzamt Mainz",
+    "vat_id": "DE292110698",
+    "bank_details": {
+      "bank_name": "Volksbank Alzey-Worms",
+      "account_number": "0082918949",
+      "iban": "DE2155091200",
+      "bic": "GENODE61AZY"
+    },
+    "manager": "Matthias Lowin"
+  },
+  "issue_date": "22.11.2022",
+  "transaction_dates": [
+    "22.11.2022",
+    "23.11.2022"
+  ]
+}

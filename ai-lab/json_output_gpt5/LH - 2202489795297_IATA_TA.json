@@ -1,0 +1,184 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "issuer_name": "Lufthansa",
+  "issuer_legal_name": "Deutsche Lufthansa AG",
+  "issuer_address": [
+    "Venloer StraRe 151-153, D-50672 Koln",
+    "Venloer StraRe 151-153, D-50672 Koln"
+  ],
+  "issuer_city": "Koln",
+  "issuer_country": "Germany",
+  "place_of_issue": "FRANKFURT GERMANY",
+  "issuing_office": "23499221",
+  "vendor_payee": "Lufthansa",
+  "booking_reference": "KHX6M6",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "destination_city": "Barcelona",
+  "marketing_carrier": "Lufthansa",
+  "operating_carrier": "Lufthansa",
+  "validating_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa",
+    "Deutsche Lufthansa AG"
+  ],
+  "flight_details": {
+    "tickets": [
+      "2352489795297",
+      "2202489795297"
+    ],
+    "flights": [
+      {
+        "from_city": "Munich",
+        "from_airport_code": "MUC",
+        "to_city": "Barcelona",
+        "to_airport_code": "BCN",
+        "flight_number": "LH1810",
+        "date": "07.03.2023",
+        "departure_time": "09:00",
+        "status": "Confirmed",
+        "class": "W",
+        "baggage_allowance": "OPC",
+        "fare_basis": "WEULGTX2/DXEU",
+        "not_valid_after": "07.03.2023"
+      },
+      {
+        "from_city": "Barcelona",
+        "from_airport_code": "BCN",
+        "to_city": "Munich",
+        "to_airport_code": "MUC",
+        "flight_number": "LH1809",
+        "date": "09.03.2023",
+        "departure_time": "09:10",
+        "status": "Confirmed",
+        "class": "S",
+        "baggage_allowance": "OPC",
+        "fare_basis": "SEULGTX2/DXEU",
+        "not_valid_before": "09.03.2023"
+      }
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "QV",
+      "gross": 3.27,
+      "vat": null,
+      "rate": null,
+      "net": null,
+      "currency": "EUR"
+    },
+    {
+      "label": "DE",
+      "gross": 9.1,
+      "vat": null,
+      "rate": null,
+      "net": null,
+      "currency": "EUR"
+    },
+    {
+      "label": "OY",
+      "gross": 12.73,
+      "vat": null,
+      "rate": null,
+      "net": null,
+      "currency": "EUR"
+    },
+    {
+      "label": "RA",
+      "gross": 23.53,
+      "vat": null,
+      "rate": null,
+      "net": null,
+      "currency": "EUR"
+    },
+    {
+      "label": "JD",
+      "gross": 13.52,
+      "vat": null,
+      "rate": null,
+      "net": null,
+      "currency": "EUR"
+    },
+    {
+      "label": "0G",
+      "gross": 0.63,
+      "vat": null,
+      "rate": null,
+      "net": null,
+      "currency": "EUR"
+    }
+  ],
+  "amounts": {
+    "fare": {
+      "amount": 107.0,
+      "currency": "EUR"
+    },
+    "national_international_charge": {
+      "amount": 43.0,
+      "currency": "EUR"
+    },
+    "total": {
+      "amount": 212.78,
+      "currency": "EUR"
+    },
+    "grand_total": {
+      "amount": 212.78,
+      "currency": "EUR"
+    },
+    "gross_brutto_printed": "EUR2 212.78",
+    "net_netto_printed": "EUR212.78"
+  },
+  "totals": {
+    "net": 212.78,
+    "gross": 212.78,
+    "total_amount": 212.78,
+    "currency": "EUR"
+  },
+  "currency_1": "EUR",
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "09.03.2023"
+  },
+  "transaction_dates": {
+    "transaction_begin_date": "07.03.2023",
+    "transaction_end_date": "09.03.2023",
+    "dates": [
+      {
+        "label": "Date of issue",
+        "date": "10.02.2023"
+      },
+      {
+        "label": "Travel date",
+        "date": "07.03.2023"
+      },
+      {
+        "label": "Travel date",
+        "date": "09.03.2023"
+      },
+      {
+        "label": "Printed on",
+        "date": "09.03.2023"
+      }
+    ]
+  },
+  "duplicates": {
+    "ticket_number": [
+      "2352489795297",
+      "2202489795297"
+    ],
+    "issuer_address": [
+      "Venloer StraRe 151-153, D-50672 Koln",
+      "Venloer StraRe 151-153, D-50672 Koln"
+    ],
+    "gross": [
+      "EUR2 212.78",
+      "EUR 212.78"
+    ],
+    "total_amount": [
+      "EUR 212.78",
+      "EUR 212.78"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issuer_name": "Uber",
+  "vendor_payee": "QUATTROCARS",
+  "issue_date": "22.01.2025",
+  "passenger_name": "Maximilian",
+  "currency": "EUR",
+  "distance_km": 9.34,
+  "transport_details": {
+    "service_name": "UberX",
+    "driver_name": "Yannick",
+    "distance_km": 9.34,
+    "duration_min": 40,
+    "trips": [
+      {
+        "date": "22.01.2025",
+        "start_time": "21:05",
+        "end_time": "21:45",
+        "pickup_address": "1 Place du 11 Novembre 1918 & Place Madeleine Braun, 75010 Paris",
+        "pickup_city": "Paris",
+        "dropoff_address": "Les Saisons, 1-81 Bd de Neuilly, 92400 Courbevoie, Frankreich",
+        "dropoff_city": "Courbevoie",
+        "country": "Frankreich"
+      }
+    ]
+  },
+  "amounts": [
+    {
+      "label": "Fahrpreis",
+      "amount": 21.95,
+      "currency": "EUR"
+    },
+    {
+      "label": "Zwischensumme",
+      "amount": 21.95,
+      "currency": "EUR"
+    },
+    {
+      "label": "Trinkgeld",
+      "amount": 2.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Insgesamt",
+      "amount": 23.95,
+      "currency": "EUR"
+    }
+  ],
+  "totals": {
+    "subtotal": 21.95,
+    "tip_amount": 2.0,
+    "total_amount": 23.95,
+    "currency": "EUR"
+  },
+  "payments": [
+    {
+      "payment_method": "VISA",
+      "card_issuer": "Trade Republic",
+      "card_last4": "6593",
+      "payment_datetime": "22.01.2025 21:45"
+    },
+    {
+      "payment_method": "VISA",
+      "card_issuer": "Trade Republic",
+      "card_last4": "6593",
+      "payment_datetime": "22.01.2025 21:58"
+    }
+  ],
+  "payment_date": "22.01.2025",
+  "transaction_dates": [
+    {
+      "label": "ride_start",
+      "datetime": "22.01.2025 21:05"
+    },
+    {
+      "label": "ride_end",
+      "datetime": "22.01.2025 21:45"
+    },
+    {
+      "label": "payment",
+      "datetime": "22.01.2025 21:45"
+    },
+    {
+      "label": "payment",
+      "datetime": "22.01.2025 21:58"
+    },
+    {
+      "label": "issue",
+      "date": "22.01.2025"
+    }
+  ]
+}

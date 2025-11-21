@@ -1,0 +1,85 @@
+{
+  "receipt_type": "TRAIN",
+  "train_details": {
+    "trips": [
+      {
+        "departure_station": "Markt Indersdorf",
+        "arrival_station": "Dachau Bahnhof",
+        "departure_time": "29.11.2022 13:08",
+        "arrival_time": "29.11.2022 13:25",
+        "platform": "1",
+        "train_number": "S2"
+      },
+      {
+        "departure_station": "Dachau Bahnhof",
+        "arrival_station": "Munchen Hbf",
+        "departure_time": "29.11.2022 13:30",
+        "arrival_time": "01.12.2022 13:42",
+        "platform": "4",
+        "train_number": "RB 59151"
+      },
+      {
+        "departure_station": "Munchen Hbf",
+        "arrival_station": "Frankfurt(/Main)Hbf",
+        "departure_time": "01.12.2022 13:51",
+        "arrival_time": "01.12.2022 17:04",
+        "platform": "19",
+        "train_number": "ICE 624"
+      }
+    ],
+    "ticket_number": "CE KL",
+    "passenger_name": "Herr Maximilian Klalen",
+    "departure_date": "01.12.2022",
+    "arrival_date": "01.12.2022",
+    "destination_city": "Frankfurt(/Main)Hbf",
+    "carriers_found": [
+      "ICE",
+      "S2",
+      "RB 59151",
+      "ICE 624"
+    ]
+  },
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_city": "Frankfurt am Main",
+  "issue_date": "30.11.2022",
+  "transaction_dates": [
+    "30.11.2022"
+  ],
+  "payment_details": {
+    "payment_method": "Kreditkartenzahlung",
+    "card_number": "531954XXXXXX775"
+  },
+  "totals": {
+    "net": 100.85,
+    "vat_1": 5.22,
+    "vat_2": 5.22,
+    "gross": 115.85,
+    "total_amount": 115.85
+  },
+  "duplicates": {
+    "net": 100.85,
+    "vat": 5.22,
+    "gross": 115.85,
+    "total_amount": 115.85
+  },
+  "currency_1": "EUR",
+  "vat_id": "DE2900160002",
+  "items": [
+    {
+      "description": "ICE Fahrkarte",
+      "quantity": 1,
+      "unit_price": 100.85,
+      "total_price": 100.85
+    }
+  ],
+  "charges": [
+    {
+      "description": "MwSt (D) 19%",
+      "amount": 5.22
+    },
+    {
+      "description": "MwSt (D) 7%",
+      "amount": 5.22
+    }
+  ]
+}

@@ -1,20 +1,59 @@
 {
-  "receipt_type": "TAXI",
-  "issue_date": "2025-01-14",
+  "receipt_type": "TRANSPORT",
+  "issue_date": "14.01.2025",
+  "transaction_dates": [
+    "14.01.2025 19:41",
+    "14.01.2025 19:45"
+  ],
+  "transport_details": {
+    "trip_segments": [
+      {
+        "start_address": "16, 6th St, Minneapolis, MN 55402, US",
+        "end_address": "11500 Park Place Blvd, Minneapolis, MN 55416, US",
+        "distance_km": 7.78,
+        "duration_minutes": 10,
+        "transport_type": "UberX"
+      }
+    ],
+    "distance_km": 7.78,
+    "duration_minutes": 10,
+    "start_time": "19:31",
+    "end_time": "19:41"
+  },
+  "amounts": {
+    "total_amount_usd": 14.74,
+    "total_amount_eur": 14.74,
+    "exchange_rate": 0.9751,
+    "tax_details": [
+      {
+        "rate": null,
+        "net": null,
+        "vat": null
+      }
+    ],
+    "tip_amount": 1.77
+  },
   "payment_details": {
     "payment_method": "VISA",
-    "card_last_digits": "6593"
+    "card_last_digits": "6593",
+    "payment_date": "14.01.2025 19:45"
   },
-  "total_amount": 14.74,
-  "currency": "EUR",
-  "tax_id": null,
-  "vat_id": null,
-  "trip_details": {
-    "pickup_address": "6th St, Minneapolis, MN 55402, US",
-    "dropoff_address": "Park Place Blvd, Minneapolis, MN 55416, US",
-    "distance_km": 7.78,
-    "duration_min": 101,
-    "departure_time": "2025-01-14T19:31",
-    "arrival_time": "2025-01-14T19:41"
+  "currency_1": "USD",
+  "currency_2": "EUR",
+  "totals": {
+    "net": 13.13,
+    "vat": 1.77,
+    "gross": 15.12,
+    "total_amount": 14.74
+  },
+  "duplicates": {
+    "total_amount": [
+      13.13,
+      13.13
+    ],
+    "tip_amount": [
+      1.77,
+      1.77
+    ]
   }
 }

@@ -253,8 +253,14 @@ def check_receipt_dates(data, trips_df):
         }
 
     elif receipt_type == "hotel":
-        check_in = parse_date_safe(find_key_recursive(data, "check_in"))
-        check_out = parse_date_safe(find_key_recursive(data, "check_out"))
+        check_in = parse_date_safe(
+            find_key_recursive(data, "check_in") or find_key_recursive(data, "arrival_date")
+        )
+
+        check_out = parse_date_safe(
+            find_key_recursive(data, "check_out") or find_key_recursive(data, "departure_date")
+        )
+
 
         if not check_in or not check_out:
             return {
@@ -401,7 +407,7 @@ def insert_fraud_result_to_db(engine, result, data, llm_response=None, llm_row=N
     using the SAME UUID (check_id). If the base check fails (fraud score=10),
     the LLM row will be marked as 'Skipped' but still inserted for auditing.
     """
-
+    # uuid4 depends on randomness (128-bit)
     check_id = str(uuid.uuid4())
     data_json = json.dumps(data)
 

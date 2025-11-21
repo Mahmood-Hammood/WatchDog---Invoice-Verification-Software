@@ -1,0 +1,82 @@
+{
+  "receipt_type": "TRAIN",
+  "total_amount": "68,15€",
+  "issue_date": "16.11.2022",
+  "payment_date": "16.11.2022",
+  "valid_from": "23.11.2022",
+  "travel_date": "23.11.2022",
+  "fare_type": "Super Sparpreis (Einfache Fahrt)",
+  "class": "2",
+  "discount_card": "BC25",
+  "customer_name": "Herr Maximilian Klalen",
+  "payment_method": "Kreditkarte",
+  "credit_card_number": "531954XXXXXX7775",
+  "booking_time": "16:41",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78.-84, 60486 Frankfurt am Main",
+  "issuer_additional": "DB Regio AG, Europa-Allee 70-76, 60486 Frankfurt am Main",
+  "issuer_tax_number": "29/001/60002",
+  "total_vat": "4,45€",
+  "items": [
+    {
+      "description": "ICE Fahrkarte",
+      "price": "63,65€"
+    },
+    {
+      "description": "Reservierung",
+      "price": "4,50€"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt (D) 7%",
+      "rate": "7%",
+      "net": "63,65€",
+      "vat": "4,16€"
+    },
+    {
+      "label": "MwSt (D) 19%",
+      "rate": "19%",
+      "net": "4,50€",
+      "vat": "0,29€"
+    }
+  ],
+  "online_ticket_code": "SSPX0477",
+  "validation_code": "V4NGTP",
+  "reservation_number": "8066 1014 690755",
+  "reservation_details": "1 Sitzplatz, Wg. 22, Pl.31, 1 Fenster, Tisch, Nichtraucher",
+  "route": "Frankfurt(M) Flughafen Fernbf -> Munchen Hbf -> Munchen Hbf (tief) -> Markt Indersdorf",
+  "connection_details": [
+    {
+      "departure_station": "Frankfurt(M) Flughafen Fernbf",
+      "departure_date": "23.11.2022",
+      "departure_time": "17:19",
+      "track": "4",
+      "product": "ICE 1123"
+    },
+    {
+      "arrival_station": "Munchen Hbf",
+      "arrival_date": "23.11.2022",
+      "arrival_time": "20:24",
+      "arrival_track": "17"
+    },
+    {
+      "departure_station": "Munchen Hbf (tief)",
+      "departure_date": "23.11.2022",
+      "departure_time": "21:10",
+      "track": "2",
+      "product": "S2"
+    },
+    {
+      "arrival_station": "Markt Indersdorf",
+      "arrival_date": "23.11.2022",
+      "arrival_time": "21:52",
+      "arrival_track": "1"
+    }
+  ],
+  "payment_details": {
+    "amount": "68,15€",
+    "date": "16.11.2022",
+    "method": "Kreditkarte"
+  }
+}

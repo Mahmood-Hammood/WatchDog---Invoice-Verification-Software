@@ -1,0 +1,287 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "The Italian",
+  "invoice_number": "69496",
+  "issue_date": "21.06.2022",
+  "issue_time": "21:02:03",
+  "vendor_payee": "The Italian",
+  "issuer_postal_code": "60549",
+  "phone_number": "+49",
+  "payment_details": {
+    "method": "Card",
+    "payment_date": "21.06.2022",
+    "transaction_id": "249150",
+    "total_paid": {
+      "amount": 150.0,
+      "currency": "EUR"
+    },
+    "sign_payer": "531176"
+  },
+  "tip_amount": {
+    "amount": 15.3,
+    "currency": "EUR"
+  },
+  "food_details": {
+    "table_number": "72",
+    "waiter_name": "Levin",
+    "items": [
+      {
+        "name": "Rhon Sprudel",
+        "quantity": 1,
+        "size": "0,75",
+        "tax_code": "A"
+      },
+      {
+        "name": "Cranberry",
+        "quantity": 1,
+        "tax_code": "A"
+      },
+      {
+        "name": "Cranberry",
+        "quantity": 1,
+        "size": "0,5",
+        "tax_code": "A"
+      },
+      {
+        "name": "Radeberger",
+        "quantity": 2,
+        "size": "0,4",
+        "tax_code": "A"
+      },
+      {
+        "name": "Radler",
+        "quantity": 1,
+        "size": "0,4",
+        "tax_code": "A"
+      },
+      {
+        "name": "Künstler Riesling",
+        "quantity": 1,
+        "size": "0,21",
+        "tax_code": "A"
+      },
+      {
+        "name": "Blanc de Noir",
+        "quantity": 1,
+        "size": "0,21",
+        "tax_code": "A"
+      },
+      {
+        "name": "Insalata Avocado",
+        "quantity": 1,
+        "tax_code": "B"
+      },
+      {
+        "name": "Italian Burger",
+        "quantity": 3,
+        "tax_code": "B"
+      },
+      {
+        "name": "Risotto Funghi",
+        "quantity": 1,
+        "tax_code": "B"
+      },
+      {
+        "name": "Pala Caprese",
+        "quantity": 1,
+        "tax_code": "B"
+      },
+      {
+        "name": "Bruschetta Pomodoro",
+        "quantity": 2,
+        "tax_code": "B",
+        "unit_price": {
+          "amount": 6.1,
+          "currency": "EUR"
+        }
+      },
+      {
+        "name": "TIP",
+        "quantity": 1,
+        "tax_code": "C",
+        "amount": {
+          "amount": 15.3,
+          "currency": "EUR"
+        }
+      }
+    ]
+  },
+  "tax_details": [
+    {
+      "code": "A",
+      "rate_percent": 19,
+      "net": {
+        "amount": 35.13,
+        "currency": "EUR"
+      },
+      "vat": {
+        "amount": 6.67,
+        "currency": "EUR"
+      },
+      "gross": {
+        "amount": 41.8,
+        "currency": "EUR"
+      }
+    },
+    {
+      "code": "B",
+      "rate_percent": 7,
+      "net": {
+        "amount": 86.82,
+        "currency": "EUR"
+      },
+      "vat": {
+        "amount": 6.08,
+        "currency": "EUR"
+      },
+      "gross": {
+        "amount": 92.9,
+        "currency": "EUR"
+      }
+    },
+    {
+      "code": "C",
+      "rate_percent": 0,
+      "net": {
+        "amount": 15.3,
+        "currency": "EUR"
+      },
+      "vat": {
+        "amount": 0.0,
+        "currency": "EUR"
+      },
+      "gross": {
+        "amount": 15.3,
+        "currency": "EUR"
+      }
+    }
+  ],
+  "totals": {
+    "total_amount": {
+      "amount": 150.0,
+      "currency": "EUR"
+    }
+  },
+  "transaction_dates": [
+    {
+      "transaction_begin_date": "21.06.2022",
+      "transaction_begin_time": "21:02:19"
+    },
+    {
+      "transaction_end_date": "21.06.2022",
+      "transaction_end_time": "21:02:19"
+    },
+    {
+      "transaction_date": "21.06.2022",
+      "transaction_time": "18:21:12"
+    }
+  ],
+  "signature": {
+    "data": [
+      "ACRPROtINTANIRNRLZGPUNO1092107002101",
+      "E3810C50DUF05RIFARA7ULFEANAENCATUHRG"
+    ],
+    "algorithm": "ecdsa-plain-SHA384"
+  },
+  "currency_1": "EUR",
+  "unassigned_amounts": [
+    {
+      "amount": 6.1,
+      "currency": "EUR"
+    },
+    {
+      "amount": 5.4,
+      "currency": "EUR"
+    },
+    {
+      "amount": 8.6,
+      "currency": "EUR"
+    },
+    {
+      "amount": 4.3,
+      "currency": "EUR"
+    },
+    {
+      "amount": 10.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 7.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 12.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 11.9,
+      "currency": "EUR"
+    },
+    {
+      "amount": 41.7,
+      "currency": "EUR"
+    },
+    {
+      "amount": 13.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 13.9,
+      "currency": "EUR"
+    },
+    {
+      "amount": 15.3,
+      "currency": "EUR"
+    },
+    {
+      "amount": 150.0,
+      "currency": "EUR"
+    },
+    {
+      "amount": 15.3,
+      "currency": "EUR"
+    },
+    {
+      "amount": 41.8,
+      "currency": "EUR"
+    },
+    {
+      "amount": 92.9,
+      "currency": "EUR"
+    },
+    {
+      "amount": 15.3,
+      "currency": "EUR"
+    }
+  ],
+  "duplicates": [
+    {
+      "label": "Rechnungsbetrag",
+      "value": {
+        "amount": 150.0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "label": "Rechnungsbetrag",
+      "value": {
+        "amount": 150.0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "label": "Trinkgeld",
+      "value": {
+        "amount": 15.3,
+        "currency": "EUR"
+      }
+    },
+    {
+      "label": "Trinkgeld",
+      "value": {
+        "amount": 15.3,
+        "currency": "EUR"
+      }
+    }
+  ]
+}

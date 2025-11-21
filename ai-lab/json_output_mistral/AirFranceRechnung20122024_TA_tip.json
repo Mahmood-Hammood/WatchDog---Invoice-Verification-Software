@@ -1,0 +1,62 @@
+{
+  "invoice_number": "TADE0024574396",
+  "invoice_date": "2025-01-23",
+  "seller": {
+    "name": "AIR FRANCE",
+    "address": {
+      "street": "De-Saint-Exupery-Strabe 10",
+      "city": "Frankfurt",
+      "postal_code": "605491",
+      "country": "Deutschland"
+    }
+  },
+  "buyer": {
+    "name": "MAXIMILIANT KLASSEN",
+    "company": "conovum AG",
+    "address": {
+      "street": "Nymphenburger Str. 13",
+      "city": "Munchen",
+      "postal_code": "80335",
+      "country": "GERMANY"
+    }
+  },
+  "iata_number": "23494774",
+  "items": [
+    {
+      "date": "2024-12-20",
+      "description": "International Air Ticket",
+      "route": "PARIS/MUNICH",
+      "passenger_name": "KLASSEN MAXIMILIANT MR",
+      "class": "KLASSEN",
+      "net_amount": 78.0,
+      "tax_rate": 0.0,
+      "tax_amount": 0.0,
+      "additional_charges": 1.5,
+      "other_taxes": 33.93,
+      "gross_amount": 113.43
+    }
+  ],
+  "tax_information": {
+    "tax_rate": "19%",
+    "tax_exemption": "DE-Umsatzsteuerfrei gem. $26 ABS. 3UStG",
+    "tax_id": "DE114105653"
+  },
+  "summary": {
+    "net_total": 78.0,
+    "tax_total": 33.93,
+    "tip": 0.0,
+    "other_taxes_total": 33.93,
+    "grand_total": 113.43
+  },
+  "payment": {
+    "method": "American Express Karte",
+    "paid_amount": 113.43,
+    "paid_date": "2025-01-23"
+  },
+  "seller_legal_info": {
+    "name": "Société Air France S.A.",
+    "address": "45, rue de Paris, 95747 Roissy Charles de Gaulle, FRANKREICH",
+    "registration_number": "RCS Bobigny Nr.: 420495 178",
+    "website": "www.airfrance.de"
+  }
+}

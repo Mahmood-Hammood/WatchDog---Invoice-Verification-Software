@@ -1,90 +1,55 @@
 {
   "receipt_type": "FLIGHT",
-  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
-  "booking_reference": "KHX6M6",
-  "ticket_number": "2202489795297",
+  "issue_date": "10.02.2023",
   "departure_date": "07.03.2023",
   "arrival_date": "09.03.2023",
   "flight_details": {
     "flights": [
       {
         "flight_number": "LH1810",
-        "departure_date": "07.03.2023",
-        "departure_time": "09:00",
-        "from": "Munich/MUC",
-        "to": "Barcelona/BCN",
-        "status": "Confirmed",
-        "class": "W",
-        "fare_basis": "WEULGTX2/DXEU",
-        "baggage_allowance": "OPC",
-        "not_valid_before": "07.03.2023",
-        "not_valid_after": "07.03.2023",
-        "operated_by": "Lufthansa"
+        "departure_city": "Barcelona",
+        "destination_city": "Munich",
+        "departure_time": "07.03.2023 09:00",
+        "arrival_time": "09.03.2023 09:10"
       },
       {
         "flight_number": "LH1809",
-        "departure_date": "09.03.2023",
-        "departure_time": "09:10",
-        "from": "Barcelona/BCN",
-        "to": "Munich/MUC",
-        "status": "Confirmed",
-        "class": "S",
-        "fare_basis": "SEULGTX2/DXEU",
-        "baggage_allowance": "OPC",
-        "not_valid_before": "09.03.2023",
-        "not_valid_after": "09.03.2023",
-        "operated_by": "Lufthansa"
-      }
-    ]
-  },
-  "payment_details": {
-    "currency": "EUR",
-    "total_amount": 212.78,
-    "fare": 107.0,
-    "taxes_and_fees": 43.0,
-    "national_international_charge": 23.53,
-    "airline_service_fees": [
-      {
-        "type": "DE",
-        "amount": 9.1
-      },
-      {
-        "type": "OY",
-        "amount": 12.73
-      },
-      {
-        "type": "RA",
-        "amount": 23.53
-      },
-      {
-        "type": "JD",
-        "amount": 13.52
-      },
-      {
-        "type": "OG",
-        "amount": 0.63
-      },
-      {
-        "type": "QV",
-        "amount": 3.27
+        "departure_city": "Munich",
+        "destination_city": "Seoul",
+        "departure_time": "09.03.2023 09:10",
+        "arrival_time": "09.03.2023 09:10"
       }
     ],
-    "grand_total": 212.78
+    "ticket_number": "2202489795297",
+    "issuer_name": "Deutsche Lufthansa AG",
+    "issuer_address": "Venloer Straße 151-153, D-50672 Köln",
+    "issuer_city": "Köln",
+    "vat_id": null,
+    "ticket_issue_date": "10.02.2023",
+    "ticket_issue_place": "FRANKFURT GERMANY",
+    "ticket_status": "Confirmed",
+    "ticket_status_code": "W",
+    "ticket_validity": {
+      "not_valid_after": [
+        "07MAR23",
+        "09MAR23"
+      ]
+    }
   },
-  "issuer_name": "Deutsche Lufthansa AG",
-  "issuer_address": "Venloer StraBe 151-153, D-506721 Koln",
-  "issuer_city": "Koln",
-  "issue_date": "09.03.2023",
-  "place_of_issue": "Frankfurt, Germany",
-  "validating_carrier": "Lufthansa",
-  "carriers_found": [
-    "Lufthansa"
+  "amounts": {
+    "total_amount": 212.78,
+    "currency": "EUR",
+    "tax": 3.27,
+    "net": 107.0,
+    "gross": 212.78
+  },
+  "transaction_dates": [
+    "10.02.2023"
   ],
-  "fare_restrictions": "FARE RESTRICTION MAY APPLY",
-  "ticket_conditions": "DE: GRENZUEBERSCHREITENDE BEFOERDERUNG VON PERSONEN IM LUFTVERKEHR PAR. 26 (3) USTG",
-  "additional_information": {
-    "tour_code": "23499221",
-    "issuing_office": "PKI Number: 23499221",
-    "baggage_information_link": "https://www.lufthansa.com/us/en/Free-baggage-rules"
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "payment_details": {
+    "payment_method": "Exchange",
+    "payment_amount": 212.78,
+    "payment_currency": "EUR"
   }
 }

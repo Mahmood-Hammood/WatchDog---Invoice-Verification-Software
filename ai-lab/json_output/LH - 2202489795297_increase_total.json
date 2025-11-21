@@ -1,0 +1,73 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "ticket_number": [
+    "0572489795297",
+    "23499221"
+  ],
+  "issuer_name": "Lufthansa",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln, GERMANY",
+  "issuer_city": "Köln",
+  "issuer_country": "Germany",
+  "issuer_vat_id": null,
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "passenger_info": {
+    "name": "KLASSEN, MAXIMILIANT Mr"
+  },
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH1810",
+        "date": "07MAR23",
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC",
+        "departure_time": "09:00",
+        "arrival_time": "09:10"
+      },
+      {
+        "flight_number": "LH1809",
+        "date": "09MAR23",
+        "from": "Munich/MUC",
+        "to": "Barcelona/BCN",
+        "departure_time": "09:10",
+        "arrival_time": null
+      }
+    ],
+    "origin_city": "Barcelona",
+    "destination_city": "Munich"
+  },
+  "payment_details": {
+    "total_amount": 255.78,
+    "currency": "EUR",
+    "net_amount": 212.78,
+    "vat": 43.0,
+    "taxes_and_fees": [
+      {
+        "label": "QV",
+        "amount": 3.27
+      }
+    ],
+    "additional_charges": [
+      {
+        "label": "EUR 107.00",
+        "amount": 107.0
+      },
+      {
+        "label": "EUR 43.00",
+        "amount": 43.0
+      }
+    ],
+    "grand_total": 255.78
+  },
+  "transaction_dates": [
+    "10.02.2023"
+  ],
+  "totals": {
+    "net": 212.78,
+    "vat": 43.0,
+    "gross": 255.78,
+    "total_amount": 255.78
+  }
+}

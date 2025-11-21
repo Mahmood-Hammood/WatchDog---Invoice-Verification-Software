@@ -1,0 +1,131 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "17.02.2023",
+  "invoice_number": "150750",
+  "reference": "61651608-1",
+  "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+  "issuer_brand": "Capri by Fraser Frankfurt",
+  "issuer_address": "Europa-Allee 42, 60327 Frankfurt am Main, Germany",
+  "issuer_city": "Frankfurt am Main",
+  "target_city": "Frankfurt am Main",
+  "issuer_country": "Germany",
+  "vat_id": "DE298890431",
+  "issuer_phone": "+49 69 1338877-888",
+  "issuer_fax": "+49 69 133887-999",
+  "issuer_email": "reservaions.frankturt@capribyraser.com",
+  "issuer_website": "www.caprlb,yraser.com",
+  "printed_date": "17.02.2023",
+  "printed_time": "06:31",
+  "cashier_name": "CFGSGK",
+  "currency": "EUR",
+  "customer_reference": "HRS-46bae8bf61",
+  "buyer": {
+    "name": "Conovum Ag",
+    "address": "Nymphenburger Strasse 13, 80335 Munchen, Germany",
+    "city": "Munchen",
+    "postal_code": "80335",
+    "country": "Germany"
+  },
+  "hotel_details": {
+    "hotel_name": "Capri by Fraser Frankfurt",
+    "guest_name": "Klalsen, Mr Maximilian",
+    "room_number": "111",
+    "check_in": "16.02.2023",
+    "check_out": "17.02.2023",
+    "charges": [
+      {
+        "date": "16.02.2023",
+        "description": "Package Charge",
+        "amount": 80.0,
+        "currency": "EUR"
+      },
+      {
+        "date": "16.02.2023",
+        "description": "Master Card PG Online",
+        "type": "payment",
+        "amount": -80.0,
+        "currency": "EUR"
+      }
+    ]
+  },
+  "totals": {
+    "net": 74.48,
+    "vat": 5.52,
+    "gross": 80.0,
+    "total_amount": 80.0,
+    "currency": "EUR"
+  },
+  "tax_details": [
+    {
+      "category": "VATF&B",
+      "rate_percent": "7.00%",
+      "gross": 7.0,
+      "vat": 0.46,
+      "currency": "EUR"
+    },
+    {
+      "category": "VATF F&B",
+      "rate_percent": "19.00%",
+      "gross": 3.0,
+      "vat": 0.48,
+      "currency": "EUR"
+    },
+    {
+      "category": "VAT Room",
+      "rate_percent": "7.00%",
+      "gross": 70.0,
+      "vat": 4.58,
+      "currency": "EUR"
+    }
+  ],
+  "amounts_summary": {
+    "charges_total": 80.0,
+    "payments_total": -80.0,
+    "balance": 0.0,
+    "currency": "EUR",
+    "tax_total": 5.52
+  },
+  "bank_details": {
+    "account_name": "Frasers Hospitality Germany GmbH",
+    "bank_name": "Commerzbank",
+    "bank_address": "Neß 7-9, 20457 Hamburg",
+    "blz": "20040000",
+    "account_number": "621187400",
+    "iban": "DE21 2004 0000 0621 1874 00",
+    "bic": "COBADEFFXXX"
+  },
+  "payment_details": [
+    {
+      "payment_date": "16.02.2023",
+      "payment_method": "Master Card",
+      "description": "Master Card PG Online",
+      "amount": -80.0,
+      "currency": "EUR"
+    }
+  ],
+  "transaction_dates": {
+    "transaction_begin_date": "16.02.2023",
+    "transaction_end_date": "17.02.2023",
+    "others": [
+      {
+        "label": "Gedruckt am",
+        "date": "17.02.2023",
+        "time": "06:31"
+      },
+      {
+        "label": "Charge",
+        "date": "16.02.2023"
+      },
+      {
+        "label": "Payment",
+        "date": "16.02.2023"
+      }
+    ]
+  },
+  "duplicates": {
+    "total_amount": [
+      80.0,
+      80.0
+    ]
+  }
+}

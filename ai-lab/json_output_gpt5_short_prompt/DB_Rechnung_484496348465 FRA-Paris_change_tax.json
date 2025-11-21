@@ -1,0 +1,122 @@
+{
+  "receipt_type": "TRAIN",
+  "total_amount": "76,50 €",
+  "vat_id": "",
+  "issue_date": "11.12.2024",
+  "payment_date": "11.12.2024",
+  "check_in": "",
+  "check_out": "",
+  "departure_date": "",
+  "arrival_date": "",
+  "order_number": "484496348465",
+  "invoice_number": "2024-48449634846",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_contact": "www.bahn.de/hilfe",
+  "issuer_tax_number": "29/001/60002",
+  "issuer_register_court": "Frankfurt am Main",
+  "issuer_hrb": "83 173",
+  "customer_name": "Maximilian KlaBen",
+  "customer_address": "Nymphenburger Str. 13, 80335 Munchen",
+  "items": [
+    {
+      "date": "11.12.2024",
+      "description": "Fahrkarte Sparpreis Europa",
+      "price": "71,30 €",
+      "service_date": "22.01.2025",
+      "tax_rate": "78(D)",
+      "from": "Frankfurt (M) Flughafen Fernbf",
+      "to": "Paris Est",
+      "via": "Mannheim Hbf",
+      "class": "2. Klasse",
+      "passengers": [
+        "1 Person (27-64 Jahre)",
+        "1 Person (ab 15 Jahre)"
+      ]
+    },
+    {
+      "date": "",
+      "description": "Partneranteile",
+      "price": "51,25 €",
+      "service_date": "",
+      "tax_rate": "",
+      "from": "",
+      "to": "",
+      "via": "",
+      "class": "",
+      "passengers": []
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierung Frankfurt (M)",
+      "price": "0,00 €",
+      "service_date": "22.01.2025",
+      "tax_rate": "",
+      "from": "",
+      "to": "",
+      "via": "",
+      "class": "",
+      "passengers": []
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierung Mannheim Hbf",
+      "price": "0,00 €",
+      "service_date": "22.01.2025",
+      "tax_rate": "",
+      "from": "",
+      "to": "",
+      "via": "",
+      "class": "",
+      "passengers": []
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierungsentgelt 2. Klasse",
+      "price": "0,00 €",
+      "service_date": "22.01.2025",
+      "tax_rate": "",
+      "from": "",
+      "to": "",
+      "via": "",
+      "class": "",
+      "passengers": []
+    },
+    {
+      "date": "11.12.2024",
+      "description": "Reservierungsentgelt 2. Klasse",
+      "price": "5,20 €",
+      "service_date": "22.01.2025",
+      "tax_rate": "178(D)",
+      "from": "",
+      "to": "",
+      "via": "",
+      "class": "",
+      "passengers": []
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "Reservierungsentgelt 2. Klasse",
+      "rate": "178(D)",
+      "net": "4,86 €",
+      "gross": "5,20€",
+      "vat": "3,34 €"
+    },
+    {
+      "label": "Summe (netto)",
+      "rate": "7 % (D)",
+      "net": "23,60€",
+      "gross": "",
+      "vat": "15,65€"
+    }
+  ],
+  "payment_details": {
+    "transaction_type": "Zahlung",
+    "payment_method": "Kreditkarte",
+    "card_number_masked": "475211XXXXXX6593",
+    "amount": "76,50 €",
+    "date": "11.12.2024"
+  },
+  "notes": "Dieses Dokument berechtigt nicht zur Fahrt."
+}

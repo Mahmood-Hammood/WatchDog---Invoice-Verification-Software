@@ -1,67 +1,113 @@
 {
   "receipt_type": "FOOD",
+  "issuer_name": "Gaststatte Mutter Ernst",
+  "issuer_details": {
+    "company_name": "Alte Frankfurter Restauration",
+    "owner_name": "Herr Stephan Ullrich",
+    "address": "Rahmhofstr. 2-4, D-60313 Frankfurt, Germany",
+    "phone": "+496915341610",
+    "tax_number": "01487632829"
+  },
   "issue_date": "06.05.2025",
-  "total_amount": 117.8,
-  "payment_method": "Bar",
+  "invoice_number": "73882",
+  "service_staff": "Moni",
   "items": [
     {
-      "name": "Handkase",
+      "description": "Handkase",
       "quantity": 1,
-      "unit_price": 7.0,
-      "total_price": 7.0
+      "amount": "2.00 EUR"
     },
     {
-      "name": "Wildschw.brt. Krt/P",
+      "description": "Wildschw.brt. Krt/P",
       "quantity": 1,
-      "unit_price": 16.5,
-      "total_price": 16.5
+      "unit_price": "16.50 EUR",
+      "amount": "16.50 EUR",
+      "tax_category": "(1)"
     },
     {
-      "name": "Schnitzel GS KS",
+      "description": "Schnitzel GS KS",
       "quantity": 2,
-      "unit_price": 20.5,
-      "total_price": 41.0
+      "unit_price": "20.50 EUR",
+      "amount": "41.00 EUR",
+      "tax_category": "(1)"
     },
     {
-      "name": "Wasser still 0,75 l",
+      "description": "Wasser still",
       "quantity": 1,
-      "unit_price": 6.0,
-      "total_price": 6.0
+      "size": "0.75 l",
+      "unit_price": "6.00 EUR",
+      "amount": "6.00 EUR",
+      "tax_category": "(1)"
     },
     {
-      "name": "Pils 0,2",
+      "description": "Pils",
       "quantity": 1,
-      "unit_price": 2.7,
-      "total_price": 2.7
+      "size": "0.2 l"
     },
     {
-      "name": "Pils 0,4",
+      "description": "Pils",
       "quantity": 3,
-      "unit_price": 5.2,
-      "total_price": 15.6
+      "size": "0.4 l"
     },
     {
-      "name": "A-Wein sauer 0,25 l",
+      "description": "A-Wein sauer",
       "quantity": 3,
-      "unit_price": 3.0,
-      "total_price": 9.0
+      "size": "0.25 l",
+      "unit_price": "3.00 EUR",
+      "amount": "9.00 EUR",
+      "tax_category": "(1)"
     },
     {
-      "name": "Mispelchen 2 cl",
+      "description": "Mispelchen",
       "quantity": 5,
-      "unit_price": 4.0,
-      "total_price": 20.0
+      "size": "2 cl",
+      "unit_price": "4.00 EUR",
+      "amount": "20.00 EUR",
+      "tax_category": "(1)"
     }
   ],
-  "tax": {
-    "rate": 19.0,
-    "amount": 18.81
+  "subtotals": {
+    "net_amount": "98.99 EUR",
+    "vat_19_percent": "18.81 EUR",
+    "additional_charges": [
+      {
+        "description": "SUNNE",
+        "amounts": [
+          {
+            "amount": "7.00 EUR",
+            "tax_category": "(1)"
+          },
+          {
+            "amount": "2.70 EUR",
+            "tax_category": "(1)"
+          },
+          {
+            "amount": "15.60 EUR",
+            "tax_category": "(1)"
+          }
+        ]
+      }
+    ]
   },
-  "net_amount": 98.99,
-  "payment_details": {
-    "payment_date": "06.05.2025",
-    "transaction_id": "69324203",
-    "card_type": "Mastercard",
-    "card_number_end": "9115"
-  }
+  "totals": {
+    "total_amount_in_cash": "117.80 EUR",
+    "total_amount_on_card": "130.00 EUR"
+  },
+  "payment_details": [
+    {
+      "method": "Cash",
+      "amount": "117.80 EUR",
+      "date_time": "06.05.2025 19:16"
+    },
+    {
+      "method": "Mastercard",
+      "amount": "130.00 EUR",
+      "date_time": "06.05.2025 21:40",
+      "transaction_id": "69324203",
+      "authorization_number": "771982",
+      "card_number": "####*#######91",
+      "transaction_reference": "024157",
+      "receipt_number": "0431"
+    }
+  ]
 }

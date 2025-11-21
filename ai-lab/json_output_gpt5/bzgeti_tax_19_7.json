@@ -1,0 +1,161 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "17.02.2023",
+  "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+  "issuer_brand": "Capri by Fraser Frankfurt",
+  "issuer_address": "Europa-Allee 42, Frankfurt am Main 60327",
+  "issuer_city": "Frankfurt am Main",
+  "target_city": "Frankfurt am Main",
+  "issuer_country": "Germany",
+  "vat_id": "DE298890431",
+  "issuer_phone": "+49 69 1338877-888",
+  "issuer_fax": "+49 69 133887-999",
+  "issuer_email": "reservaions.frankturt@capribyraser.com",
+  "website": "www.caprlb,yraser.com",
+  "invoice_number": "61651608-1",
+  "reference_number": "61651608-1",
+  "account_reference": "150750",
+  "cashier_name": "CFGSGK",
+  "currency": "EUR",
+  "employer": {
+    "name": "Conovum Ag",
+    "address": "Nymphenburger Strasse 13, 80335 Munchen",
+    "country": "Germany"
+  },
+  "guest_name": "Klalsen, Mr Maximilian",
+  "room_number": "111",
+  "check-in": "16.02.2023",
+  "check-out": "17.02.2023",
+  "hotel_details": {
+    "booking_reference": "HRS-46bae8bf61",
+    "items": [
+      {
+        "date": "16.02.2023",
+        "description": "Package Charge",
+        "amount": "80.00 EUR"
+      },
+      {
+        "date": "16.02.2023",
+        "description": "Master Card PG Online",
+        "amount": "-80.00 EUR",
+        "payment_method": "Master Card"
+      }
+    ],
+    "costs": "80.00 EUR",
+    "payments": "-80.00 EUR",
+    "balance": "0.00 EUR",
+    "pages": "1 von 1"
+  },
+  "payment_details": {
+    "payment_method": "Master Card PG Online",
+    "payment_date": "16.02.2023"
+  },
+  "bank_details": {
+    "account_name": "Frasers Hospitality Germany GmbH",
+    "bank_name": "Commerzbank",
+    "bank_address": "NeB 7-9, 20457 Hamburg",
+    "blz": "20040000",
+    "account_number": "621187400",
+    "iban": "DE21: 2004 00000621187400",
+    "bic": "COBADEFFXXX"
+  },
+  "tax_details": [
+    {
+      "category": "VATF&B",
+      "rate": "7.00%",
+      "gross": "7.00 EUR",
+      "vat": "0.46 EUR"
+    },
+    {
+      "category": "VATF F&B",
+      "rate": "19.00%",
+      "gross": "3.00 EUR",
+      "vat": "0.48 EUR"
+    },
+    {
+      "category": "VAT Room",
+      "rate": "7.00%",
+      "gross": "70.00 EUR",
+      "vat": "4.58 EUR"
+    },
+    {
+      "category": "USt 0%",
+      "rate": "0.00%",
+      "gross": "0.00 EUR",
+      "vat": "0.00 EUR"
+    },
+    {
+      "category": "Steuer gesamt",
+      "gross": "80.00 EUR",
+      "vat": "5.52 EUR"
+    }
+  ],
+  "totals": {
+    "net": "74.48 EUR",
+    "vat": "5.52 EUR",
+    "gross": "80.00 EUR",
+    "total_amount": "80.00 EUR"
+  },
+  "amounts_all": [
+    "80.00 EUR",
+    "-80.00 EUR",
+    "0.00 EUR",
+    "74.48 EUR",
+    "5.52 EUR",
+    "7.00 EUR",
+    "3.00 EUR",
+    "70.00 EUR",
+    "0.46 EUR",
+    "0.48 EUR",
+    "4.58 EUR",
+    "5.52 EUR",
+    "90.48 EUR"
+  ],
+  "duplicates": {
+    "net": [
+      "74.48 EUR",
+      "74.48 EUR"
+    ],
+    "vat": [
+      "5.52 EUR",
+      "5.52 EUR"
+    ],
+    "total_amount": [
+      "80.00 EUR",
+      "80.00 EUR"
+    ]
+  },
+  "transaction_dates": {
+    "dates": [
+      {
+        "label": "Anreise",
+        "date": "16.02.2023"
+      },
+      {
+        "label": "Abreise",
+        "date": "17.02.2023"
+      },
+      {
+        "label": "Rechnungsdatum",
+        "date": "17.02.2023"
+      },
+      {
+        "label": "Gedruckt am",
+        "date": "17.02.2023",
+        "time": "06:31"
+      },
+      {
+        "label": "Transaktion",
+        "date": "16.02.2023",
+        "description": "Master Card PG Online"
+      },
+      {
+        "label": "Transaktion",
+        "date": "16.02.2023",
+        "description": "Package Charge"
+      }
+    ],
+    "transaction_begin_date": "16.02.2023",
+    "transaction_end_date": "17.02.2023"
+  }
+}

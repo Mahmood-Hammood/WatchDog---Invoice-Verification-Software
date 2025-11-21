@@ -1,45 +1,47 @@
 {
   "receipt_type": "HOTEL",
-  "issuer_name": "the niu FORM",
-  "issuer_address": "Leitzstraße 52, 70469 Stuttgart, Germany",
-  "issuer_city": "Stuttgart",
-  "vat_id": "DE70469",
-  "issue_date": "2025-05-05",
-  "guest_name": "CONSBRUCH FELIX",
-  "hotel_details": {
-    "check_in": "2025-05-05",
-    "check_out": "2025-05-06",
-    "room_number": "903",
-    "confirmation_number": "83869077",
-    "rewards_number": "330984511"
+  "issue_date": "05.05.2025",
+  "total_amount": 131.6,
+  "currency": "EUR",
+  "amounts": {
+    "total": 131.6,
+    "taxes": {
+      "MwSt19%": 21.81,
+      "MwSt7%": 7.3
+    },
+    "total_without_tax": 104.3
   },
-  "items": [
+  "charges": [
     {
       "description": "GUEST ROOM",
-      "amount": 111.6,
-      "tax": {
-        "rate": 7,
-        "amount": 7.3
-      }
+      "amount": 111.6
     },
     {
       "description": "Parking",
-      "amount": 20.0,
-      "tax": {
-        "rate": 19,
-        "amount": 3.19
-      }
+      "amount": 20.0
     }
   ],
-  "total_amount": 131.6,
-  "total_tax": 10.49,
-  "payment_details": {
-    "payment_method": "DKB Credit Contactless",
-    "card_last_four_digits": "9115",
-    "payment_date": "2025-05-05",
-    "transaction_id": "63362",
-    "authorization_code": "58524934722"
+  "payment_method": "Kredit",
+  "payment_date": "05.05.2025",
+  "guest_name": "CONSBRUCHI FELIX",
+  "hotel_name": "the niu",
+  "hotel_address": "Leitzstrabe 52, 70469 Stuttgart",
+  "booking_reference": "903",
+  "check_in": "05.05.2025",
+  "check_out": "06.05.2025",
+  "transaction_details": {
+    "transaction_date": "05.05.2025",
+    "transaction_time": "21:48:43",
+    "transaction_id": "250025"
   },
-  "departure_date": "2025-05-05",
-  "arrival_date": "2025-05-06"
+  "issuer": {
+    "name": "the niu",
+    "address": "Leitzstrabe 52, 70469 Stuttgart",
+    "contact": "form@the.niu.de",
+    "phone": "+490 107114280",
+    "vat_id": "DE50170469"
+  },
+  "transaction_dates": [
+    "05.05.2025"
+  ]
 }

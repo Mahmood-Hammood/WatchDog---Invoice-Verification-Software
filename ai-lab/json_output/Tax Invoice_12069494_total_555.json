@@ -1,0 +1,79 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "Citadines La Défense Paris",
+  "issuer_address": "La Défense 1-81 boulevard de Neuilly, Courbevoie 92400, France",
+  "issuer_city": "Courbevoie",
+  "issuer_contact": {
+    "phone": "+33(0)158135757",
+    "fax": "+33 (0)1 47 78 95 00",
+    "email": "ladefense@dtadines.com",
+    "website": "https://discoveras.com"
+  },
+  "vat_id": "FR56321263659",
+  "siret": "32126366900021",
+  "rcs": "Nanterre 321 263659",
+  "naf": "6832A",
+  "legal_form": "S.A.S",
+  "capital": "1562 245€",
+  "registry_office_city": "Nanterre",
+  "issue_date": "25.01.2025",
+  "payment_date": "24.02.2025",
+  "invoice_number": "12069494",
+  "reservation_number": "15228266",
+  "client_name": "Mr Maximilian Klassen",
+  "apartment_type": "Studio Deluxe with Balcony",
+  "check_in": "22.01.2025",
+  "check_out": "25.01.2025",
+  "stay_details": [
+    {
+      "date": "22.01.2025",
+      "description": "Appartement - (22-Jan-25)",
+      "quantity": 1,
+      "unit_price_ht": 161.82,
+      "total_ht": 161.82,
+      "total_ttc": 178.0,
+      "vat_rate": "10%"
+    },
+    {
+      "date": "23.01.2025",
+      "description": "Appartement - (23-Jan-25)",
+      "quantity": 1,
+      "unit_price_ht": 161.82,
+      "total_ht": 161.82,
+      "total_ttc": 178.0,
+      "vat_rate": "10%"
+    },
+    {
+      "date": "24.01.2025",
+      "description": "Appartement - (24-Jan-25)",
+      "quantity": 1,
+      "unit_price_ht": 162.73,
+      "total_ht": 162.73,
+      "total_ttc": 179.0,
+      "vat_rate": "10%"
+    }
+  ],
+  "payment_details": {
+    "payment_method": "Direct Credit",
+    "receipt_number": "78076",
+    "drawer": "virt du",
+    "booking_reference": "59535044",
+    "payment_date": "28.01.2025",
+    "amount_paid": 555.0
+  },
+  "totals": {
+    "total_ht": 486.36,
+    "total_vat": 48.64,
+    "total_ttc": 555.0,
+    "amount_due": 0.0
+  },
+  "penalty_details": {
+    "fixed_indemnity": "40€",
+    "late_payment_interest_rate": "3 times the legal interest rate",
+    "early_payment_discount": "None"
+  },
+  "bank_details": {
+    "iban": "FR76300044013280001161924704",
+    "swift_bic": "BNPAFRPPXXX"
+  }
+}

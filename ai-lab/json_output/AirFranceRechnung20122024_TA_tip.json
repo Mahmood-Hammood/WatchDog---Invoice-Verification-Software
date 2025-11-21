@@ -1,0 +1,41 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "23.01.2025",
+  "departure_date": "25.01.2025",
+  "arrival_date": "25.01.2025",
+  "flight_details": {
+    "origin": "PARIS",
+    "destination": "MUNICH",
+    "ticket_number": "TAD E0024574396",
+    "issuer_name": "AIRFRANCE",
+    "issuer_address": "De-Saint-Exupery-Strabe 10, 605491 Frankfurt, Deutschland",
+    "issuer_country": "Germany",
+    "issuer_vat_id": "DE114105653",
+    "issuer_city": "Frankfurt",
+    "issuer_phone": null,
+    "issuer_email": null
+  },
+  "passenger_name": "MAXIMILIANT KLASSEN",
+  "total_amount": 113.43,
+  "currency": "EUR",
+  "net_amount": 78.0,
+  "taxes_and_fees": [
+    {
+      "label": "Mehrwertsteuer",
+      "rate": 19,
+      "net": 78.0,
+      "vat": 33.93
+    }
+  ],
+  "payment_method": "American Express Karte",
+  "payment_date": "23.01.2025",
+  "transaction_dates": [
+    "23.01.2025"
+  ],
+  "additional_info": {
+    "IATAN": "23494774",
+    "reference": "RECHNUNG TADE0024574396",
+    "document_number": "25/01/2025",
+    "tax_id": "DE114105653"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "Augustiner Keller",
+  "issuer_city": "Munchen",
+  "issue_date": "13.05.2025",
+  "transaction_date": "13.05.2025",
+  "vat_id": "DE223977082",
+  "food_details": {
+    "items": [
+      {
+        "name": "Keller Kas",
+        "quantity": 1,
+        "price": 2
+      },
+      {
+        "name": "Wui stsalat",
+        "quantity": 1,
+        "price": 6.9
+      },
+      {
+        "name": "Ketchup",
+        "quantity": 3,
+        "price": 0.2
+      },
+      {
+        "name": "Portion Pommes",
+        "quantity": 2,
+        "size": 0.5,
+        "price": 7.8
+      },
+      {
+        "name": "Breze gross",
+        "quantity": 2,
+        "price": 8.6
+      },
+      {
+        "name": "Mass Edelstoff",
+        "quantity": 1,
+        "price": 8.6
+      },
+      {
+        "name": "Mass Radler",
+        "quantity": 1,
+        "price": 3.9
+      },
+      {
+        "name": "Kleines Wasser",
+        "quantity": 1,
+        "price": 2.9
+      },
+      {
+        "name": "Rhabarberschorle",
+        "quantity": 1,
+        "price": 3.9
+      },
+      {
+        "name": "WW-Schorle",
+        "quantity": 1,
+        "size": 1.0,
+        "price": 7.5
+      }
+    ]
+  },
+  "totals": {
+    "subtotal": 78.1,
+    "netto": 65.63,
+    "vat": 12.47,
+    "total_amount": 78.1
+  },
+  "payment_details": {
+    "payment_method": "Karte",
+    "total_amount": 78.1
+  },
+  "duplicates": {
+    "total_amount": [
+      78.1,
+      78.1
+    ],
+    "netto": [
+      65.63
+    ],
+    "vat": [
+      12.47
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "MwSt.",
+      "rate": 19,
+      "net": 65.63,
+      "gross": 78.1,
+      "vat": 12.47
+    }
+  ]
+}

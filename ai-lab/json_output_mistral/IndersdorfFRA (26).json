@@ -1,0 +1,77 @@
+{
+  "receipt_type": "TRAIN",
+  "train_details": {
+    "trips": [
+      {
+        "departure_station": "Markt Indersdorf",
+        "departure_date": "01.12.2022",
+        "departure_time": "13:51",
+        "arrival_station": "Dachau Bahnhof",
+        "arrival_date": "01.12.2022",
+        "arrival_time": "17:04",
+        "train_number": "ICE 624",
+        "platform": "19",
+        "destination_city": "Frankfurt/Main"
+      }
+    ],
+    "ticket_number": "531954XXXXXX775",
+    "carriers_found": [
+      "ICE",
+      "DB"
+    ],
+    "ticket_type": "Flexpreis (Einfache Fahrt)",
+    "class": "2. Klasse",
+    "passenger_name": "Herr Maximilian Klalen",
+    "order_number": "22Ma4m",
+    "payment_method": "Kreditkartenzahlung",
+    "last_four_digits": "54775",
+    "transaction_date": "30.11.2022",
+    "transaction_time": "20:42",
+    "issuer_name": "DB Fernverkehr AG",
+    "issuer_address": "Europa-Allee 78 -84, 60486 Frankfurt am Main",
+    "issuer_city": "Frankfurt am Main",
+    "issuer_tax_id": "29/001/60002"
+  },
+  "items": [
+    {
+      "description": "ICE Fahrkarte",
+      "quantity": 1,
+      "unit_price": 100.85,
+      "total_price": 100.85,
+      "vat_rate": 19,
+      "vat_amount": 5.22
+    },
+    {
+      "description": "Online-Ticket",
+      "quantity": 1,
+      "unit_price": 115.85,
+      "total_price": 115.85,
+      "vat_rate": 7,
+      "vat_amount": 5.22
+    }
+  ],
+  "totals": {
+    "net": 100.85,
+    "vat": 5.22,
+    "gross": 106.07,
+    "total_amount": 115.85
+  },
+  "duplicates": {
+    "vat_amount": [
+      5.22,
+      5.22
+    ],
+    "total_amount": [
+      100.85,
+      115.85
+    ]
+  },
+  "transaction_dates": [
+    "30.11.2022",
+    "01.12.2022"
+  ],
+  "issue_date": "01.12.2022",
+  "departure_date": "01.12.2022",
+  "arrival_date": "01.12.2022",
+  "currency_1": "EUR"
+}

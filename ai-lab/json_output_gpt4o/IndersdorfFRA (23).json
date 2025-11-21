@@ -1,0 +1,194 @@
+{
+  "receipt_type": "SUPERMARKET",
+  "issuer_name": "REWE",
+  "issuer_address": "Gewerbestr. 6, 85229 Markt Indersdorf",
+  "vat_id": "DE247871919",
+  "issuer_city": "Markt Indersdorf",
+  "issue_date": "20.01.2025",
+  "issue_time": "17:50",
+  "items": [
+    {
+      "name": "HA-OBERSCHENKEL",
+      "price": "9,08",
+      "category": "B"
+    },
+    {
+      "name": "MINISALAMI BREZN",
+      "price": "3,15",
+      "category": "B"
+    },
+    {
+      "name": "LAUGENBROETCHEN",
+      "price": "0,39",
+      "category": "B"
+    },
+    {
+      "name": "APFEL BRAEBURN",
+      "price": "1,33",
+      "category": "B"
+    },
+    {
+      "name": "INGWER BIO",
+      "price": "1,79",
+      "category": "B"
+    },
+    {
+      "name": "AVOCADO FEINE W.",
+      "price": "0,54",
+      "category": "B"
+    },
+    {
+      "name": "SALAT BLUETENMIX",
+      "price": "2,79",
+      "category": "B"
+    },
+    {
+      "name": "ROMARISPENTOM.",
+      "price": "1,99",
+      "category": "B"
+    },
+    {
+      "name": "CHAMP. BRAUN BIO",
+      "price": "4,29",
+      "category": "B"
+    },
+    {
+      "name": "BIO FR.MILCH 3,8",
+      "price": "2,49",
+      "category": "B"
+    },
+    {
+      "name": "HEUMILCH JOGH.",
+      "price": "2,50",
+      "category": "B"
+    },
+    {
+      "name": "WH.TIGER GARNELE",
+      "price": "1,39",
+      "category": "B"
+    },
+    {
+      "name": "KINDER RIEGEL",
+      "price": "8,49",
+      "category": "B"
+    },
+    {
+      "name": "CELEBRATIONS",
+      "price": "9,78",
+      "category": "B"
+    },
+    {
+      "name": "KIND. SCHOKOBONS",
+      "price": "10,98",
+      "category": "B"
+    },
+    {
+      "name": "ABFLUSSSIEB-/VER",
+      "price": "9,98",
+      "category": "B"
+    },
+    {
+      "name": "BANANE",
+      "quantity": "0,668",
+      "price_per_unit": "1,99 EUR/kg",
+      "total_price": "1,25",
+      "category": "B"
+    },
+    {
+      "name": "Unspecified",
+      "quantity": "0,068",
+      "price_per_unit": "7,90 EUR/kg",
+      "total_price": "0,54",
+      "category": "B"
+    },
+    {
+      "name": "Unspecified",
+      "quantity": "2",
+      "price": "4,89",
+      "category": "B"
+    },
+    {
+      "name": "Unspecified",
+      "quantity": "2",
+      "price": "5,49",
+      "category": "B"
+    },
+    {
+      "name": "Unspecified",
+      "quantity": "2",
+      "price": "4,99",
+      "category": "B"
+    }
+  ],
+  "totals": {
+    "net": "70,96",
+    "vat": "5,76",
+    "gross": "77,95",
+    "total_amount": "77,95",
+    "currency": "EUR"
+  },
+  "vat_rates": [
+    {
+      "rate": "19,0%",
+      "net": "5,87",
+      "gross": "6,99",
+      "vat": "1,12"
+    },
+    {
+      "rate": "7,0%",
+      "net": "66,32",
+      "gross": "70,96",
+      "vat": "4,64"
+    }
+  ],
+  "payment_details": {
+    "payment_method": "Visa Debit",
+    "payment_type": "Contactless",
+    "payment_date": "20.01.2025",
+    "card_last_four_digits": "3393",
+    "card_number": "############3393",
+    "terminal_id": "56022893",
+    "transaction_id": "1130918",
+    "authorization_code": "APPROVED",
+    "amount": "77,95",
+    "time": "17:50"
+  },
+  "metadata": {
+    "transaction_dates": [
+      {
+        "start": "20.01.2025",
+        "time_start": "17:48:28",
+        "end": "20.01.2025",
+        "time_end": "17:49-52"
+      }
+    ],
+    "trace_number": "621553",
+    "market_number": "5858",
+    "cash_register_number": "2",
+    "receipt_number": "5150",
+    "employee_number": "303030"
+  },
+  "customer_bonus": {
+    "bonus_earned": "1,84",
+    "bonus_coupons": [
+      {
+        "label": "10% auf REWE Beste W",
+        "value": "0,98"
+      },
+      {
+        "label": "5% auf Tiefkuehlkost",
+        "value": "0,42"
+      },
+      {
+        "label": "5% auf Gemuese",
+        "value": "0,44"
+      }
+    ],
+    "current_bonus_balance": "9,29"
+  },
+  "additional_notes": [
+    "Keine Rabatte oder Punkte auf mit * gekennzeichnete Produkte.",
+    "Zahlung erfolgt.",
+    "Deine REWE Bonus-Vorteile heute: Mit diesem Einkauf hast du 1,84 EUR REWE Bonus-Guthaben gesammelt."
+  ]
+}

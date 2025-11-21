@@ -1,0 +1,41 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "16.02.2023",
+  "total_amount": 80.0,
+  "currency": "EUR",
+  "amounts": {
+    "net": 74.48,
+    "vat": 5.52,
+    "gross": 80.0
+  },
+  "tax_details": [
+    {
+      "label": "VATF&B",
+      "rate": "7.00%",
+      "net": 5.52,
+      "vat": 0.46,
+      "currency": "EUR"
+    },
+    {
+      "label": "VAT Room",
+      "rate": "19.00%",
+      "net": 0.0,
+      "vat": 0.48,
+      "currency": "EUR"
+    }
+  ],
+  "guest_name": "Klalsen, Mr Maximilian",
+  "address": "Nymphenburger Strasse 13, 80335 Munich, Germany",
+  "issuer_name": "Conovum Ag",
+  "issuer_address": "Nymphenburger Strasse 13, 80335 Munich, Germany",
+  "vat_id": "DE298890431",
+  "payment_method": "Master Card PG Online",
+  "anreise": "16-FEB-2023",
+  "abreise": "17-FEB-2023",
+  "transaction_dates": [
+    "16.02.2023",
+    "17.02.2023"
+  ],
+  "check_in": "16.02.2023",
+  "check_out": "17.02.2023"
+}

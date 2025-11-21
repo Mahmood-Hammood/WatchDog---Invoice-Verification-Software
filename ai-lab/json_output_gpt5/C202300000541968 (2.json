@@ -1,0 +1,68 @@
+{
+  "invoice_number": "C202300000541968",
+  "invoice_date": "2023-09-05",
+  "seller": {
+    "name": "Vueling Airlines SA",
+    "address": "Viladecans Business Park, Edif. Brasil, Carrer de Catalunya, 83, 08840 Viladecans (Barcelona), Spain",
+    "country": "Spain",
+    "tax_id": "CIF A-63422141",
+    "company_register": "Registro mercantil de Barcelona, tomo 36.403, folio 184, hoja B-279224 Inscripcion 1a",
+    "phone": "+349 93378 78 78",
+    "website": "www.vueling.com"
+  },
+  "buyer": {
+    "name": "Maximilian Klassen",
+    "street": "Nymphenburger Str. 13",
+    "postal_code": "80335",
+    "city": null,
+    "country": null,
+    "phone": "17614985809",
+    "vat_number": null
+  },
+  "reservation_code": "CG8IXZ",
+  "purchase_date": "2023-09-04",
+  "flights": [
+    {
+      "origin": "MUC",
+      "destination": "BCN",
+      "date": "2023-09-27"
+    },
+    {
+      "origin": "BCN",
+      "destination": "MUC",
+      "date": "2023-09-28"
+    }
+  ],
+  "currency": "EUR",
+  "totals": {
+    "fare": 223.2,
+    "taxes": 62.78,
+    "fees": 0.0,
+    "vat": 0.0,
+    "total": 285.98
+  },
+  "line_items": [
+    {
+      "description": "Flughafengebuhr",
+      "amount": 57.63
+    },
+    {
+      "description": "TKTT/EMD",
+      "amount": 165.57
+    },
+    {
+      "description": "Steuern",
+      "amount": 62.78
+    }
+  ],
+  "tax_summary": {
+    "taxable_base": 0.0,
+    "exempt_base": 285.98,
+    "expenses": 0.0,
+    "vat_amount": 0.0
+  },
+  "additional_info": {
+    "language": "de",
+    "notes": "Mitteilung fur Steuerzwecke"
+  }
+}

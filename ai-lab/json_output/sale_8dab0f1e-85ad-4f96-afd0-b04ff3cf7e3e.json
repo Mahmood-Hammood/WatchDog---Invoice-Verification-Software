@@ -1,26 +1,62 @@
 {
   "receipt_type": "OTHER",
-  "issue_date": "2025-03-18",
-  "total_amount": 46.0,
-  "currency": "EUR",
+  "issuer_name": "sumup",
+  "issuer_city": "Dachau",
+  "issue_date": "18.03.2025",
+  "transaction_date": "18.03.2025",
+  "transaction_dates": [
+    "18.03.2025"
+  ],
+  "transaction_begin_date": "18.03.2025",
+  "transaction_end_date": "18.03.2025",
   "payment_method": "VISA",
-  "payment_last_digits": "6083",
-  "transaction_id": "TAAAT4T9MLM",
-  "seller_name": "SumUp",
-  "seller_address": "Mittermayerstr16, 85221 Dachau, Deutschland",
-  "client_name": "Kemal Altunkaynak",
+  "card_number": "**** **** **** 6083",
+  "total_amount": 46.0,
+  "currency_1": "€",
+  "currency_2": "A",
+  "vat_id": "DE596317",
   "items": [
     {
       "name": "Individueller Betrag",
       "quantity": 1,
-      "unit_price": 46.0,
-      "amount": 46.0
+      "price": 46.0,
+      "currency": "€"
     }
   ],
-  "subtotal": 46.0,
-  "taxes": {
-    "rate": 0,
-    "amount": 0.0
+  "totals": {
+    "net": 46.0,
+    "vat": 0.0,
+    "gross": 46.0,
+    "total_amount": 46.0
   },
-  "total": 46.0
+  "duplicates": {
+    "total_amount": [
+      46.0,
+      46.0
+    ],
+    "gross": [
+      46.0,
+      46.0
+    ]
+  },
+  "customer": {
+    "name": "Kemal Altunkaynak",
+    "address": "Mittermayerstri6, 85221 Dachau, Deutschland"
+  },
+  "transaction_details": {
+    "transaction_id": "TAAAT4T9MLM",
+    "handler_id": "MC9CKU7H",
+    "handler_id_of_payment_processor": "***DEPOS",
+    "terminal_id": "MC9CKU7H",
+    "receipt_number": "$20250004762",
+    "authorization_method": "EMV Daten",
+    "authorization_code": "763039",
+    "aid": "A000000301010/000000",
+    "pan_seq": "000/01000211F43FF51",
+    "atc": "20000000000000516",
+    "card_issuer": "A102A65E8F06/80/0015/0",
+    "aid_2": "A0000000031010",
+    "pan_seq_2": "00",
+    "atc_2": "0015"
+  }
 }

@@ -1,0 +1,64 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "guest_name": "MAXIMILIAN KLAEN",
+    "check_in": "21.06.2023",
+    "check_out": "22.06.2023",
+    "room_number": "217",
+    "room_rate": "79.00",
+    "rate_plan": "BVW",
+    "confirmation_number": "84480793",
+    "issuer_name": "Hampton by Hilton Frankfurt City Centre East",
+    "issuer_address": "Grusonstrasse 4, 60314 Frankfurt am Main, Germany",
+    "issuer_phone": "+49-4069/154085-100",
+    "issuer_fax": "+49-(0)69/1540 085-199",
+    "issuer_email": "info@hamptonfrankfurt-east.de",
+    "issuer_website": "hamptonbyniliton.de",
+    "issuer_vat_id": "DE299767575",
+    "issuer_city": "Frankfurt am Main",
+    "issuer_country": "Germany",
+    "employer_name": "CONOVUM AG",
+    "employer_address": "NYMPHENBURGER STRASSE 13, 80335 MONCHEN, GERMANY",
+    "employer_city": "Munchen",
+    "employer_country": "Germany",
+    "items": [
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": "79.00",
+        "total_price": "79.00"
+      }
+    ]
+  },
+  "transaction_dates": [
+    "21.06.2023 23:41:00",
+    "22.06.2023"
+  ],
+  "issue_date": "22.06.2023",
+  "payment_date": "22.06.2023",
+  "payment_method": "Credit Card",
+  "currency_1": "EUR",
+  "currency_2": "EUR",
+  "total_amount": 79.0,
+  "net_amount": 74.2,
+  "vat": 4.8,
+  "vat_rate": 7,
+  "total_vat": 4.8,
+  "total_excluding_vat": 74.2,
+  "total_including_vat": 79.0,
+  "duplicates": {
+    "total_vat": [
+      1.44,
+      3.36
+    ],
+    "vat": [
+      1.22,
+      3.14
+    ]
+  },
+  "totals": {
+    "net": 74.2,
+    "vat": 4.8,
+    "gross": 79.0
+  }
+}

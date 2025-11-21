@@ -1,0 +1,128 @@
+{
+  "receipt_type": "TRAIN",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_city": "Frankfurt am Main",
+  "vendor_payee": "DB Fernverkehr AG",
+  "carriers_found": [
+    "DB Fernverkehr AG",
+    "DB Regio AG"
+  ],
+  "issue_date": "16.11.2022",
+  "payment_date": "16.11.2022",
+  "tax_id": "29/001/60002",
+  "ticket_number": "SSPX0477",
+  "reservation_number": "8066 1014 690755",
+  "currency_1": "EUR",
+  "departure_date": "23.11.2022",
+  "arrival_date": "23.11.2022",
+  "destination_city": "Markt Indersdorf",
+  "train_details": {
+    "fare_type": "Super Sparpreis (Einfache Fahrt)",
+    "class": "2",
+    "bahncard": "BC25",
+    "validity_start_date": "23.11.2022",
+    "passenger_name": "Herr Maximilian Klalen",
+    "trips": [
+      {
+        "station": "Frankfurt(M) Flughafen Fernbf",
+        "date": "23.11.2022",
+        "action": "ab",
+        "time": "17:19",
+        "platform": "4",
+        "product": "ICE 1123",
+        "reservation": {
+          "seat": "Wg. 22, Pl.31, Fenster, Tisch, Nichtraucher",
+          "reservation_number": "8066 1014 690755"
+        }
+      },
+      {
+        "station": "Munchen Hbf",
+        "date": "23.11.2022",
+        "action": "an",
+        "time": "20:24",
+        "platform": "17"
+      },
+      {
+        "station": "Munchen Hbf (tief)",
+        "date": "23.11.2022",
+        "action": "ab",
+        "time": "21:10",
+        "platform": "2",
+        "product": "S2"
+      },
+      {
+        "station": "Markt Indersdorf",
+        "date": "23.11.2022",
+        "action": "an",
+        "time": "21:52",
+        "platform": "1"
+      }
+    ],
+    "charges": [
+      {
+        "item": "ICE Fahrkarte",
+        "quantity": 1,
+        "unit_price": "63.65 EUR",
+        "total": "63.65 EUR",
+        "vat_rate": "19%",
+        "vat_amount": "4.16 EUR"
+      },
+      {
+        "item": "Reservierung",
+        "quantity": 1,
+        "unit_price": "4.50 EUR",
+        "total": "4.50 EUR",
+        "vat_rate": "7%",
+        "vat_amount": "0.29 EUR"
+      },
+      {
+        "item": "Summe",
+        "total": "68.15 EUR"
+      }
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "MwSt (D) 19%",
+      "rate": "19%",
+      "net": "63.65 EUR",
+      "vat": "4.16 EUR"
+    },
+    {
+      "label": "MwSt (D) 7%",
+      "rate": "7%",
+      "net": "4.50 EUR",
+      "vat": "0.29 EUR"
+    }
+  ],
+  "totals": {
+    "total_amount": "68.15 EUR",
+    "vat": "4.45 EUR",
+    "gross": "68.15 EUR"
+  },
+  "payment_details": {
+    "method": "Kreditkarte",
+    "card_number_masked": "531954XXXXXX7775",
+    "amount": "68.15 EUR",
+    "date": "16.11.2022",
+    "time": "16:41"
+  },
+  "transaction_dates": {
+    "transaction_date": "16.11.2022",
+    "transaction_begin_date": "23.11.2022",
+    "transaction_begin_time": "17:19",
+    "transaction_end_date": "23.11.2022",
+    "transaction_end_time": "21:52"
+  },
+  "duplicates": {
+    "total_amount": [
+      "68.15 EUR",
+      "68.15 EUR"
+    ],
+    "issuer_name": [
+      "DB Fernverkehr AG",
+      "DB Regio AG"
+    ]
+  }
+}

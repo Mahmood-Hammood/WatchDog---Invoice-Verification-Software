@@ -1,0 +1,37 @@
+{
+  "receipt_type": "BAR",
+  "issuer_name": "AQUAMARINA",
+  "issuer_address": "Pappenheimstr. 3, 80335 München",
+  "issuer_city": "München",
+  "transaction_date": "20.02.2023",
+  "transaction_begin_date": "20.02.2023 13:04",
+  "transaction_end_date": "20.02.2023 13:04",
+  "issue_date": "20.02.2023",
+  "transaction_dates": [
+    "20.02.2023 13:04",
+    "20.02.2023 13:04"
+  ],
+  "vat_id": "DE3288039",
+  "tax_id": "4'004360/973444",
+  "phone_number": "089 55079990",
+  "items": [
+    {
+      "name": "Essen",
+      "quantity": 3,
+      "price": 11.0,
+      "total_price": 33.0
+    }
+  ],
+  "totals": {
+    "net": 30.84,
+    "vat": 2.16,
+    "gross": 33.0
+  },
+  "duplicates": {
+    "gross": [
+      33.0,
+      33.0
+    ]
+  },
+  "currency_1": "EUR"
+}

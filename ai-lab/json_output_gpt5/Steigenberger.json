@@ -1,0 +1,170 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "STEIGENBERGER HOTEL DE SAXE DRESDEN",
+  "issuer_address": "Neumarkt9, E 01067 Dresden, Germany",
+  "issuer_city": "Dresden",
+  "target_city": "Dresden",
+  "issue_date": "16.04.2025",
+  "invoice_number": "599353",
+  "employer": {
+    "name": "conovum AG",
+    "address": "Nymphenburger Str. 13, 80335 MUENCHEN",
+    "postal_code": "80335",
+    "city": "MUENCHEN"
+  },
+  "buyer": {
+    "name": "conovum AG",
+    "address": "Nymphenburger Str. 13, 80335 MUENCHEN",
+    "postal_code": "80335",
+    "city": "MUENCHEN"
+  },
+  "hotel_details": {
+    "guest_name": "Felix",
+    "room_number": "419",
+    "check_in": "15.04.2025",
+    "check_out": "16.04.2025"
+  },
+  "page": "1 von 2",
+  "user_id": "U717810@HW",
+  "reference_number": "309102598",
+  "references": {
+    "post_itt_no": "135733",
+    "beleg": "8746",
+    "orig_ta_no": "039620",
+    "trace_no": "039622",
+    "terminal_id": "AID: 369557"
+  },
+  "contact": {
+    "phone": "+493 3514 4386-0; +49: de 4386-888",
+    "email": "drexden@stelgenberger: de",
+    "websites": [
+      "steigenberger .de",
+      "www. hrewards.com"
+    ]
+  },
+  "bank_details": {
+    "bank": "Commerzbank AG",
+    "iban": "8508 0000 04835 00",
+    "bic": "129131"
+  },
+  "tax_numbers": {
+    "tax_number": ":0472 245 33006"
+  },
+  "items": [
+    {
+      "date": "15.04.2025",
+      "description": "Logis 7%",
+      "vat_rate": "7%",
+      "amount": 84.4,
+      "currency": "EUR"
+    },
+    {
+      "date": "15.04.2025",
+      "description": "Restaurant Fruhstuck Speisen 19%",
+      "vat_rate": "19%",
+      "amount": 24.46,
+      "currency": "EUR"
+    },
+    {
+      "date": "15.04.2025",
+      "description": "Restaurant- Fruhstuck Getrânke 19%",
+      "vat_rate": "19%",
+      "amount": 8.14,
+      "currency": "EUR"
+    },
+    {
+      "date": "16.04.2025",
+      "description": "DLP- Beherbergungssteuer",
+      "amount": 5.06,
+      "currency": "EUR"
+    },
+    {
+      "date": "16.04.2025",
+      "description": "Parken 19%",
+      "vat_rate": "19%",
+      "amount": 28.0,
+      "currency": "EUR"
+    },
+    {
+      "date": "16.04.2025",
+      "description": "CC Mastercard IFC",
+      "amount": 150.06,
+      "currency": "EUR"
+    },
+    {
+      "description": "Saldo",
+      "amount": 0.0,
+      "currency": "EUR"
+    }
+  ],
+  "vat_details": [
+    {
+      "rate": "19%",
+      "net": 50.92,
+      "vat": 9.68,
+      "gross": 60.6,
+      "currency": "EUR"
+    },
+    {
+      "rate": "7%",
+      "net": 78.88,
+      "vat": 5.52,
+      "gross": 84.4,
+      "currency": "EUR"
+    },
+    {
+      "label": "Durchlaufende Posten",
+      "amount": 5.06,
+      "currency": "EUR"
+    }
+  ],
+  "totals": {
+    "total_amount": 150.06,
+    "currency": "EUR"
+  },
+  "payments": [
+    {
+      "method": "CC Mastercard IFC",
+      "amount": 150.06,
+      "currency": "EUR",
+      "card_type": "Mastercard",
+      "card_mask": "XXXXXXXXXXXX9115",
+      "transaction_date": "16.04.2025",
+      "transaction_time": "07:35:31",
+      "receipt_no": "8746",
+      "orig_ta_no": "039620",
+      "trace_no": "039622",
+      "terminal_id": "AID: 369557"
+    },
+    {
+      "label": "Entlastung EUR",
+      "amount": 150.06,
+      "currency": "EUR"
+    }
+  ],
+  "payment_date": "16.04.2025",
+  "currency_1": "EUR",
+  "transaction_dates": {
+    "transaction_begin_date": "15.04.2025",
+    "transaction_end_date": "16.04.2025",
+    "all_dates": [
+      {
+        "label": "charge date",
+        "date": "15.04.2025"
+      },
+      {
+        "label": "charge date",
+        "date": "16.04.2025"
+      },
+      {
+        "label": "payment date",
+        "date": "16.04.2025",
+        "time": "07:35:31"
+      },
+      {
+        "label": "Datum (footer)",
+        "date": "16.04.2025"
+      }
+    ]
+  }
+}

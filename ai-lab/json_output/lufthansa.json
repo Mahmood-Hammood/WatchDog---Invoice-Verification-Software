@@ -1,32 +1,45 @@
 {
   "receipt_type": "FLIGHT",
-  "issue_date": "2024-09-05",
-  "total_amount": 346.06,
-  "currency": "EUR",
-  "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+  "issue_date": "05.09.2024",
+  "departure_date": "04.11.2024",
+  "arrival_date": "06.11.2024",
+  "ticket_number": "LH2440* 04NOV24",
+  "issuer_name": "LUFTHANSA",
+  "issuer_city": "FRANKFURT",
+  "issuer_country": "Germany",
+  "vendor_payee": "LUFTHANSA",
   "flight_details": {
-    "flights": [
+    "segments": [
       {
-        "flight_number": "LH2440",
-        "departure_date": "2024-11-04",
-        "departure_time": "11:00",
+        "flight_number": "LH2440* 04NOV24",
         "departure_city": "Munich",
-        "destination_city": "Copenhagen"
+        "departure_code": "MUC",
+        "departure_time": "11:00",
+        "arrival_city": "Copenhagen",
+        "arrival_code": "CPH",
+        "arrival_time": "18:15",
+        "date": "04.11.2024"
       },
       {
-        "flight_number": "LH2443",
-        "departure_date": "2024-11-06",
-        "departure_time": "18:15",
+        "flight_number": "LH2443* 06NOV24",
         "departure_city": "Copenhagen",
-        "destination_city": "Munich"
+        "departure_code": "CPH",
+        "departure_time": "18:15",
+        "arrival_city": "Munich",
+        "arrival_code": "MUC",
+        "arrival_time": "not specified",
+        "date": "06.11.2024"
       }
     ],
-    "departure_date": "2024-11-04",
-    "arrival_date": "2024-11-06"
+    "destination_city": "Munich"
   },
-  "issuer": "LUFTHANSA",
-  "issuer_address": "FRANKFURT GERMANY",
-  "vat_id": null,
-  "payment_method": "Credit Card",
-  "payment_date": "2024-09-05"
+  "amounts": {
+    "net": 346.06,
+    "gross": 346.06,
+    "total_amount": 346.06
+  },
+  "transaction_dates": [
+    "05.09.2024"
+  ],
+  "vat_id": "DE23494332"
 }

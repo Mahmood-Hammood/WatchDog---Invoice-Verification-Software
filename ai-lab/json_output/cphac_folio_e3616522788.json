@@ -1,0 +1,80 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "03-11-24",
+  "total_amount": "4186.45",
+  "currency": "DKK",
+  "amount_excl_vat": "3350.16",
+  "vat": "837.29",
+  "vat_percentage": "25%",
+  "vat_details": {
+    "food_and_beverage_vat": "93.75",
+    "other_services_vat": "75.00",
+    "additional_vat": "117.00"
+  },
+  "taxes_and_fees": [
+    {
+      "label": "Food & Beverage VAT 25%",
+      "rate": "25%",
+      "net": "93.75",
+      "gross": "117.00",
+      "vat": "23.25"
+    },
+    {
+      "label": "Other services VAT 25%",
+      "rate": "25%",
+      "net": "75.00",
+      "gross": "93.75",
+      "vat": "18.75"
+    },
+    {
+      "label": "VAT 25%",
+      "rate": "25%",
+      "net": "468.00",
+      "gross": "585.00",
+      "vat": "117.00"
+    }
+  ],
+  "charges": [
+    {
+      "description": "Accommodation",
+      "sum": "904.40",
+      "date": "06-11-24"
+    },
+    {
+      "description": "Accommodation",
+      "sum": "195.00",
+      "date": "04-11-24"
+    },
+    {
+      "description": "Accommodation",
+      "sum": "1,388.90",
+      "date": "05-11-24"
+    },
+    {
+      "description": "Breakfast Food",
+      "sum": "195.00",
+      "date": "04-11-24"
+    },
+    {
+      "description": "Breakfast Food",
+      "sum": "195.00",
+      "date": "05-11-24"
+    },
+    {
+      "description": "Breakfast Food",
+      "sum": "195.00",
+      "date": "06-11-24"
+    }
+  ],
+  "guest_name": "Felix Consbruch",
+  "arrival_date": "06-11-24",
+  "departure_date": "06-11-24",
+  "booking_no": "74520495",
+  "folio_no": "1114",
+  "vat_id": "DK3793983",
+  "issuer_name": "Sky Hotel Copenhagen AS",
+  "issuer_address": "Center Boulevard 5, 2300 Kobenhavns S",
+  "issuer_country": "Denmark",
+  "payment_method": "Master Card /E Euro Card",
+  "signature": "Signature:"
+}

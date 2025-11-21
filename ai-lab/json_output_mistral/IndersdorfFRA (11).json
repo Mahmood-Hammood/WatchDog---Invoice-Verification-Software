@@ -1,0 +1,92 @@
+{
+  "receipt_type": "TRAIN",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_city": "Frankfurt am Main",
+  "vat_id": null,
+  "issue_date": "16.11.2022",
+  "payment_details": {
+    "payment_method": "Kreditkarte",
+    "card_number": "531954XXXXXX7775",
+    "payment_date": "16.11.2022",
+    "total_amount": "68.15€"
+  },
+  "passenger_name": "Herr Maximilian Klalen",
+  "train_details": {
+    "departure_date": "23.11.2022",
+    "arrival_date": "23.11.2022",
+    "trips": [
+      {
+        "departure_station": "Frankfurt(M) Flughafen Fernbf",
+        "departure_time": "23.11.2022 17:19",
+        "arrival_station": "München Hbf",
+        "arrival_time": "23.11.2022 20:24",
+        "train_number": "ICE 1123",
+        "class": "2",
+        "seat_reservation": {
+          "carriage": "22",
+          "seat": "31",
+          "preferences": [
+            "Window",
+            "Table"
+          ],
+          "reservation_number": "8066 1014 690755"
+        }
+      },
+      {
+        "departure_station": "München Hbf (tief)",
+        "departure_time": "23.11.2022 21:10",
+        "arrival_station": "Markt Indersdorf",
+        "arrival_time": "23.11.2022 21:52",
+        "train_number": "S2",
+        "class": "2"
+      }
+    ],
+    "destination_city": "Markt Indersdorf"
+  },
+  "items": [
+    {
+      "description": "ICE Fahrkarte",
+      "quantity": 1,
+      "price": "63.65€",
+      "vat": {
+        "rate": "19%",
+        "amount": "4.16€"
+      }
+    },
+    {
+      "description": "Reservierung",
+      "quantity": 1,
+      "price": "4.50€",
+      "vat": {
+        "rate": "7%",
+        "amount": "0.29€"
+      }
+    }
+  ],
+  "totals": {
+    "net": "68.15€",
+    "vat": "4.45€",
+    "gross": "68.15€",
+    "total_amount": "68.15€"
+  },
+  "transaction_dates": [
+    {
+      "transaction_date": "16.11.2022 16:41"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt (D) 19%",
+      "rate": "19%",
+      "net": "63.65€",
+      "vat": "4.16€"
+    },
+    {
+      "label": "MwSt (D) 7%",
+      "rate": "7%",
+      "net": "4.50€",
+      "vat": "0.29€"
+    }
+  ]
+}

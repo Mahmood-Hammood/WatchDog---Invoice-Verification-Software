@@ -1,0 +1,44 @@
+{
+  "receipt_type": "PARKING",
+  "issuer_name": "Apcoa Parking Deutschland GmbH",
+  "issuer_city": "Frankfurt am Main",
+  "issue_date": "17.02.2023",
+  "transaction_dates": [
+    "17.02.2023"
+  ],
+  "transaction_begin_date": "17.02.2023 08:40",
+  "transaction_end_date": "17.02.2023 16:58",
+  "parking_details": {
+    "parking_duration": "8 Std., 18 Min.",
+    "ticket_number": "010100",
+    "parking_location": "Bez. Parkticket",
+    "parking_charges": [
+      {
+        "amount": 16.2,
+        "currency": "EUR"
+      }
+    ]
+  },
+  "totals": {
+    "net": 13.61,
+    "vat": 2.59,
+    "gross": 16.2,
+    "total_amount": 16.2
+  },
+  "vat_id": "DE227818589",
+  "payment_method": "Cash",
+  "payment_details": {
+    "amount_paid": 16.5,
+    "currency": "EUR",
+    "change_returned": 0.3
+  },
+  "taxes": [
+    {
+      "tax_type": "MWSt.",
+      "rate": 19.0,
+      "amount": 2.59,
+      "currency": "EUR"
+    }
+  ],
+  "currency_1": "EUR"
+}

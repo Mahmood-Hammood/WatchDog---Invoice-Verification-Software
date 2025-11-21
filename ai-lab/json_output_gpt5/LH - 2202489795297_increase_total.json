@@ -1,0 +1,226 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer StraRe 151-153, D-50672 Koln, Germany",
+  "issuer_city": "Koln",
+  "target_city": "Koln",
+  "place_of_issue": "Frankfurt, Germany",
+  "issuing_office": "23499221",
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "operating_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa"
+  ],
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "booking_reference": "KHX6M6",
+  "ticket_number": [
+    "0572489795297",
+    "2202489795297"
+  ],
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "destination_city": "Barcelona",
+  "vendor_payee": "Deutsche Lufthansa AG",
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "09.03.2023",
+    "currency": "EUR"
+  },
+  "flight_details": {
+    "trips": [
+      {
+        "flight_number": "LH1810",
+        "date": "07.03.2023",
+        "departure_time": "09:00",
+        "from_city": "Munich",
+        "from_airport_code": "MUC",
+        "to_city": "Barcelona",
+        "to_airport_code": "BCN",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "not_valid_before": "07.03.2023",
+        "not_valid_after": "07.03.2023",
+        "baggage_allowance": "OPC"
+      },
+      {
+        "flight_number": "LH1809",
+        "date": "09.03.2023",
+        "departure_time": "09:10",
+        "from_city": "Barcelona",
+        "from_airport_code": "BCN",
+        "to_city": "Munich",
+        "to_airport_code": "MUC",
+        "status": "Confirmed",
+        "class": "S",
+        "fare_basis": "SEULGTX2/DXEU",
+        "not_valid_before": "09.03.2023",
+        "not_valid_after": "09.03.2023",
+        "baggage_allowance": "OPC"
+      }
+    ],
+    "fare_details": {
+      "fare_tarif": {
+        "amount": 107.0,
+        "currency": "EUR"
+      },
+      "national_international_charge": {
+        "amount": 43.0,
+        "currency": "EUR"
+      }
+    }
+  },
+  "taxes_and_fees": [
+    {
+      "label": "QV",
+      "amount": 3.27,
+      "currency": "EUR"
+    },
+    {
+      "label": "DE",
+      "amount": 9.1,
+      "currency": "EUR"
+    },
+    {
+      "label": "OY",
+      "amount": 12.73,
+      "currency": "EUR"
+    },
+    {
+      "label": "RA",
+      "amount": 23.53,
+      "currency": "EUR"
+    },
+    {
+      "label": "JD",
+      "amount": 13.52,
+      "currency": "EUR"
+    },
+    {
+      "label": "0G",
+      "amount": 0.63,
+      "currency": "EUR"
+    }
+  ],
+  "amounts": [
+    {
+      "label": "Gross/Brutto",
+      "amount": 255.78,
+      "currency": "EUR"
+    },
+    {
+      "label": "Netto/Netto",
+      "amount": 212.78,
+      "currency": "EUR"
+    },
+    {
+      "label": "Fare/Tarif",
+      "amount": 107.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "National/International Charge",
+      "amount": 43.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Taxes and Fees (QV)",
+      "amount": 3.27,
+      "currency": "EUR"
+    },
+    {
+      "label": "Tax DE",
+      "amount": 9.1,
+      "currency": "EUR"
+    },
+    {
+      "label": "Tax OY",
+      "amount": 12.73,
+      "currency": "EUR"
+    },
+    {
+      "label": "Tax RA",
+      "amount": 23.53,
+      "currency": "EUR"
+    },
+    {
+      "label": "Tax JD",
+      "amount": 13.52,
+      "currency": "EUR"
+    },
+    {
+      "label": "Tax 0G",
+      "amount": 0.63,
+      "currency": "EUR"
+    },
+    {
+      "label": "Total/Total",
+      "amount": 255.78,
+      "currency": "EUR"
+    },
+    {
+      "label": "Grand Total/Gesamtbetrag",
+      "amount": 212.78,
+      "currency": "EUR"
+    }
+  ],
+  "totals": {
+    "net": {
+      "amount": 212.78,
+      "currency": "EUR"
+    },
+    "gross": {
+      "amount": 255.78,
+      "currency": "EUR"
+    },
+    "total_amount": {
+      "amount": 255.78,
+      "currency": "EUR"
+    }
+  },
+  "currency_1": "EUR",
+  "transaction_dates": {
+    "transaction_begin_date": "07.03.2023",
+    "transaction_end_date": "09.03.2023",
+    "entries": [
+      {
+        "label": "Date of issue",
+        "date": "10.02.2023"
+      },
+      {
+        "label": "Flight LH1810 departure",
+        "date": "07.03.2023",
+        "time": "09:00"
+      },
+      {
+        "label": "Not valid before (outbound)",
+        "date": "07.03.2023"
+      },
+      {
+        "label": "Not valid after (outbound)",
+        "date": "07.03.2023"
+      },
+      {
+        "label": "Flight LH1809 departure",
+        "date": "09.03.2023",
+        "time": "09:10"
+      },
+      {
+        "label": "Not valid before (return)",
+        "date": "09.03.2023"
+      },
+      {
+        "label": "Not valid after (return)",
+        "date": "09.03.2023"
+      }
+    ]
+  },
+  "duplicates": {
+    "ticket_number": [
+      "0572489795297",
+      "2202489795297"
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "hotel": {
+    "name": "DoubleTree by Hilton Minneapolis-Park Place",
+    "address": "1500 Park Place Blvd, Minneapolis, MN 55416, United States of America",
+    "telephone": "952-542-8600",
+    "fax": "952-542-8068",
+    "website": "www.doubletree.com",
+    "reservation_phone": "1-800-222-TREE"
+  },
+  "guest": {
+    "name": "Maximilian Klassen",
+    "address": "Nymphenburger Str. 13, Conovum, 80335 Muenchen, Germany"
+  },
+  "stay": {
+    "confirmation_number": "83808007",
+    "room_number": null,
+    "arrival_date": "2025-01-14",
+    "departure_date": "2025-01-19",
+    "check_in_time": "2025-01-14 16:11:00",
+    "check_out_time": "2025-01-19 10:25:00",
+    "adults": null,
+    "children": null
+  },
+  "charges": [
+    {
+      "description": "Guest Room",
+      "date": "2025-01-14",
+      "amount": 126.65,
+      "tax": {
+        "state_sales_tax": 10.8,
+        "occupancy_tax": 3.8
+      },
+      "reference_number": "5298372"
+    },
+    {
+      "description": "Guest Room",
+      "date": "2025-01-15",
+      "amount": 126.65,
+      "tax": {
+        "state_sales_tax": 10.8,
+        "occupancy_tax": 3.8
+      },
+      "reference_number": "5298646"
+    },
+    {
+      "description": "Guest Room",
+      "date": "2025-01-16",
+      "amount": 109.65,
+      "tax": {
+        "state_sales_tax": 9.35,
+        "occupancy_tax": 3.29
+      },
+      "reference_number": "5299050"
+    },
+    {
+      "description": "Guest Room",
+      "date": "2025-01-17",
+      "amount": 126.65,
+      "tax": {
+        "state_sales_tax": 10.8,
+        "occupancy_tax": 3.8
+      },
+      "reference_number": "5299553"
+    },
+    {
+      "description": "Guest Room",
+      "date": "2025-01-18",
+      "amount": 126.65,
+      "tax": {
+        "state_sales_tax": 10.8,
+        "occupancy_tax": 3.8
+      },
+      "reference_number": "5299785"
+    },
+    {
+      "description": "Guest Room",
+      "date": "2025-01-19",
+      "amount": 22.79,
+      "tax": {
+        "state_sales_tax": null,
+        "occupancy_tax": null
+      },
+      "reference_number": "5299945"
+    }
+  ],
+  "total": {
+    "charges": -807.24,
+    "balance": 0.0
+  },
+  "payment": {
+    "card_type": "AX",
+    "card_last_four": "1004",
+    "approval_code": "189823",
+    "transaction_id": "5299945",
+    "merchant_id": "3221164858",
+    "expiration_date": "12/28",
+    "transaction_type": "Sale"
+  },
+  "notes": "Hilton Honors(R) stays are posted within 72 hours of checkout. To check your earnings or book your next stay at more than 6,500+ hotels and resorts in 119 countries, please visit Honors.com",
+  "footer": "Thank you for your business!"
+}

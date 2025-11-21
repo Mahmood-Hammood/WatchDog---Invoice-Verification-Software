@@ -1,16 +1,6 @@
 {
-  "receipt_type": "RESTAURANT",
-  "issuer": {
-    "name": "The Italian Frankfurt",
-    "address": "60549 Frankfurt Strasse",
-    "phone": "+49 (0)69 / 788 031 99",
-    "email": "info@the- italiansfrankfurt.de",
-    "tax_id": "034 244 34014",
-    "country": "Germany"
-  },
-  "invoice_number": "69496",
-  "issue_date": "2022-06-21",
-  "payment_date": "2022-06-21",
+  "receipt_type": "FOOD",
+  "issue_date": "21.06.2022",
   "total_amount": 150.0,
   "currency": "EUR",
   "items": [
@@ -20,9 +10,14 @@
       "unit_price": 6.1
     },
     {
-      "name": "Cranberry 0,5",
+      "name": "Cranberry",
       "quantity": 1,
       "unit_price": 5.4
+    },
+    {
+      "name": "Cranberry",
+      "quantity": 1,
+      "unit_price": 8.6
     },
     {
       "name": "Radeberger 0,4",
@@ -32,75 +27,64 @@
     {
       "name": "Radler 0,4",
       "quantity": 1,
-      "unit_price": 4.3
-    },
-    {
-      "name": "Kunstler Riesling 0,21",
-      "quantity": 1,
       "unit_price": 10.2
     },
     {
-      "name": "Blanc de Noir 0,21",
+      "name": "Kunstler Riesling",
       "quantity": 1,
       "unit_price": 7.2
     },
     {
-      "name": "Bruschetta Pomodoro",
-      "quantity": 2,
-      "unit_price": 6.1
+      "name": "Blanc de Noir",
+      "quantity": 1,
+      "unit_price": 12.2
     },
     {
-      "name": "Insalata Avocado",
-      "quantity": 1,
+      "name": "Bruschetta Pomodoro B",
+      "quantity": 2,
       "unit_price": 11.9
     },
     {
-      "name": "Italian Burger",
+      "name": "Insalta Avocado",
       "quantity": 1,
-      "unit_price": 13.9
+      "unit_price": 41.7
+    },
+    {
+      "name": "Italian Burger",
+      "quantity": 3,
+      "unit_price": 13.2
     },
     {
       "name": "Risotto Funghi",
       "quantity": 1,
-      "unit_price": 13.2
-    },
-    {
-      "name": "Caprese",
-      "quantity": 1,
       "unit_price": 13.9
     },
     {
-      "name": "TIP",
+      "name": "Pala Caprese",
       "quantity": 1,
       "unit_price": 15.3
     }
   ],
-  "subtotal": 122.9,
+  "charges": {
+    "net": 35.13,
+    "vat": 6.67,
+    "gross": 41.8,
+    "total_amount": 150.0
+  },
   "tax_details": [
     {
-      "tax_type": "19% Mwst",
-      "net": 35.13,
-      "vat": 6.67,
-      "gross": 41.8
+      "tax_type": "A 19% Mwst",
+      "amount": 6.67
     },
     {
-      "tax_type": "7% Mwst",
-      "net": 86.82,
-      "vat": 6.08,
-      "gross": 92.9
-    },
-    {
-      "tax_type": "0% Mwst",
-      "net": 15.3,
-      "vat": 0.0,
-      "gross": 15.3
+      "tax_type": "B 7X Mwst",
+      "amount": 6.08
     }
   ],
-  "tip": 15.3,
-  "transaction_id": "249150",
-  "start_time": "2022-06-21 17:21:02",
-  "end_time": "2022-06-21 22:21:02",
-  "employee": "Levin",
-  "signature": "WUMMIRANGRAPAMBRINBRABRANN",
-  "vat_id": "034 244 34014"
+  "transaction_details": {
+    "transaction_number": "249150",
+    "transaction_date": "2022-06-21 21:02:19",
+    "start_time": "2022-06-21 18:21:12",
+    "end_time": "2022-06-21 21:02:19"
+  }
 }

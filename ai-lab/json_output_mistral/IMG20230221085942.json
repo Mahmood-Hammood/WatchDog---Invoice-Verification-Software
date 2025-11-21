@@ -1,0 +1,40 @@
+{
+  "receipt_type": "SUPERMARKET",
+  "supermarket_details": {
+    "issuer_name": "Netto Marken-Discount",
+    "issuer_city": "Frankfurt",
+    "store_address": "Adalbertstr. 8, 60486 Frankfurt",
+    "transaction_date": "17.02.2023",
+    "transaction_time": "16:55",
+    "items": [
+      {
+        "name": "SUNNE E1T",
+        "quantity": 1,
+        "price": 1.49
+      }
+    ],
+    "totals": {
+      "net": 1.39,
+      "vat": 0.1,
+      "gross": 1.49
+    },
+    "duplicates": {
+      "gross": [
+        1.49,
+        1.49
+      ]
+    },
+    "currency_1": "EUR",
+    "transaction_dates": [
+      "17.02.2023"
+    ]
+  },
+  "issue_date": "17.02.2023",
+  "vat_id": "DE168071967",
+  "payment_method": "DeutschlandCard",
+  "transaction_begin_date": "17.02.2023",
+  "transaction_end_date": "17.02.2023",
+  "transaction_dates": [
+    "17.02.2023"
+  ]
+}

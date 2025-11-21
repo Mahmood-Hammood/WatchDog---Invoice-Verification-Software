@@ -8,89 +8,65 @@
   "flight_details": {
     "trips": [
       {
+        "from": "Munich/MUC",
+        "to": "Barcelona/BCN",
         "flight_number": "AF1810",
-        "departure_date": "07.03.2023",
-        "departure_time": "09:00",
-        "from_city": "Munich",
-        "from_airport": "MUC",
-        "to_city": "Barcelona",
-        "to_airport": "BCN",
+        "departure_time": "07.03.2023 09:00",
         "status": "Confirmed",
         "class": "W",
         "fare_basis": "WEULGTX2/DXEU",
-        "baggage_allowance": "OPC",
-        "operated_by": "AF"
+        "baggage_allowance": "OPC"
       },
       {
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC",
         "flight_number": "AF1809",
-        "departure_date": "09.03.2023",
-        "departure_time": "09:10",
-        "from_city": "Barcelona",
-        "from_airport": "BCN",
-        "to_city": "Munich",
-        "to_airport": "MUC",
+        "departure_time": "09.03.2023 09:10",
         "status": "Confirmed",
-        "class": "S",
+        "class": "A",
         "fare_basis": "SEULGTX2/DXEU",
-        "baggage_allowance": "OPC",
-        "operated_by": "AF"
+        "baggage_allowance": "OPC"
       }
     ]
   },
-  "issuer_name": "Deutsche Lufthansa AG",
-  "issuer_address": "Venloer Straße 151-153, D-506721 Köln",
+  "issuer_name": "Lufthansa",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln, Germany",
   "issuer_city": "Köln",
-  "issue_date": "09.03.2023",
+  "issue_date": "10.02.2023",
   "place_of_issue": "Frankfurt, Germany",
+  "issuing_office": "23499221",
   "payment_details": {
-    "currency": "EUR",
     "gross_amount": 350.0,
     "net_amount": 212.0,
     "fare": 107.0,
-    "taxes_and_fees": [
-      {
-        "type": "National/International Charge",
-        "amount": 43.0
-      },
-      {
-        "type": "Airline Service Fees",
-        "amounts": [
-          {
-            "type": "DE",
-            "amount": 9.1
-          },
-          {
-            "type": "OY",
-            "amount": 12.73
-          },
-          {
-            "type": "RA",
-            "amount": 23.53
-          },
-          {
-            "type": "JD",
-            "amount": 13.52
-          },
-          {
-            "type": "OG",
-            "amount": 0.63
-          },
-          {
-            "type": "QV",
-            "amount": 3.27
-          }
-        ]
-      }
-    ],
-    "total_amount": 212.78
+    "national_international_charge": 43.0,
+    "taxes_and_fees": 3.27,
+    "airline_service_fees": 212.78,
+    "total_amount": 212.78,
+    "breakdown": {
+      "DE": 9.1,
+      "OY": 12.73,
+      "RA": 23.53,
+      "JD": 13.52,
+      "OG": 0.63
+    }
   },
-  "validating_carrier": "Lufthansa",
   "carriers_found": [
     "Lufthansa",
-    "AF"
+    "AF1810",
+    "AF1809"
   ],
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "operating_carrier": "AF1810, AF1809",
   "transaction_dates": [
-    "10.02.2023",
+    "07.03.2023",
     "09.03.2023"
-  ]
+  ],
+  "currency": "EUR",
+  "fare_restriction": "FARE RESTRICTION MAY APPLY",
+  "additional_information": {
+    "baggage_info_url": "www.lufthansa.com/us/en/free-baggage-rules",
+    "check_in_info_url": "www.lufthansa.com/us/en/check-in-information"
+  }
 }

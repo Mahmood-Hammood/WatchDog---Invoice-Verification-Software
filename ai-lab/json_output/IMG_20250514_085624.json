@@ -1,0 +1,74 @@
+{
+  "receipt_type": "FOOD",
+  "issue_date": "13.05.2025",
+  "total_amount": 78.1,
+  "net_amount": 65.63,
+  "vat_amount": 12.47,
+  "currency": "EUR",
+  "items": [
+    {
+      "name": "Keller Kas",
+      "quantity": 1,
+      "unit_price": 3.9,
+      "total_price": 3.9
+    },
+    {
+      "name": "Wui stsalat",
+      "quantity": 1,
+      "unit_price": 6.9,
+      "total_price": 6.9
+    },
+    {
+      "name": "Ketchup",
+      "quantity": 3,
+      "unit_price": 0.2,
+      "total_price": 0.6
+    },
+    {
+      "name": "Portion Pommes",
+      "quantity": 2,
+      "unit_price": 3.9,
+      "total_price": 7.8
+    },
+    {
+      "name": "Breze gross",
+      "quantity": 2,
+      "unit_price": 3.9,
+      "total_price": 7.8
+    },
+    {
+      "name": "Mass Edelstoff",
+      "quantity": 1,
+      "unit_price": 8.6,
+      "total_price": 8.6
+    },
+    {
+      "name": "Mass Radler",
+      "quantity": 1,
+      "unit_price": 8.6,
+      "total_price": 8.6
+    },
+    {
+      "name": "Kleines Wasser",
+      "quantity": 1,
+      "unit_price": 2.9,
+      "total_price": 2.9
+    },
+    {
+      "name": "Rhabarberschorle",
+      "quantity": 1,
+      "unit_price": 3.9,
+      "total_price": 3.9
+    },
+    {
+      "name": "WW-Schorle",
+      "quantity": 1,
+      "unit_price": 7.5,
+      "total_price": 7.5
+    }
+  ],
+  "payment_method": "Karte",
+  "payment_total": 78.1,
+  "transaction_date": "13.05.2025 17:17",
+  "vat_id": "DE223977082"
+}

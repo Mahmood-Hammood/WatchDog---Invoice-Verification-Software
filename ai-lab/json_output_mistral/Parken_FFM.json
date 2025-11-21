@@ -1,0 +1,66 @@
+{
+  "receipt_type": "PARKING",
+  "issue_date": "07.05.2025",
+  "issuer_name": "Parkster GmbH",
+  "issuer_address": "Leopoldstraße 240, 80807 München",
+  "issuer_city": "München",
+  "vat_id": "DE315745792",
+  "transaction_dates": [
+    {
+      "transaction_begin_date": "07.05.2025",
+      "transaction_end_date": "07.05.2025",
+      "start_time": "14:14",
+      "end_time": "14:44",
+      "total_amount": 2,
+      "vat": 0,
+      "ticket_number": "#RT:291006171",
+      "parking_location": "Frankfurt",
+      "parking_operator": "Stadt Frankfurt am Main",
+      "license_plate": "ROX640",
+      "payment_method": "Privat",
+      "payment_type": "App"
+    },
+    {
+      "transaction_begin_date": "07.05.2025",
+      "transaction_end_date": "07.05.2025",
+      "start_time": "10:23",
+      "end_time": "11:23",
+      "total_amount": 4,
+      "vat": 0,
+      "ticket_number": "#RT:290929900",
+      "parking_location": "Frankfurt",
+      "parking_operator": "Stadt Frankfurt am Main",
+      "license_plate": "ROX640",
+      "payment_method": "Privat",
+      "payment_type": "App"
+    },
+    {
+      "transaction_begin_date": "07.05.2025",
+      "transaction_end_date": "07.05.2025",
+      "start_time": "09:28",
+      "end_time": "10:18",
+      "total_amount": 3.35,
+      "vat": 0,
+      "ticket_number": "#RT:290910605",
+      "parking_location": "Frankfurt",
+      "parking_operator": "Stadt Frankfurt am Main",
+      "license_plate": "ROX640",
+      "payment_method": "Privat",
+      "payment_type": "App"
+    },
+    {
+      "transaction_begin_date": "07.05.2025",
+      "transaction_end_date": "07.05.2025",
+      "start_time": "13:04",
+      "end_time": "14:04",
+      "total_amount": 4,
+      "vat": 0,
+      "ticket_number": "#RT:290984448",
+      "parking_location": "Frankfurt",
+      "parking_operator": "Stadt Frankfurt am Main",
+      "license_plate": "ROX640",
+      "payment_method": "Privat",
+      "payment_type": "App"
+    }
+  ]
+}

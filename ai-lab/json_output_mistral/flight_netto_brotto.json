@@ -1,0 +1,111 @@
+{
+  "receipt_type": "FLIGHT",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "booking_reference": "KHX6M6",
+  "ticket_number": "0572489795297",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "from": "Munich/MUC",
+        "to": "Barcelona/BCN",
+        "flight_number": "AH1810",
+        "departure_date": "07.03.2023",
+        "departure_time": "09:00",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "baggage_allowance": "OPC"
+      },
+      {
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC",
+        "flight_number": "AH1809",
+        "departure_date": "09.03.2023",
+        "departure_time": "09:10",
+        "status": "Confirmed",
+        "class": "A",
+        "fare_basis": "SEULGTX2/DXEU",
+        "baggage_allowance": "OPC"
+      }
+    ]
+  },
+  "issuer_name": "Lufthansa",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln",
+  "issuer_city": "Köln",
+  "issue_date": "10.02.2023",
+  "place_of_issue": "Frankfurt, Germany",
+  "issuing_office": "23499221",
+  "payment_details": {
+    "gross_amount": 212.0,
+    "net_amount": 230.0,
+    "currency": "EUR",
+    "fare": 107.0,
+    "national_international_charge": 43.0,
+    "taxes_and_fees": [
+      {
+        "type": "QV",
+        "amount": 3.27
+      },
+      {
+        "type": "DE",
+        "amount": 9.1
+      },
+      {
+        "type": "OY",
+        "amount": 12.73
+      },
+      {
+        "type": "RA",
+        "amount": 23.53
+      },
+      {
+        "type": "JD",
+        "amount": 13.52
+      },
+      {
+        "type": "OG",
+        "amount": 0.63
+      }
+    ],
+    "total_amount": 212.78,
+    "grand_total": 212.78
+  },
+  "carriers_found": [
+    "Lufthansa"
+  ],
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "operating_carrier": "Lufthansa",
+  "tax_details": [
+    {
+      "rate": "QV",
+      "net": 3.27
+    },
+    {
+      "rate": "DE",
+      "net": 9.1
+    },
+    {
+      "rate": "OY",
+      "net": 12.73
+    },
+    {
+      "rate": "RA",
+      "net": 23.53
+    },
+    {
+      "rate": "JD",
+      "net": 13.52
+    },
+    {
+      "rate": "OG",
+      "net": 0.63
+    }
+  ],
+  "transaction_dates": [
+    "07.03.2023",
+    "09.03.2023"
+  ]
+}

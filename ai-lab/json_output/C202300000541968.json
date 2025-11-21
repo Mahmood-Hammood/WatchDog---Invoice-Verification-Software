@@ -1,60 +1,45 @@
 {
   "receipt_type": "FLIGHT",
-  "issuer_name": "Vueling Airlines SA",
-  "issuer_address": "Viladecans Business Park, Edif. Brasil, Carrer de Catalunya, 83, 08840 Viladecans (Barcelona), Spain",
-  "issuer_city": "Viladecans",
-  "issuer_vat_id": "DE272462476",
   "issue_date": "05.09.2023",
-  "passenger_name": "Maximilian Klassen",
-  "passenger_address": {
-    "street": "Nymphenburger Str. 13",
-    "city": "Munchen",
-    "postal_code": "80335",
-    "phone": "17614985809"
-  },
-  "reservation_code": "CG8IXZ",
-  "ticket_number": "TKTTIEMD",
   "departure_date": "27.09.2023",
   "arrival_date": "28.09.2023",
+  "ticket_number": "C202300000541968",
+  "issuer_name": "Vueling Airlines SA",
+  "issuer_address": "Carrer de Catalunya, 83, 08840 Viladecans, Barcelona, Spain",
+  "issuer_city": "Viladecans",
+  "issuer_country": "Spain",
+  "issuer_vat_id": "ES63422141",
+  "passenger_name": "Maximilian KlaBen",
+  "origin_city": "Munich",
+  "destination_city": "Barcelona",
+  "total_amount": 285.98,
+  "currency": "EUR",
+  "transaction_dates": [
+    "04.09.2023"
+  ],
+  "amounts": {
+    "net": 223.2,
+    "tax": 62.78,
+    "gross": 285.98
+  },
+  "tax_details": {
+    "tax_amount": 62.78,
+    "tax_type": "Mehrwertsteuer"
+  },
   "flight_details": {
-    "trips": [
+    "segments": [
       {
-        "departure_city": "MUC",
-        "destination_city": "BCN",
+        "departure_city": "Munich",
+        "destination_city": "Barcelona",
         "departure_date": "27.09.2023",
-        "amount": "57.63",
-        "currency": "EUR"
+        "arrival_date": "27.09.2023"
       },
       {
-        "departure_city": "BCN",
-        "destination_city": "MUC",
+        "departure_city": "Barcelona",
+        "destination_city": "Munich",
         "departure_date": "28.09.2023",
-        "amount": "165.57",
-        "currency": "EUR"
+        "arrival_date": "28.09.2023"
       }
-    ],
-    "airport_fees": {
-      "amount": "62.78",
-      "currency": "EUR"
-    }
-  },
-  "totals": {
-    "tariff": "223.20",
-    "fees": "62.78",
-    "taxes": "0.00",
-    "vat": "0.00",
-    "gross": "285.98",
-    "currency": "EUR"
-  },
-  "transaction_dates": [
-    {
-      "transaction_date": "04.09.2023"
-    }
-  ],
-  "carriers_found": [
-    "Vueling Airlines"
-  ],
-  "validating_carrier": "Vueling Airlines",
-  "marketing_carrier": "Vueling Airlines",
-  "operating_carrier": "Vueling Airlines"
+    ]
+  }
 }

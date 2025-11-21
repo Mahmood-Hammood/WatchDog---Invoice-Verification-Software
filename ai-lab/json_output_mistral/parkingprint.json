@@ -1,0 +1,40 @@
+{
+  "receipt_type": "PARKING",
+  "issuer_name": "Flughafen Munchen GmbH",
+  "issuer_address": "Nordallee 251, 85356 Munchen-Flughafen, Deutschland",
+  "issuer_city": "Munchen-Flughafen",
+  "vat_id": "DE129352365",
+  "contact": {
+    "phone": "+4989975222",
+    "email": "Kontakt.parken@munich-alirport.de",
+    "website": "www.munich-airport.de"
+  },
+  "invoice_details": {
+    "invoice_number": "PA-11620943",
+    "booking_number": "M1998426",
+    "issue_date": "03.11.2024"
+  },
+  "customer_details": {
+    "name": "Felix Consbruch",
+    "company": "Conovum AG",
+    "address": "Nymphenburger str 13, 80335 Munchen, Deutschland"
+  },
+  "parking_details": {
+    "product": "Economy Parken Nord P51 Parkhaus",
+    "start_time": "03.11.2024, 13:00",
+    "end_time": "06.11.2024, 22:00",
+    "duration": "3 days, 9 hours"
+  },
+  "amounts": {
+    "total_amount": "60.00€",
+    "vat": "9.58€",
+    "net_amount": "50.42€",
+    "gross_amount": "60.00€"
+  },
+  "totals": {
+    "net": "50.42€",
+    "vat": "9.58€",
+    "gross": "60.00€",
+    "total_amount": "60.00€"
+  }
+}

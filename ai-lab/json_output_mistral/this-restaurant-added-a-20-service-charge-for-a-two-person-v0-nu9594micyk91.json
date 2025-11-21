@@ -1,0 +1,60 @@
+{
+  "receipt_type": "FOOD",
+  "food_details": {
+    "issuer_name": "Mai Thai",
+    "issuer_city": "Alexandria",
+    "items": [
+      {
+        "name": "1 Singha",
+        "quantity": 1,
+        "price": 6.95
+      },
+      {
+        "name": "18.HONEY CHICKEN",
+        "quantity": 1,
+        "price": 16.95
+      },
+      {
+        "name": "20.CHICKEN PEANUT",
+        "quantity": 1,
+        "price": 16.95
+      },
+      {
+        "name": "20.CHICKEN PEANUT",
+        "quantity": 1,
+        "price": 16.95
+      }
+    ]
+  },
+  "issue_date": "30.08.2022",
+  "transaction_dates": [
+    "30.08.2022 20:14"
+  ],
+  "payment_details": {
+    "payment_method": "VISA",
+    "card_number": "0000000031010",
+    "tip_amount": 10.7,
+    "service_charge": 8.17
+  },
+  "totals": {
+    "subtotal": 40.85,
+    "tax": 4.9,
+    "total_amount": 63.51
+  },
+  "duplicates": {
+    "total_amount": [
+      45.34,
+      63.51
+    ]
+  },
+  "guest_name": "Ann15",
+  "transaction_type": "SALE",
+  "transaction_number": "22",
+  "table_number": 92,
+  "guest_count": 15,
+  "issuer_address": "6 King St., Alexandria, VA22314",
+  "issuer_phone": "(703)548-0600",
+  "issuer_fax": "(703)548-6060",
+  "issuer_email": "htplImathalicon/odtown",
+  "issuer_website": "htp/mathalcomogtowm"
+}

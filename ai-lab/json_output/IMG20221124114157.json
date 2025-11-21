@@ -1,32 +1,40 @@
 {
   "receipt_type": "HOTEL",
-  "issue_date": "2022-11-22",
-  "payment_date": "2022-11-22",
-  "guest_name": "Maximilian Klassen",
+  "issue_date": "22.11.2022",
+  "total_amount": 85.0,
+  "currency": "EUR",
+  "amounts": {
+    "net": 76.95,
+    "vat": 5.39,
+    "gross": 82.34
+  },
+  "tax_details": {
+    "vat_percentage": [
+      "7%",
+      "19%"
+    ],
+    "vat_amounts": [
+      5.39,
+      0.42
+    ]
+  },
   "hotel_details": {
     "name": "HYATT PLACE FRANKFURT AIRPORT",
-    "address": "De-Saint-Exupéry-Strasse 4, 60549 Frankfurt, Germany",
+    "address": "De-Saint-Exupéry-Strasse 4, 60549 Frankfurt",
     "city": "Frankfurt",
-    "postal_code": "60549",
-    "country": "Germany"
+    "country": "Germany",
+    "check_in": "22.11.2022",
+    "check_out": "23.11.2022"
   },
-  "check_in": "2022-11-22",
-  "check_out": "2022-11-23",
-  "charges": [
-    {
-      "description": "Breakfast Food",
-      "amount": 5.34
-    },
-    {
-      "description": "Breakfast Beverage",
-      "amount": 2.66
-    },
-    {
-      "description": "Accommodation",
-      "amount": 77.0
-    }
-  ],
-  "total_amount": 85.0,
-  "vat_id": "DE292110698",
-  "currency": "EUR"
+  "guest_name": "Maximilian Klassen",
+  "payment_method": "MasterCard",
+  "transaction_dates": {
+    "transaction_begin_date": "22.11.2022",
+    "transaction_end_date": "22.11.2022"
+  },
+  "issuer": {
+    "name": "Europahotel Baufeld 11.3 GmbH & Co. KG",
+    "address": "Bardo Feuring : Mainz HRA 42016 USt-IdNr. 6/200/00469, Finanzamt Mainz",
+    "vat_id": "DE292110698"
+  }
 }

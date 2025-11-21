@@ -1,0 +1,270 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "The Italian",
+  "issuer_contact": {
+    "phone": "+49 788 03199",
+    "email_or_website": "infotthe-italian-f frankfurt.de"
+  },
+  "issuer_address": {
+    "street": "Strasse",
+    "postal_code": "60549",
+    "city": "Frankfurt",
+    "country": "Germany"
+  },
+  "issuer_city": "Frankfurt",
+  "target_city": "Frankfurt",
+  "tax_id": "034",
+  "invoice_number": "69496",
+  "issue_date": "21.06.2022",
+  "issue_time": "21:02:03",
+  "payment_method": "card",
+  "payment_date": "21.06.2022",
+  "payments": [
+    {
+      "method": "card",
+      "amount": 150.0,
+      "currency": "EUR",
+      "label": "Kartenzahlung"
+    }
+  ],
+  "server_name": "Levin",
+  "table_number": "72",
+  "currency_1": "EUR",
+  "food_details": {
+    "items": [
+      {
+        "name": "Rhon Sprudel",
+        "quantity": 1,
+        "size": "0.75",
+        "category": "A"
+      },
+      {
+        "name": "Cranberry",
+        "quantity": 1
+      },
+      {
+        "name": "Cranberry",
+        "quantity": 1,
+        "size": "0,5"
+      },
+      {
+        "name": "Radeberger",
+        "quantity": 2,
+        "size": "0,4"
+      },
+      {
+        "name": "Radler",
+        "quantity": 1,
+        "size": "0,4"
+      },
+      {
+        "name": "Konstler Riesling",
+        "quantity": 1,
+        "category": "A"
+      },
+      {
+        "name": "Blanc de Noir",
+        "quantity": 1
+      },
+      {
+        "name": "Insalta Avocado",
+        "quantity": 1
+      },
+      {
+        "name": "Italian Burger",
+        "quantity": 3,
+        "category": "B",
+        "unit_price": 13.9,
+        "total_price": 41.7,
+        "currency": "EUR"
+      },
+      {
+        "name": "Risotto Funghi",
+        "quantity": 1
+      },
+      {
+        "name": "Pala Caprese",
+        "quantity": 1
+      },
+      {
+        "name": "Bruschetta Pomodoro",
+        "quantity_text": "2x8",
+        "category": "B",
+        "unit_price": 6.1,
+        "total_price": 12.2,
+        "currency": "EUR"
+      },
+      {
+        "name": "TIP",
+        "quantity": 1
+      }
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "A",
+      "rate": "19",
+      "net": 35.13,
+      "vat": 6.67,
+      "gross": 41.8,
+      "currency": "EUR"
+    },
+    {
+      "label": "B",
+      "rate": "7",
+      "net": 88.82,
+      "vat": 6.08,
+      "gross": 92.9,
+      "currency": "EUR"
+    },
+    {
+      "label": "C",
+      "rate": "0",
+      "net": 25.6,
+      "vat": 0.0,
+      "gross": 25.6,
+      "currency": "EUR"
+    }
+  ],
+  "amounts_found": [
+    {
+      "amount": 6.1,
+      "currency": "EUR"
+    },
+    {
+      "amount": 5.4,
+      "currency": "EUR"
+    },
+    {
+      "amount": 8.6,
+      "currency": "EUR"
+    },
+    {
+      "amount": 4.3,
+      "currency": "EUR"
+    },
+    {
+      "amount": 10.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 7.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 11.9,
+      "currency": "EUR"
+    },
+    {
+      "amount": 13.2,
+      "currency": "EUR"
+    },
+    {
+      "amount": 13.9,
+      "currency": "EUR"
+    },
+    {
+      "amount": 15.3,
+      "currency": "EUR"
+    },
+    {
+      "amount": 150.0,
+      "currency": "EUR",
+      "label": "Kartenzahlung"
+    },
+    {
+      "amount": 25.6,
+      "currency": "EUR",
+      "label": "appears_multiple_times"
+    },
+    {
+      "amount": 41.8,
+      "currency": "EUR",
+      "label": "Brutto category A"
+    },
+    {
+      "amount": 92.9,
+      "currency": "EUR",
+      "label": "Brutto category B"
+    },
+    {
+      "amount": 25.6,
+      "currency": "EUR",
+      "label": "Brutto category C"
+    },
+    {
+      "amount": 12.2,
+      "currency": "EUR",
+      "label": "Bruschetta Pomodoro total"
+    },
+    {
+      "amount": 41.7,
+      "currency": "EUR",
+      "label": "Italian Burger total"
+    },
+    {
+      "amount": 35.13,
+      "currency": "EUR",
+      "label": "Netto A"
+    },
+    {
+      "amount": 88.82,
+      "currency": "EUR",
+      "label": "Netto B"
+    },
+    {
+      "amount": 6.67,
+      "currency": "EUR",
+      "label": "MwSt A"
+    },
+    {
+      "amount": 6.08,
+      "currency": "EUR",
+      "label": "MwSt B"
+    },
+    {
+      "amount": 0.0,
+      "currency": "EUR",
+      "label": "MwSt C"
+    }
+  ],
+  "labels_found": [
+    "Rechnungsbetrag",
+    "Kartenzahlung",
+    "Trinkgeld",
+    "Steuersatz",
+    "Netto",
+    "MwSt",
+    "Brutto",
+    "EUR"
+  ],
+  "business_meal": {
+    "note_reference": "(Par. 4 Abs.5 Ziff.2 EstG)",
+    "attendees_raw": "Bewirtete Personen: Auold Iyau,. Beulov, Marhus, 6M Schesh.us, bCELLEUHNY NIC Sehwrudthe .Cpuauuhu. lokauyes. A/B-rs.COMPR4 M futHem.Kigles..",
+    "purpose_raw": "Anlas der Bewirtung: Evuk. b<) Vacbusihng",
+    "expenses_text": "Hohe der Aufwendungen: 750..7",
+    "place_date_signature_raw": "In anderen Fallen: Ort/Datun/lnterschrift: 12706: 2001"
+  },
+  "metadata": {
+    "transaction_id": "245150",
+    "raw_machine_info": [
+      "Start",
+      "Ende",
+      "1.0rder",
+      "SN",
+      "22-66-3121:22:1342",
+      "22-46-2121212:0",
+      "2002-46-2181120:0",
+      "63931139H0X9600E13",
+      "unixline",
+      "Sign.2ahler 531176"
+    ],
+    "notes": [
+      "Es bediente Sie Levin",
+      "Signatur",
+      "Puplicter",
+      "Kassen-/Signaturtexte present"
+    ]
+  },
+  "transaction_dates": []
+}

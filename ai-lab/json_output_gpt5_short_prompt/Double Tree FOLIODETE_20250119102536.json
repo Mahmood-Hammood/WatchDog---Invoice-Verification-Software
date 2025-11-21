@@ -1,0 +1,258 @@
+{
+  "receipt_type": "HOTEL",
+  "total_amount": "($807.24)",
+  "vat_id": "",
+  "issue_date": "",
+  "payment_date": "19.01.2025",
+  "check_in": "14.01.2025",
+  "check_out": "19.01.2025",
+  "issuer_details": {
+    "name": "DOUBLETREE BY HILTON MINNEAPOLIS-PARK PLACE",
+    "address": "1500 PARK PLACE BLVD, MINNEAPOLIS, MN 55416, United States of America",
+    "telephone": "952-542-8600",
+    "fax": "952-542-8068",
+    "website": "www.doubletree.com",
+    "reservations_phone": "1-800-222-TREE",
+    "merchant_id": "3221164858"
+  },
+  "customer_details": {
+    "name": "KLASSEN, MAXIMILIAN",
+    "company": "CONOVUM",
+    "address_line1": "NYMPHENBURGER STR. 13",
+    "postal_code": "80335",
+    "city": "MUNCHEN",
+    "country": "GERMANY"
+  },
+  "reservation_details": {
+    "confirmation_number": "83808007",
+    "room_number": "",
+    "adults_children": "",
+    "folio_number": "",
+    "cashier_id": "QCOOPERWOOD",
+    "hh_number": "",
+    "al": ""
+  },
+  "payment_details": {
+    "card_number": "AX *1004",
+    "approval_code": "189823",
+    "transaction_id": "5299945",
+    "exp_date": "12/28",
+    "trans_type": "Sale"
+  },
+  "items": [
+    {
+      "date": "14.01.2025",
+      "description": "GUEST ROOM",
+      "ref_no": "5298372",
+      "amount": "$126.65"
+    },
+    {
+      "date": "14.01.2025",
+      "description": "STATE SALES TAX",
+      "ref_no": "5298372",
+      "amount": "$10.80"
+    },
+    {
+      "date": "14.01.2025",
+      "description": "OCCUPANCY TAX",
+      "ref_no": "5298372",
+      "amount": "$3.80"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "DOVER #3528",
+      "ref_no": "5298646",
+      "amount": "$24.79"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "GUEST ROOM",
+      "ref_no": "5298827",
+      "amount": "$126.65"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "STATE SALES TAX",
+      "ref_no": "5298827",
+      "amount": "$10.80"
+    },
+    {
+      "date": "15.01.2025",
+      "description": "OCCUPANCY TAX",
+      "ref_no": "5298827",
+      "amount": "$3.80"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "DOVER #3565",
+      "ref_no": "5299050",
+      "amount": "$22.79"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "DOVER #3564",
+      "ref_no": "5299051",
+      "amount": "$24.79"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "GUEST ROOM",
+      "ref_no": "5299221",
+      "amount": "$109.65"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "STATE SALES TAX",
+      "ref_no": "5299221",
+      "amount": "$9.35"
+    },
+    {
+      "date": "16.01.2025",
+      "description": "OCCUPANCY TAX",
+      "ref_no": "5299221",
+      "amount": "$3.29"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "DOVER #3587",
+      "ref_no": "5299406",
+      "amount": "$24.79"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "GUEST ROOM",
+      "ref_no": "5299553",
+      "amount": "$126.65"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "STATE SALES TAX",
+      "ref_no": "5299553",
+      "amount": "$10.80"
+    },
+    {
+      "date": "17.01.2025",
+      "description": "OCCUPANCY TAX",
+      "ref_no": "5299553",
+      "amount": "$3.80"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "GUEST ROOM",
+      "ref_no": "5299785",
+      "amount": "$126.65"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "STATE SALES TAX",
+      "ref_no": "5299785",
+      "amount": "$10.80"
+    },
+    {
+      "date": "18.01.2025",
+      "description": "OCCUPANCY TAX",
+      "ref_no": "5299785",
+      "amount": "$3.80"
+    },
+    {
+      "date": "19.01.2025",
+      "description": "DOVER #3621",
+      "ref_no": "5299930",
+      "amount": "$22.79"
+    },
+    {
+      "date": "19.01.2025",
+      "description": "AX *1004",
+      "ref_no": "5299945",
+      "amount": "($807.24)"
+    },
+    {
+      "date": "",
+      "description": "**BALANCE*",
+      "ref_no": "",
+      "amount": "$0.00"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "STATE SALES TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$10.80",
+      "vat": ""
+    },
+    {
+      "label": "OCCUPANCY TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$3.80",
+      "vat": ""
+    },
+    {
+      "label": "STATE SALES TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$10.80",
+      "vat": ""
+    },
+    {
+      "label": "OCCUPANCY TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$3.80",
+      "vat": ""
+    },
+    {
+      "label": "STATE SALES TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$9.35",
+      "vat": ""
+    },
+    {
+      "label": "OCCUPANCY TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$3.29",
+      "vat": ""
+    },
+    {
+      "label": "STATE SALES TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$10.80",
+      "vat": ""
+    },
+    {
+      "label": "OCCUPANCY TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$3.80",
+      "vat": ""
+    },
+    {
+      "label": "STATE SALES TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$10.80",
+      "vat": ""
+    },
+    {
+      "label": "OCCUPANCY TAX",
+      "rate": "",
+      "net": "",
+      "gross": "$3.80",
+      "vat": ""
+    }
+  ],
+  "all_dates": [
+    "14.01.2025",
+    "15.01.2025",
+    "16.01.2025",
+    "17.01.2025",
+    "18.01.2025",
+    "19.01.2025"
+  ],
+  "notes": "Hilton Honors stays are posted within 72 hours of checkout.",
+  "page": "1"
+}

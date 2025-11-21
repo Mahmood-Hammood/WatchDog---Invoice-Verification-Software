@@ -1,0 +1,55 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "30.11.2022",
+  "departure_date": "01.12.2022",
+  "arrival_date": "01.12.2022",
+  "train_details": {
+    "origin": "Frankfurt am Main",
+    "destination": "Markt Indersdorf",
+    "stops": [
+      {
+        "station": "Dachau Bahnhof",
+        "arrival_time": "29.11.13:25",
+        "departure_time": "29.11.13:30"
+      },
+      {
+        "station": "Munchen Hbf",
+        "arrival_time": "29.11.17:04",
+        "departure_time": "01.12.13:51"
+      }
+    ],
+    "train_numbers": [
+      "RB 59151",
+      "ICE 624"
+    ],
+    "train_type": [
+      "RB",
+      "ICE"
+    ]
+  },
+  "ticket_number": "531954XXXXXX775",
+  "issuer_name": "DB",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "total_amount": 79.85,
+  "currency": "EUR",
+  "amounts": {
+    "net": 79.85,
+    "vat": 5.22,
+    "gross": 85.07
+  },
+  "payment_method": "Kreditkartenzahlung",
+  "payment_date": "30.11.2022",
+  "transaction_dates": [
+    "30.11.2022"
+  ],
+  "passenger_name": "Maximilian Klaben",
+  "ticket_type": "Flexpreis (Einfache Fahrt)",
+  "class": "2. klasse",
+  "travel_class": "Erw.",
+  "storno_policy": "Storno kostenfrei bis 1 Tag vor Geltungstag",
+  "additional_info": {
+    "booking_time": "30.11.2022 20:42",
+    "ticket_validity": "gültig ab 01.12.2022",
+    "ticket_type_detail": "Online-Ticket"
+  }
+}

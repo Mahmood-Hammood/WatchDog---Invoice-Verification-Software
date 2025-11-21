@@ -1,0 +1,49 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "11.12.2024",
+  "transaction_dates": [
+    "11.12.2024",
+    "22.01.2025"
+  ],
+  "train_details": {
+    "trips": [
+      {
+        "departure_city": "Frankfurt am Main",
+        "destination_city": "Paris Est",
+        "departure_date": "11.12.2024",
+        "arrival_date": "11.12.2024",
+        "from_station": "Frankfurt (M) Flughafen Fernbf",
+        "to_station": "Paris Est",
+        "class": "2. Klasse",
+        "passenger_count": 1
+      },
+      {
+        "departure_city": "Mannheim Hbf",
+        "destination_city": "Paris Est",
+        "departure_date": "11.12.2024",
+        "arrival_date": "11.12.2024",
+        "from_station": "Mannheim Hbf",
+        "to_station": "Paris Est",
+        "class": "2. Klasse",
+        "passenger_count": 1
+      }
+    ]
+  },
+  "total_amount": 76.5,
+  "currency": "€",
+  "tax_details": [
+    {
+      "rate": 7,
+      "net": 51.25,
+      "vat": 3.6
+    }
+  ],
+  "payment_details": {
+    "payment_method": "Kreditkarte",
+    "card_last_digits": "6593",
+    "payment_date": "11.12.2024"
+  },
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_tax_id": "DE12990016002"
+}

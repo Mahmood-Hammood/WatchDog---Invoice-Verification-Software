@@ -1,0 +1,39 @@
+{
+  "receipt_type": "FLIGHT",
+  "total_amount": "113.43",
+  "currency": "EUR",
+  "issue_date": "23.01.2025",
+  "payment_date": "23.01.2025",
+  "departure_date": "25.01.2025",
+  "vendor_name": "AIR FRANCE",
+  "vendor_address": "De-Saint-Exupery-Strabe 10, 605491 Frankfurt, Deutschland",
+  "vendor_tax_id": "DE114105653",
+  "vendor_website": "www.airfrance.de",
+  "invoice_number": "TADE0024574396",
+  "document_type": "RECHNUNG",
+  "customer_name": "MAXIMILIANT KLASSEN",
+  "customer_company": "conovum AG",
+  "customer_address": "Nymphenburger Str. 13, 80335 Munchen, GERMANY",
+  "passenger_name": "KLASSEN MAXIMILIANT MR",
+  "route": "PARIS/MUNICH",
+  "service_description": "International Air Ticket",
+  "iatan_number": "23494774",
+  "amounts_breakdown": {
+    "net_amount": "78.00",
+    "vat_rate_percent": "0.00",
+    "vat_amount": "0.00",
+    "airline_surcharge": "1.50",
+    "other_taxes": "33.93",
+    "gross_amount": "113.43"
+  },
+  "vat_info": {
+    "de_vat_rate": "19%",
+    "vat_total_amount": "0.00",
+    "tax_exemption_note": "DE-Umsatzsteuerfrei gem. $26 ABS. 3UStG"
+  },
+  "payment_method": "American Express Karte",
+  "paid_amount": "113.43",
+  "document_date": "20.12.2024",
+  "page": "SEITE 1/1",
+  "company_details": "Société Air France S.A. 45, rue de Paris, 95747 Roissy Charles de Gaulle, FRANKREICH; Aktiengesellschaft franzosischen Rechts RCS Bobigny Nr.: 420495 178"
+}

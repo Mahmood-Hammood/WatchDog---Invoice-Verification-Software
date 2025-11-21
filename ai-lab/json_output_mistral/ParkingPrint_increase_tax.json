@@ -1,0 +1,46 @@
+{
+  "receipt_type": "PARKING",
+  "issue_date": "03.11.2024",
+  "issuer_name": "Flughafen Munchen GmbH",
+  "issuer_city": "Munchen",
+  "issuer_address": "Postfach 23 1755, 85326 Munchen Flughafen",
+  "issuer_phone": "+4989975222",
+  "issuer_email": "kontakt.parken@munich-airport.de",
+  "issuer_website": "www.munich-airport.de",
+  "issuer_vat_id": "DE129352365",
+  "employee_name": "Felix Consbruch",
+  "employee_address": "Nymphenburger str 13, 80335 Munchen, Deutschland",
+  "invoice_number": "PA-11620943",
+  "booking_number": "M1998426",
+  "transaction_dates": [
+    {
+      "transaction_begin_date": "03.11.2024",
+      "transaction_end_date": "06.11.2024"
+    }
+  ],
+  "transaction_begin_time": "13:00",
+  "transaction_end_time": "22:00",
+  "items": [
+    {
+      "description": "Economy Parken Nord P51 Parkhaus",
+      "quantity": 1,
+      "total_amount": "63.00€",
+      "vat": "12.58€",
+      "netto": "50.42€"
+    }
+  ],
+  "totals": {
+    "netto": "50.42€",
+    "vat": "12.58€",
+    "gross": "63.00€"
+  },
+  "duplicates": {
+    "total_amount": [
+      "63.00€",
+      "63.00€"
+    ]
+  },
+  "currency_1": "€",
+  "currency_2": "€",
+  "exchange_rate": 1
+}

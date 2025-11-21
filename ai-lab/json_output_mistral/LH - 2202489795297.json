@@ -1,0 +1,75 @@
+{
+  "receipt_type": "FLIGHT",
+  "flight_details": {
+    "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+    "ticket_number": "2202489795297",
+    "booking_reference": "KHX6M6",
+    "issuer_name": "Deutsche Lufthansa AG",
+    "issuer_city": "Koln",
+    "issue_date": "10.02.2023",
+    "departure_date": "07.03.2023",
+    "arrival_date": "09.03.2023",
+    "trips": [
+      {
+        "flight_number": "LH1810",
+        "departure_time": "07.03.2023 09:00",
+        "departure_city": "Munich",
+        "departure_airport": "MUC",
+        "arrival_city": "Barcelona",
+        "arrival_airport": "BCN",
+        "status": "Confirmed W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "baggage_allowance": "OPC"
+      },
+      {
+        "flight_number": "LH1809",
+        "departure_time": "09.03.2023 09:10",
+        "departure_city": "Barcelona",
+        "departure_airport": "BCN",
+        "arrival_city": "Munich",
+        "arrival_airport": "MUC",
+        "status": "Confirmed S",
+        "fare_basis": "SEULGTX2/DXEU",
+        "baggage_allowance": "OPC"
+      }
+    ],
+    "destination_city": "Barcelona",
+    "marketing_carrier": "Lufthansa",
+    "operating_carrier": "Lufthansa",
+    "validating_carrier": "Lufthansa",
+    "validating_data": "10.02.2023",
+    "carriers_found": [
+      "Lufthansa"
+    ],
+    "payment_method": "MSIB",
+    "currency_1": "EUR",
+    "fare": "EUR 107.00",
+    "national_surcharge": "EUR 43.00",
+    "taxes_and_fees": "EUR 3.27",
+    "total": "EUR 212.78",
+    "grand_total": "EUR 212.78",
+    "airline_service_fees": "EUR 212.78",
+    "taxes": {
+      "DE": "EUR 9.10",
+      "YQ": "EUR 12.73",
+      "RA": "EUR 23.53",
+      "JD": "EUR 13.52",
+      "OG": "EUR 0.63"
+    }
+  },
+  "totals": {
+    "net": "EUR 212.78",
+    "vat": "EUR 212.78",
+    "gross": "EUR 212.78",
+    "total_amount": "EUR 212.78"
+  },
+  "transaction_dates": [
+    "07.03.2023",
+    "09.03.2023",
+    "10.02.2023",
+    "09.03.2023"
+  ],
+  "issue_date": "09.03.2023",
+  "issuer_address": "Venloer StraBe 151-153, D-50672 Koln",
+  "vat_id": "DE596317"
+}

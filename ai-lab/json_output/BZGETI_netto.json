@@ -1,0 +1,42 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "17.02.2023",
+  "total_amount": 80.0,
+  "currency": "EUR",
+  "amounts": {
+    "net": 75.42,
+    "vat": 4.58,
+    "gross": 80.0
+  },
+  "tax_details": [
+    {
+      "label": "VATF&B",
+      "rate": "7.00%",
+      "net": 5.52,
+      "vat": 0.46,
+      "currency": "EUR"
+    },
+    {
+      "label": "VAT Room",
+      "rate": "19.00%",
+      "net": 0.0,
+      "vat": 0.0,
+      "currency": "EUR"
+    }
+  ],
+  "guest_name": "Klalsen, Mr Maximilian",
+  "address": "Nymphenburger Strasse 13, 80335 Munich, DE",
+  "hotel_name": "capri hotel residences",
+  "check_in": "16.02.2023",
+  "check_out": "17.02.2023",
+  "payment_method": "Master Card PG Online",
+  "vat_id": "DE298890431",
+  "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+  "issuer_address": "Europa-Allee 42 Frankfurt am Main 60327",
+  "issuer_country": "Germany",
+  "transaction_dates": [
+    "16.02.2023",
+    "17.02.2023"
+  ],
+  "reference": "61651608-1"
+}

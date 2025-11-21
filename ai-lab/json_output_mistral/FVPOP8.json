@@ -1,0 +1,56 @@
+{
+  "receipt_type": "TRAIN",
+  "train_details": {
+    "trips": [
+      {
+        "departure_date": "22.11.2022",
+        "arrival_date": "02.01.2023"
+      }
+    ]
+  },
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_city": "Frankfurt am Main",
+  "issue_date": "16.11.2022",
+  "guest_name": "KlaBen, Maximilian",
+  "payment_method": "Kreditkartenzahlung",
+  "card_number": "531954XXXXXX7775",
+  "transaction_dates": [
+    "16.11.2022",
+    "22.11.2022"
+  ],
+  "items": [
+    {
+      "description": "BahnCard PBC25",
+      "quantity": 1,
+      "unit_price": 17.9,
+      "total_price": 17.9,
+      "tax_rate": 19,
+      "tax_amount": 1.17
+    }
+  ],
+  "totals": {
+    "net": 17.9,
+    "vat": 1.17,
+    "gross": 19.07
+  },
+  "duplicates": {
+    "vat": [
+      1.17,
+      1.17
+    ],
+    "total_amount": [
+      17.9,
+      17.9
+    ]
+  },
+  "addresses": [
+    {
+      "name": "DB Fernverkehr AG",
+      "street": "Europa-Allee 780 84",
+      "postal_code": "60486",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "tax_id": "29/001/60002"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "receipt_type": "TRAIN",
+  "departure_date": "22.06.2023",
+  "arrival_date": "22.06.2023",
+  "transaction_dates": [
+    "22.06.2023",
+    "05.06.2023"
+  ],
+  "issue_date": "05.06.2023",
+  "payment_date": "05.06.2023",
+  "payment_method": "Kreditkartenzahlung",
+  "card_number": "531954XXXXXX7775",
+  "passenger_name": "Herr Maximilian Klalen",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_city": "Frankfurt am Main",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_tax_id": "29/001/60002",
+  "destination_city": "Markt Indersdorf",
+  "train_details": {
+    "trips": [
+      {
+        "departure_time": "08:53",
+        "arrival_time": "12:42",
+        "departure_station": "Frankfurt/Main)Hbf",
+        "arrival_station": "Munchen Hbf",
+        "train_number": "ICE 527"
+      },
+      {
+        "departure_time": "13:10",
+        "arrival_time": "13:31",
+        "departure_station": "Munchen Hbf",
+        "arrival_station": "Munchen Hbf (tief)",
+        "train_number": "S2"
+      },
+      {
+        "departure_time": "13:34",
+        "arrival_time": "13:52",
+        "departure_station": "Dachau Bahnhof",
+        "arrival_station": "Markt Indersdorf",
+        "train_number": "S2"
+      }
+    ]
+  },
+  "items": [
+    {
+      "description": "ICE Fahrkarte",
+      "quantity": 1,
+      "unit_price": 29.9,
+      "total_price": 29.9
+    }
+  ],
+  "totals": {
+    "net": 29.9,
+    "vat": 1.96,
+    "gross": 31.86
+  },
+  "duplicates": {
+    "vat": [
+      1.96,
+      1.96
+    ]
+  },
+  "currency_1": "EUR",
+  "carriers_found": [
+    "ICE",
+    "S2"
+  ]
+}

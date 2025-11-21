@@ -1,0 +1,111 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "10.02.2023",
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln, Germany",
+  "issuer_city": "Köln",
+  "place_of_issue": "Frankfurt, Germany",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "booking_reference": "KHX6M6",
+  "ticket_numbers": [
+    "0572489795297",
+    "2202489795297"
+  ],
+  "validating_carrier": "Lufthansa",
+  "carriers_found": [
+    "Lufthansa",
+    "LH"
+  ],
+  "destination_city": "Barcelona",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH1810",
+        "date": "07.03.2023",
+        "departure_time": "09:00",
+        "from_city": "Munich",
+        "from_airport_code": "MUC",
+        "to_city": "Barcelona",
+        "to_airport_code": "BCN",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX2/DXEU",
+        "baggage_allowance": "OPC",
+        "not_valid_after": "07.03.2023",
+        "marketing_carrier": "LH"
+      },
+      {
+        "flight_number": "LH1809",
+        "date": "09.03.2023",
+        "departure_time": "09:10",
+        "from_city": "Barcelona",
+        "from_airport_code": "BCN",
+        "to_city": "Munich",
+        "to_airport_code": "MUC",
+        "status": "Confirmed",
+        "class": "S",
+        "fare_basis": "SEULGTX2/DXEU",
+        "baggage_allowance": "OPC",
+        "not_valid_before": "09.03.2023",
+        "marketing_carrier": "LH"
+      }
+    ]
+  },
+  "amounts": {
+    "gross_brutto": "EUR 212.78",
+    "netto_netto": "EUR 212.78",
+    "fare_tarif": "EUR 107.00",
+    "airline_service_fees": "EUR 43.00",
+    "taxes_and_fees_breakdown": [
+      {
+        "code": "QV",
+        "amount": "EUR 3.27"
+      },
+      {
+        "code": "DE",
+        "amount": "EUR 9.10"
+      },
+      {
+        "code": "0Y",
+        "amount": "EUR 12.73"
+      },
+      {
+        "code": "RA",
+        "amount": "EUR 23.53"
+      },
+      {
+        "code": "JD",
+        "amount": "EUR 13.52"
+      },
+      {
+        "code": "0G",
+        "amount": "EUR 0.63"
+      }
+    ],
+    "total": "EUR 212.78",
+    "grand_total": "EUR 212.78"
+  },
+  "totals": {
+    "net": "EUR 212.78",
+    "gross": "EUR 212.78",
+    "total_amount": "EUR 212.78"
+  },
+  "payment_details": {
+    "form_of_payment": "MSIB",
+    "payment_date": "09.03.2023",
+    "currency": "EUR",
+    "amount_paid": "EUR 212.78"
+  },
+  "transaction_dates": {
+    "transaction_begin_date": "07.03.2023",
+    "transaction_end_date": "09.03.2023",
+    "all_dates": [
+      "07.03.2023",
+      "09.03.2023",
+      "10.02.2023",
+      "09.03.2023"
+    ]
+  }
+}

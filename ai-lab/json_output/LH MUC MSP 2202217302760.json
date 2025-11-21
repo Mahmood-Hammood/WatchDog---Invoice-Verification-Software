@@ -1,49 +1,79 @@
 {
   "receipt_type": "FLIGHT",
-  "issue_date": "11.12.2024",
-  "total_amount": 3727.49,
+  "issue_date": "14.01.2025",
+  "total_amount": "EUR 3727.49",
   "currency": "EUR",
-  "payment_details": {
-    "payment_method": "Credit Card",
-    "payment_date": "11.12.2024"
+  "amounts": {
+    "fare": "EUR 2644.00",
+    "taxes_and_fees": "EUR 830.00",
+    "total": "EUR 3727.49",
+    "airline_service_fees": "EUR 3727.49",
+    "further_amounts": [
+      "EUR 32.69DE",
+      "EUR 70.83Y",
+      "EUR 27.11RA",
+      "EUR 54.25RD",
+      "EUR 5.31AY",
+      "EUR 21.03US",
+      "EUR 21.03US",
+      "EUR 3.52XA",
+      "EUR 6.63XY",
+      "EUR 6.82YC"
+    ]
   },
-  "flight_details": {
-    "flights": [
-      {
-        "flight_number": "LH95*",
-        "date": "14.01.2025",
-        "departure_time": "08:00",
-        "departure_city": "Munich",
-        "destination_city": "Frankfurt"
-      },
-      {
-        "flight_number": "LH482*",
-        "date": "14.01.2025",
-        "departure_time": "11:15",
-        "departure_city": "Frankfurt",
-        "destination_city": "Minneapolis"
-      },
-      {
-        "flight_number": "LH483*",
-        "date": "19.01.2025",
-        "departure_time": "15:45",
-        "departure_city": "Minneapolis",
-        "destination_city": "Frankfurt"
-      },
-      {
-        "flight_number": "LH98*",
-        "date": "20.01.2025",
-        "departure_time": "09:15",
-        "departure_city": "Frankfurt",
-        "destination_city": "Munich"
-      }
+  "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+  "ticket_number": "2202217302760",
+  "flight_details": [
+    {
+      "flight_number": "LH95",
+      "date": "14JAN25",
+      "departure_time": "11:15",
+      "departure_city": "Munich/MUC",
+      "arrival_city": "Frankfurt/FRA"
+    },
+    {
+      "flight_number": "LH482",
+      "date": "14JAN25",
+      "departure_time": "15:45",
+      "departure_city": "Frankfurt/FRA",
+      "arrival_city": "Minneapolis/MSP"
+    },
+    {
+      "flight_number": "LH483",
+      "date": "19JAN25",
+      "departure_time": "09:15",
+      "departure_city": "Minneapolis/MSP",
+      "arrival_city": "Frankfurt/FRA"
+    },
+    {
+      "flight_number": "LH98",
+      "date": "20JAN25",
+      "departure_time": "N/A",
+      "departure_city": "Frankfurt/FRA",
+      "arrival_city": "Munich/MUC"
+    }
+  ],
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln",
+  "place_of_issue": "FRANKFURT GERMANY",
+  "issuer_vat_id": null,
+  "transaction_dates": [
+    "14JAN25",
+    "19JAN25",
+    "20JAN25"
+  ],
+  "payment_method": "Credit card",
+  "additional_info": {
+    "booking_reference": "/Buchungscode",
+    "status": "Confirmed P",
+    "not_valid_after": [
+      "14JAN25",
+      "14JAN25",
+      "19JAN25",
+      "20JAN25"
     ],
-    "departure_date": "14.01.2025",
-    "arrival_date": "20.01.2025"
-  },
-  "issuer": {
-    "name": "Deutsche Lufthansa AG",
-    "address": "Venloer Straße 151-153, D-50672 Köln, Germany"
-  },
-  "vat_id": "DE596317"
+    "baggage_allowance": "N",
+    "fare_basis": "PNCT4",
+    "validity": "Not valid before/N Nichtg gültig vor"
+  }
 }

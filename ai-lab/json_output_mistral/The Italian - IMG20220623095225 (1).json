@@ -1,0 +1,111 @@
+{
+  "receipt_type": "FOOD",
+  "food_details": {
+    "items": [
+      {
+        "name": "Rhon Sprudel",
+        "quantity": 1,
+        "size": "0,75"
+      },
+      {
+        "name": "Cranberry",
+        "quantity": 1,
+        "size": "0,5"
+      },
+      {
+        "name": "Cranberry",
+        "quantity": 1,
+        "size": "0,5"
+      },
+      {
+        "name": "Radeberger",
+        "quantity": 2,
+        "size": "0,4"
+      },
+      {
+        "name": "Radler",
+        "quantity": 1,
+        "size": "0,4"
+      },
+      {
+        "name": "Kunstler Riesling",
+        "quantity": 1
+      },
+      {
+        "name": "Blanc de Noir",
+        "quantity": 1,
+        "size": "0,21"
+      },
+      {
+        "name": "Bruschetta Pomodoro",
+        "quantity": 2,
+        "size": "B"
+      },
+      {
+        "name": "Insalta Avocado",
+        "quantity": 1
+      },
+      {
+        "name": "Italian Burger",
+        "quantity": 3
+      },
+      {
+        "name": "Risotto Funghi",
+        "quantity": 1
+      },
+      {
+        "name": "Pala Caprese",
+        "quantity": 1
+      }
+    ]
+  },
+  "issuer_name": "The Italian",
+  "issuer_city": "Frankfurt",
+  "issue_date": "21.06.2022",
+  "transaction_dates": [
+    "21.06.2022 21:02:19",
+    "21.06.2022 21:02:19",
+    "21.06.2022 18:21:12"
+  ],
+  "transaction_begin_date": "21.06.2022 18:21:12",
+  "transaction_end_date": "21.06.2022 21:02:19",
+  "guest_name": "Amelia Mary",
+  "guest_address": "60549",
+  "invoice_number": "69496",
+  "waiter_name": "Levin",
+  "table_number": "72",
+  "payment_method": "Kartenzahlung",
+  "tip_amount": 15.3,
+  "tax_details": [
+    {
+      "rate": 19,
+      "net": 35.13,
+      "vat": 6.67
+    },
+    {
+      "rate": 7,
+      "net": 86.82,
+      "vat": 6.08
+    }
+  ],
+  "totals": {
+    "net": 122.0,
+    "vat": 12.75,
+    "gross": 150.0
+  },
+  "duplicates": {
+    "gross": [
+      150.0,
+      150.0
+    ],
+    "net": [
+      122.0,
+      122.0
+    ],
+    "vat": [
+      12.75,
+      12.75
+    ]
+  },
+  "currency_1": "EUR"
+}

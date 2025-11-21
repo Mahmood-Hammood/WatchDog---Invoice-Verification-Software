@@ -1,33 +1,36 @@
 {
-  "invoice_number": "3742948",
-  "issue_date": "2023-02-17",
-  "payment_date": "2023-02-17",
-  "receipt_type": "SUPERMARKET",
+  "receipt_type": "OTHER",
+  "issue_date": "17.02.2023",
   "total_amount": 1.49,
   "currency": "EUR",
+  "amounts": {
+    "net": 1.39,
+    "vat": 0.1,
+    "gross": 1.49
+  },
+  "tax_details": {
+    "vat_percentage": 7
+  },
   "items": [
     {
-      "name": "SUMNE",
-      "quantity": 1.0,
+      "name": "SUNNE",
+      "quantity": 1,
       "unit_price": 1.49,
       "total_price": 1.49
     }
   ],
-  "payment_method": "cash",
-  "amount_paid": 20.0,
-  "change": 18.51,
-  "netto_amount": 1.39,
-  "brutto_amount": 1.49,
+  "transaction_dates": [
+    "17.02.2023 16:55"
+  ],
+  "payment_method": "Bar",
+  "vendor_payee": "Marken-Discount",
+  "issuer_name": "Marken-Discount",
+  "issuer_address": "60486 Frankfurt, W.NETTO-ONLINE-E Adalbertstr. 8",
   "vat_id": null,
-  "store_name": "NETTO, Frankfurt",
-  "store_address": "60486 Frankfurt, Adelbertstr.",
-  "store_website": "WWW.NETTO-ONLINE.DE",
-  "transaction_id": "3742948",
+  "target_city": "Frankfurt",
   "additional_info": {
-    "points_earned": 1,
-    "transaction_time": "17:18",
-    "date": "17.02.23",
-    "time_in_minutes": 0,
-    "customer_card": "DeutschlandCard"
+    "transaction_number": "RASSEENO",
+    "transaction_time": "05:39",
+    "transaction_date_time": "17.02.23 16:55"
   }
 }

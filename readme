@@ -1,6 +1,14 @@
 zum starten:
 docker-compose up --build
 
+### Rebuild container from scratch
+docker-compose build --no-cache ai-lab     
+
+### start containers
+docker-compose up  
+
+
+
 Dann öffne: http://localhost:3000
 
 
@@ -14,3 +22,8 @@ Login Daten aus ENV Datei
 
 Bei Fehler: connect ECONNREFUSED xx.xx.xx.xx:5432 ----- Tried: SELECT * FROM "CC_Cust_Watchdog"
 -> auf azure unter conovum-db1 unter "Settings" "Networking" eigene IP hinzufügen
+
+
+####  Jupyter Access
+http://127.0.0.1:8888/notebooks/notebook.ipynb
+

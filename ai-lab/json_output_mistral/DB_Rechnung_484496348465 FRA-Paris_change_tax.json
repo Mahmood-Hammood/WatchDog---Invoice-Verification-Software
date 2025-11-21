@@ -1,0 +1,87 @@
+{
+  "receipt_type": "TRAIN",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_city": "Frankfurt am Main",
+  "issuer_contact": "www.bahn.de/hilfe",
+  "vat_id": "DE2900160002",
+  "issue_date": "11.12.2024",
+  "invoice_number": "2024-48449634846",
+  "order_number": "484496348465",
+  "buyer_name": "Maximilian KlaBen",
+  "buyer_address": "Nymphenburger Str. 13, 80335 München",
+  "train_details": {
+    "departure_date": "11.12.2024",
+    "arrival_date": "22.01.2025",
+    "trips": [
+      {
+        "departure_station": "Frankfurt (M) Flughafen Fernbf",
+        "arrival_station": "Paris Est",
+        "class": "2. Klasse",
+        "passenger_count": 1,
+        "passenger_age_group": "27-64 Jahre"
+      },
+      {
+        "departure_station": "Flughafen Fernbf",
+        "arrival_station": "Mannheim Hbf",
+        "class": "1 Person",
+        "passenger_count": 1,
+        "passenger_age_group": "ab 15 Jahre"
+      },
+      {
+        "departure_station": "Mannheim Hbf",
+        "arrival_station": "Paris Est",
+        "class": "1 Person",
+        "passenger_count": 1,
+        "passenger_age_group": "ab 15 Jahre"
+      }
+    ]
+  },
+  "items": [
+    {
+      "description": "Fahrkarte Sparpreis Europa",
+      "net_amount": 71.3,
+      "vat_amount": 15.31,
+      "gross_amount": 18.74,
+      "vat_rate": "7%"
+    },
+    {
+      "description": "Reservierung Frankfurt (M)",
+      "net_amount": 0.0,
+      "vat_amount": 0.0,
+      "gross_amount": 0.0,
+      "vat_rate": "7%"
+    },
+    {
+      "description": "Reservierung Mannheim Hbf",
+      "net_amount": 0.0,
+      "vat_amount": 0.0,
+      "gross_amount": 0.0,
+      "vat_rate": "7%"
+    },
+    {
+      "description": "Reservierungsentgelt 2. Klasse",
+      "net_amount": 3.34,
+      "vat_amount": 0.86,
+      "gross_amount": 5.2,
+      "vat_rate": "7%"
+    }
+  ],
+  "totals": {
+    "net": 76.5,
+    "vat": 15.65,
+    "gross": 76.5,
+    "total_amount": 76.5
+  },
+  "payment_details": {
+    "payment_date": "11.12.2024",
+    "payment_method": "Kreditkarte",
+    "card_number": "475211XXXXXX6593",
+    "amount_paid": 76.5
+  },
+  "transaction_dates": [
+    {
+      "transaction_date": "11.12.2024"
+    }
+  ]
+}

@@ -1,23 +1,57 @@
 {
   "receipt_type": "TRAIN",
-  "issue_date": "2023-06-05",
-  "payment_date": "2023-06-05",
+  "issue_date": "05.06.2023",
+  "transaction_dates": [
+    "05.06.2023"
+  ],
+  "departure_date": "22.06.2023",
+  "arrival_date": "22.06.2023",
+  "train_details": {
+    "train_number": "ICE 527",
+    "trips": [
+      {
+        "departure_station": "Frankfurt(Main)Hbf",
+        "departure_time": "08:53",
+        "platform": "7"
+      },
+      {
+        "arrival_station": "Munchen Hbf",
+        "arrival_time": "12:42"
+      }
+    ],
+    "destination_city": "Munchen",
+    "origin_city": "Frankfurt",
+    "route": [
+      {
+        "from": "Frankfurt(Main)Hbf",
+        "to": "Munchen Hbf",
+        "date": "22.06.2023",
+        "departure_time": "08:53",
+        "arrival_time": "12:42"
+      }
+    ]
+  },
+  "ticket_number": "SPX11/26",
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_city": "Frankfurt am Main",
   "total_amount": 29.9,
   "currency": "EUR",
-  "payment_method": "Kreditkarte",
-  "last_four_digits": "7775",
-  "issuer": "DB Fernverkehr. AG",
-  "issuer_city": "Frankfurt am Main",
-  "train_details": {
-    "departure_city": "Frankfurt(Main)Hbf",
-    "destination_city": "München Hbf",
-    "departure_time": "2023-06-22T08:53",
-    "arrival_time": "2023-06-22T12:42",
-    "train_number": "ICE 527",
-    "class": "1. Klasse",
-    "seat": "Gleis 7"
+  "amounts": {
+    "net": 29.9,
+    "vat": 1.96,
+    "gross": 29.9,
+    "total_amount": 29.9
   },
-  "passenger_name": "Maximilian KlaBen",
-  "passenger_address": null,
-  "vat_id": "DE29900160002"
+  "payment_method": "Kreditkartenzahlung",
+  "payment_details": {
+    "card_number": "531954XXXXXX7775",
+    "transaction_time": "16:14"
+  },
+  "tax_id": "29/001/60002",
+  "vendor_payee": "DB Fernverkehr AG",
+  "carriers_found": [
+    "DB Fernverkehr AG"
+  ],
+  "distance_km": null,
+  "target_city": "Munchen"
 }

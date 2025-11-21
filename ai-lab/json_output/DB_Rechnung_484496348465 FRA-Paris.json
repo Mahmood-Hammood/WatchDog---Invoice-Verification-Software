@@ -1,33 +1,89 @@
 {
   "receipt_type": "TRAIN",
-  "issuer": {
-    "name": "DB Fernverkehr AG",
-    "address": "Europa-Allee 78-84, 60486 Frankfurt am Main, Germany",
-    "vat_id": "DE260656754"
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "issuer_city": "Frankfurt am Main",
+  "vat_id": "DE260656754",
+  "tax_id": "29/001/60002",
+  "issue_date": "11.12.2024",
+  "invoice_number": "2024-484496348465",
+  "order_number": "484496348465",
+  "employer": {
+    "name": "conovum AG",
+    "employee_name": "Maximilian Klalen",
+    "address": "Nymphenburger Str. 13, 80335 München",
+    "city": "München"
   },
-  "employee": {
-    "name": "Maximilian KlaBen",
-    "address": "Nymphenburger Str. 13, 80335 München, Germany"
+  "train_details": {
+    "trips": [
+      {
+        "departure_date": "11.12.2024",
+        "description": "Fahrkarte Sparpreis Europa, Frankfurt(M) Flughafen Fernbf - Paris Est, 2. Klasse, 1 Person (27-64 Jahre)",
+        "departure_station": "Frankfurt(M) Flughafen Fernbf",
+        "destination_station": "Paris Est",
+        "class": "2. Klasse",
+        "passenger_count": 1,
+        "passenger_age_group": "27-64 Jahre",
+        "price": "71.30",
+        "vat": "17%",
+        "net_amount": "51.25",
+        "gross_amount": "71.30"
+      },
+      {
+        "departure_date": "11.12.2024",
+        "description": "Reservierung Frankfurt(M) Flughafen Fernbf - Mannheim Hbf, 1 Person (ab 15 Jahre)",
+        "departure_station": "Frankfurt(M) Flughafen Fernbf",
+        "destination_station": "Mannheim Hbf",
+        "class": "2. Klasse",
+        "passenger_count": 1,
+        "passenger_age_group": "ab 15 Jahre",
+        "price": "5.20",
+        "vat": "17%",
+        "net_amount": "4.86",
+        "gross_amount": "5.20"
+      },
+      {
+        "departure_date": "11.12.2024",
+        "description": "Reservierung Mannheim Hbf - Paris Est, 1 Person (ab 15 Jahre)",
+        "departure_station": "Mannheim Hbf",
+        "destination_station": "Paris Est",
+        "class": "2. Klasse",
+        "passenger_count": 1,
+        "passenger_age_group": "ab 15 Jahre",
+        "price": "5.20",
+        "vat": "17%",
+        "net_amount": "4.86",
+        "gross_amount": "5.20"
+      }
+    ]
   },
-  "issue_date": "2024-12-11",
-  "payment_date": "2024-12-11",
-  "total_amount": 76.5,
-  "currency": "EUR",
-  "trip_details": {
-    "departure_city": "Frankfurt am Main",
-    "destination_city": "Paris",
-    "departure_date": "2024-12-11",
-    "arrival_date": "2024-12-11"
+  "totals": {
+    "net": "23.60",
+    "vat": "1.65",
+    "partner_shares": "51.25",
+    "gross": "76.50"
   },
-  "fare_details": [
+  "payment_details": {
+    "payment_date": "11.12.2024",
+    "payment_method": "Kreditkarte",
+    "card_number": "475211XXXXXX6593",
+    "amount": "76.50"
+  },
+  "transaction_dates": [
     {
-      "description": "Fahrkarte Sparpreis Europa, 2. Klasse, 1 Person (27-64 Jahre)",
-      "quantity": 1,
-      "net_amount": 71.3,
-      "vat_amount": 1.31,
-      "vat_rate": 7,
-      "brutto_amount": 76.5
+      "transaction_date": "11.12.2024",
+      "transaction_type": "Zahlung",
+      "amount": "76.50"
     }
   ],
-  "payment_method": "Kreditkarte ending with 6593"
+  "duplicates": {
+    "issuer_name": [
+      "DB Fernverkehr AG",
+      "DBF Fernverkehr AG"
+    ],
+    "issuer_address": [
+      "Europa-Allee 78-84, 60486 Frankfurt am Main",
+      "Europa-Allee 78-84- 60486 Frankfurt am Main"
+    ]
+  }
 }

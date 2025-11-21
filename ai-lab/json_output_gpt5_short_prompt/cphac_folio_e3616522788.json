@@ -1,0 +1,127 @@
+{
+  "receipt_type": "HOTEL",
+  "total_amount": "4,186.45 DKK",
+  "vat_id": "CVR-nr. 3793983 38",
+  "issue_date": "",
+  "payment_date": "06.11.2024",
+  "check_in": "03.11.2024",
+  "check_out": "06.11.2024",
+  "currency": "DKK",
+  "issuer": {
+    "name": "AC Hotels Marriott / Sky Hotel Copenhagen AS",
+    "address": "Center Boulevard 5- 2300 Kobenhavns S",
+    "fax": "+45 324"
+  },
+  "customer": {
+    "name": "Felix Consbruch",
+    "address": "Sonnenstrasse 5a, 83022 Rosenheim, Germany"
+  },
+  "room_number": "1114",
+  "booking_number": "74520495",
+  "cashier": ":2714",
+  "folio_number": ":756366",
+  "ean_number": "",
+  "voucher_number": "",
+  "loyalty_program": "Marriott Rewards XXXXX0386",
+  "balance": "0.00",
+  "totals": {
+    "total_incl_vat": "4,186.45 DKK",
+    "total_excl_vat": "3,349.1 .16 DKK",
+    "total_vat": "837.29 DKK"
+  },
+  "payment": {
+    "method": "Master Card /E Euro Card",
+    "card_mask": "XXXXXXXXXXXX5588",
+    "card_expiry": "XX/XX",
+    "transaction_date": "06.11.2024"
+  },
+  "items": [
+    {
+      "date": "03.11.2024",
+      "description": "Accommodation",
+      "amount": "904.40"
+    },
+    {
+      "date": "04.11.2024",
+      "description": "Accommodation",
+      "amount": "1,388.90"
+    },
+    {
+      "date": "05.11.2024",
+      "description": "Accommodation",
+      "amount": "1,308.15"
+    },
+    {
+      "date": "04.11.2024",
+      "description": "\"Breakfast\" Breakfast Food",
+      "amount": "195.00"
+    },
+    {
+      "date": "05.11.2024",
+      "description": "\"Breakfast\" Breakfast Food",
+      "amount": "195.00"
+    },
+    {
+      "date": "06.11.2024",
+      "description": "\"Breakfast\" Breakfast Food",
+      "amount": "195.00"
+    },
+    {
+      "date": "06.11.2024",
+      "description": "Master Card /E Euro Card",
+      "amount": "4,186.45"
+    }
+  ],
+  "address_details": "",
+  "connection_details": "",
+  "taxes_and_fees": [
+    {
+      "label": "Food & Beverage VAT 25%",
+      "rate": "25%",
+      "net": "468.00 DKK",
+      "gross": "585.00 DKK",
+      "vat": "117.00 DKK"
+    },
+    {
+      "label": "Other services VAT 25%",
+      "rate": "25%",
+      "net": "2,806.16 DKK",
+      "gross": "3,507.70 DKK",
+      "vat": "701.54 DKK"
+    },
+    {
+      "label": "VAT 25%",
+      "rate": "25%",
+      "net": "75.00 DKK",
+      "gross": "93.75 DKK",
+      "vat": "18.75 DKK"
+    }
+  ],
+  "notes": [
+    "Room# 1114 CHECK# 1011005",
+    "Room# 1114: CHECK# 1011075",
+    "Room# 1114: CHECK# 1011121",
+    "VAT 25% 4,186.45 3,349.16"
+  ],
+  "amounts": [
+    "904.40",
+    "195.00",
+    "1,388.90",
+    "195.00",
+    "1,308.15",
+    "195.00",
+    "4,186.45",
+    "4,186.45 DKK",
+    "3,349.1 .16 DKK",
+    "837.29 DKK",
+    "585.00",
+    "3,507.70",
+    "93.75",
+    "468.00",
+    "2,806.16",
+    "75.00",
+    "117.00",
+    "701.54",
+    "18.75"
+  ]
+}

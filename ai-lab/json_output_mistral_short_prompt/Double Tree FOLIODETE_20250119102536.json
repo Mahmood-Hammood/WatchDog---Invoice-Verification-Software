@@ -1,0 +1,191 @@
+{
+  "receipt_type": "HOTEL",
+  "total_amount": "$807.24",
+  "vat_id": "",
+  "issue_date": "",
+  "payment_date": "",
+  "check_in": "14.01.2025",
+  "check_out": "19.01.2025",
+  "dates": [
+    "14.01.2025",
+    "15.01.2025",
+    "16.01.2025",
+    "17.01.2025",
+    "18.01.2025",
+    "19.01.2025"
+  ],
+  "amounts": [
+    "$126.65",
+    "$10.80",
+    "$3.80",
+    "$24.79",
+    "$126.65",
+    "$10.80",
+    "$3.80",
+    "$22.79",
+    "$24.79",
+    "$109.65",
+    "$9.35",
+    "$3.29",
+    "$24.79",
+    "$126.65",
+    "$10.80",
+    "$3.80",
+    "$126.65",
+    "$10.80",
+    "$3.80",
+    "$22.79"
+  ],
+  "items": [
+    {
+      "description": "GUEST ROOM",
+      "date": "14.01.2025",
+      "price": "$126.65"
+    },
+    {
+      "description": "STATE SALES TAX",
+      "date": "14.01.2025",
+      "price": "$10.80"
+    },
+    {
+      "description": "OCCUPANCY TAX",
+      "date": "14.01.2025",
+      "price": "$3.80"
+    },
+    {
+      "description": "DOVER #3528",
+      "date": "15.01.2025",
+      "price": "$24.79"
+    },
+    {
+      "description": "GUEST ROOM",
+      "date": "15.01.2025",
+      "price": "$126.65"
+    },
+    {
+      "description": "STATE SALES TAX",
+      "date": "15.01.2025",
+      "price": "$10.80"
+    },
+    {
+      "description": "OCCUPANCY TAX",
+      "date": "15.01.2025",
+      "price": "$3.80"
+    },
+    {
+      "description": "DOVER #3565",
+      "date": "15.01.2025",
+      "price": "$22.79"
+    },
+    {
+      "description": "DOVER #3564",
+      "date": "16.01.2025",
+      "price": "$24.79"
+    },
+    {
+      "description": "GUEST ROOM",
+      "date": "16.01.2025",
+      "price": "$109.65"
+    },
+    {
+      "description": "STATE SALES TAX",
+      "date": "16.01.2025",
+      "price": "$9.35"
+    },
+    {
+      "description": "OCCUPANCY TAX",
+      "date": "16.01.2025",
+      "price": "$3.29"
+    },
+    {
+      "description": "DOVER #3587",
+      "date": "16.01.2025",
+      "price": "$24.79"
+    },
+    {
+      "description": "GUEST ROOM",
+      "date": "17.01.2025",
+      "price": "$126.65"
+    },
+    {
+      "description": "STATE SALES TAX",
+      "date": "17.01.2025",
+      "price": "$10.80"
+    },
+    {
+      "description": "OCCUPANCY TAX",
+      "date": "17.01.2025",
+      "price": "$3.80"
+    },
+    {
+      "description": "GUEST ROOM",
+      "date": "18.01.2025",
+      "price": "$126.65"
+    },
+    {
+      "description": "STATE SALES TAX",
+      "date": "18.01.2025",
+      "price": "$10.80"
+    },
+    {
+      "description": "OCCUPANCY TAX",
+      "date": "18.01.2025",
+      "price": "$3.80"
+    },
+    {
+      "description": "DOVER #3621",
+      "date": "18.01.2025",
+      "price": "$22.79"
+    }
+  ],
+  "payment_details": {
+    "credit_card": {
+      "card_number": "5299945",
+      "exp_date": "12/28",
+      "transaction_id": "5299945",
+      "merchant_id": "3221164858",
+      "approval_code": "189823",
+      "transaction_type": "Sale"
+    }
+  },
+  "address_and_connection_details": {
+    "issuer": {
+      "name": "DOUBLETREE BY HILTON",
+      "address": "1500 PARK PLACE BLVD, MINNEAPOLIS, MN 55416, United States of America",
+      "telephone": "952-542-8600",
+      "fax": "952-542-8068",
+      "reservations": "www.doubletree.com or 1-800-222-TREE"
+    },
+    "customer": {
+      "name": "KLASSEN, MAXIMILIAN",
+      "address": "NYMPHENBURGER STR. 13, CONOVUM, 80335 MUNCHEN, GERMANY"
+    }
+  },
+  "issuer_and_customer_details": {
+    "room_number": "",
+    "adult_child": "1/0",
+    "cashier_id": "2331938247 BLUE",
+    "room_rate": "126.65",
+    "al": "",
+    "hh_number": "1179956. A",
+    "vat_number": "",
+    "folio_no_che": "1102/NK1",
+    "confirmation_number": "83808007"
+  },
+  "taxes_and_fees": [
+    {
+      "label": "STATE SALES TAX",
+      "rate": "",
+      "net": "",
+      "gross": "",
+      "vat": ""
+    },
+    {
+      "label": "OCCUPANCY TAX",
+      "rate": "",
+      "net": "",
+      "gross": "",
+      "vat": ""
+    }
+  ]
+}

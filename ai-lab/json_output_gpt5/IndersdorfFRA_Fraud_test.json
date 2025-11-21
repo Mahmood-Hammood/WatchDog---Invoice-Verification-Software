@@ -1,0 +1,85 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "16.11.2022",
+  "departure_date": "23.11.2022",
+  "arrival_date": "23.11.2022",
+  "destination_city": "Markt Indersdorf",
+  "passenger_name": "Herr Maximilian Klalen",
+  "class": "2",
+  "fare_name": "Super Sparpreis (Einfache Fahrt)",
+  "discount_card": "BC25",
+  "ticket_number": [
+    "V4NGTP",
+    "SSPX0477"
+  ],
+  "currency_1": "EUR",
+  "payment_details": {
+    "method": "Kreditkarte",
+    "payment_date": "16.11.2022",
+    "amount": 72.15,
+    "currency": "EUR",
+    "card_number_mask": "531954XXXXXX7175",
+    "card_last4": "7175"
+  },
+  "items": [
+    {
+      "description": "ICE Fahrkarte",
+      "quantity": 1,
+      "price": 63.65,
+      "currency": "EUR",
+      "vat_rate": "19%",
+      "vat_amount": 4.16
+    },
+    {
+      "description": "Reservierung",
+      "quantity": 1,
+      "price": 4.5,
+      "currency": "EUR",
+      "vat_rate": "7%",
+      "vat_amount": 0.29
+    }
+  ],
+  "totals": {
+    "net": 68.15,
+    "vat": 4.85,
+    "gross": 72.15,
+    "total_amount": 72.15,
+    "currency": "EUR"
+  },
+  "transaction_dates": {
+    "transaction_begin_date": "23.11.2022",
+    "transaction_date": "16.11.2022"
+  },
+  "carriers_found": [
+    "ICE 1123",
+    "S2"
+  ],
+  "train_details": {
+    "trips": [
+      {
+        "from_station": "Frankfurt(M) Flughafen Fernbf",
+        "to_station": "Munchen Hbf",
+        "date": "23.11.2022",
+        "departure_time": "17:19",
+        "arrival_time": "20:24",
+        "train_number": "ICE 1123",
+        "class": "2",
+        "seat": {
+          "coach": "22",
+          "seat_number": "31",
+          "window": true,
+          "table": true
+        }
+      },
+      {
+        "from_station": "Munchen Hbf (tief)",
+        "to_station": "Markt Indersdorf",
+        "date": "23.11.2022",
+        "departure_time": "21:10",
+        "arrival_time": "21:52",
+        "train_number": "S2",
+        "class": "2"
+      }
+    ]
+  }
+}

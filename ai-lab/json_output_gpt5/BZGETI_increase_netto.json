@@ -1,0 +1,186 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "Frasers Hospitality Frankfurt GmbH",
+  "issuer_brand": "Capri by Fraser Frankfurt",
+  "issuer_address": "Europa-Allee 42, 60327 Frankfurt am Main, Germany",
+  "issuer_city": "Frankfurt am Main",
+  "target_city": "Frankfurt am Main",
+  "issuer_country": "Germany",
+  "vat_id": "DE298890431",
+  "issuer_phone": "+49 69 1338877-888",
+  "issuer_fax": "+49 69 133887-999",
+  "issuer_email": "reservaions.frankturt@capribyraser.com",
+  "issuer_website": "www.caprlb,yraser.com",
+  "issue_date": "17.02.2023",
+  "invoice_number": "150750",
+  "reference_number": "61651608-1",
+  "printed_at_date": "17.02.2023",
+  "printed_at_time": "06:31",
+  "cashier_name": "CFGSGK",
+  "employer_name": "Conovum Ag",
+  "employer_address": "Nymphenburger Strasse 13, 80335 Munchen, DE",
+  "currency_1": "EUR",
+  "hotel_details": {
+    "guest_name": "Klalsen, Mr Maximilian",
+    "room_number": "111",
+    "check-in": "16.02.2023",
+    "check-out": "17.02.2023",
+    "guest_booking_reference": "HRS-46bae8bf61",
+    "items": [
+      {
+        "date": "16.02.2023",
+        "description": "Master Card PG Online",
+        "amount": -80.0,
+        "currency": "EUR"
+      },
+      {
+        "date": "16.02.2023",
+        "description": "Package Charge",
+        "amount": 80.0,
+        "currency": "EUR"
+      }
+    ]
+  },
+  "bank_details": {
+    "account_name": "Frasers Hospitality Germany GmbH",
+    "bank_address": "Commerzbank, NeB 7-9, 20457 Hamburg",
+    "blz": "20040000",
+    "account_number": "621187400",
+    "iban": "DE21 2004 0000 621187400",
+    "bic": "COBADEFFXXX"
+  },
+  "registration_info": {
+    "hrb": "HRB100989",
+    "court": "District Court Frankfurt am Main"
+  },
+  "payment_details": {
+    "payment_method": "MasterCard",
+    "payment_processor": "PG Online",
+    "payment_date": "16.02.2023",
+    "payment_amount": 80.0,
+    "currency": "EUR"
+  },
+  "totals": {
+    "costs": 80.0,
+    "payments": -80.0,
+    "balance": 0.0,
+    "net": 80.0,
+    "vat": 5.52,
+    "total_amount": 80.0,
+    "currency": "EUR"
+  },
+  "tax_details": [
+    {
+      "label": "VATF&B",
+      "rate": "7.00%",
+      "net": 7.0,
+      "vat": 0.46,
+      "currency": "EUR"
+    },
+    {
+      "label": "VATF F&B",
+      "rate": "7.00%",
+      "net": 3.0,
+      "vat": 0.48,
+      "currency": "EUR"
+    },
+    {
+      "label": "VAT Room",
+      "rate": "19.00%",
+      "net": 70.0,
+      "vat": 4.58,
+      "currency": "EUR"
+    },
+    {
+      "label": "USt 0%",
+      "rate": "0.00%",
+      "net": 0.0,
+      "vat": 0.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Steuer gesamt",
+      "net": 80.0,
+      "vat": 5.52,
+      "currency": "EUR"
+    }
+  ],
+  "amounts_extracted": [
+    {
+      "label": "Kosten",
+      "amount": 80.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Zahlungen",
+      "amount": -80.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Saldo",
+      "amount": 0.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Net Amount (table)",
+      "amount": 74.48,
+      "currency": "EUR"
+    },
+    {
+      "label": "Gross? (table)",
+      "amount": 84.48,
+      "currency": "EUR"
+    },
+    {
+      "label": "USt-Betrag (table)",
+      "amount": 5.52,
+      "currency": "EUR"
+    },
+    {
+      "label": "Netto (table)",
+      "amount": 9.54,
+      "currency": "EUR"
+    },
+    {
+      "label": "Netto (table)",
+      "amount": 75.42,
+      "currency": "EUR"
+    },
+    {
+      "label": "Net sum (categories)",
+      "amount": 7.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Net sum (categories)",
+      "amount": 3.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "Net sum (categories)",
+      "amount": 70.0,
+      "currency": "EUR"
+    },
+    {
+      "label": "VAT (categories)",
+      "amount": 0.46,
+      "currency": "EUR"
+    },
+    {
+      "label": "VAT (categories)",
+      "amount": 0.48,
+      "currency": "EUR"
+    },
+    {
+      "label": "VAT (categories)",
+      "amount": 4.58,
+      "currency": "EUR"
+    }
+  ],
+  "transaction_dates": {
+    "transaction_begin_date": "16.02.2023",
+    "transaction_end_date": "17.02.2023",
+    "transaction_date": "16.02.2023",
+    "printed_timestamp": "17.02.2023 06:31"
+  }
+}

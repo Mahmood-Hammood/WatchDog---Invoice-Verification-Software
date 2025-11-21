@@ -1,0 +1,97 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "Maritim Hotel Ingolstadt",
+  "issuer_address": "SchloBlande 24, 85049 Ingolstadt",
+  "issuer_city": "Ingolstadt",
+  "issuer_phone": "0049 84188178220",
+  "issuer_fax": "004984188178555",
+  "issuer_email": "info.ING@maritim.de",
+  "issuer_website": "www.r maritim. de",
+  "issue_date": "21.05.2025",
+  "invoice_number": "ING 77564",
+  "buyer_name": "conovum Rosenheim",
+  "buyer_address": "Sonnenstr. 3, 83022 Rosenheim",
+  "guest_name": "Herr Felix Consbruch",
+  "room_number": "527",
+  "hotel_details": {
+    "check_in": "19.05.2025",
+    "check_out": "21.05.2025"
+  },
+  "items": [
+    {
+      "date": "19.05.2025",
+      "description": "Arrangement",
+      "debit": "141.00 €",
+      "credit": "0.00 €"
+    },
+    {
+      "date": "19.05.2025",
+      "description": "Mastercard online",
+      "debit": "0.00 €",
+      "credit": "282.00 €"
+    },
+    {
+      "date": "20.05.2025",
+      "description": "Arrangement",
+      "debit": "141.00 €",
+      "credit": "0.00 €"
+    },
+    {
+      "description": "Gesamt",
+      "debit": "282.00 €",
+      "credit": "282.00 €"
+    }
+  ],
+  "tip_amount": "28.00 €",
+  "payments": [
+    {
+      "method": "Mastercard online",
+      "card_type": "Kreditkarte MCO",
+      "card_expiry": "02/26",
+      "terminal_id": "154052",
+      "approval_code": "69237900",
+      "amount": "310.00 €",
+      "payment_date": "19.05.2025",
+      "payment_time": "16:09:43"
+    }
+  ],
+  "taxes_and_fees": [
+    {
+      "label": "MwSt.",
+      "rate": "25 %",
+      "net": "17.65 €",
+      "gross": "32.00 €",
+      "vat": "3.35 €"
+    },
+    {
+      "label": "MwSt.",
+      "rate": "7%",
+      "net": "243.93 €",
+      "gross": "261.00 €",
+      "vat": "17.07 €"
+    }
+  ],
+  "totals": {
+    "total_amount": "282.00 €",
+    "gross": "282.00 €"
+  },
+  "transaction_dates": {
+    "transaction_date": "19.05.2025",
+    "transaction_end_date": "21.05.2025",
+    "transaction_end_time": "10:29:54"
+  },
+  "regulatory": {
+    "kassensichv": "TSE",
+    "tse_id": "324173e97d23783da5a1 9f1a4c78"
+  },
+  "issuer_legal_name": "Maritim Hotelgesellschaft mbH",
+  "tax_number": "5313/5729/0016",
+  "creditor_id": "DE70ING00000497095",
+  "bank_name": "Postbank Hannover",
+  "account_reference": "1001 0010 0834 9241 31",
+  "directors": [
+    "Dr. Monika Gommolla",
+    "Roland Elter",
+    "Erik Kessel"
+  ]
+}

@@ -1,44 +1,41 @@
 {
   "receipt_type": "TRAIN",
-  "issue_date": "22.11.2022",
+  "issue_date": "16.11.2022",
   "transaction_dates": [
-    "22.11.2022",
     "16.11.2022"
   ],
   "departure_date": "22.11.2022",
-  "arrival_date": "22.11.2022",
+  "arrival_date": "02.01.2023",
   "train_details": {
-    "ticket_number": "53195AXXXXXX7015",
-    "issuer_name": "DB Fernverkehr AG",
-    "issuer_city": "Frankfurt amMain",
-    "vendor_payee": "Maximilian KlaBen",
-    "distance_km": null,
-    "currency": "EUR",
-    "total_amount": 17.9,
-    "taxes": {
-      "vat": 1.17,
-      "mwst_19": null,
-      "mwst_7": null
-    },
-    "items": [
+    "train_type": "HK34",
+    "ticket_number": "CIV1 1080",
+    "issuer_name": "DB",
+    "issuer_address": "Europa-Allee 70, 60486 Frankfurt am Main",
+    "issuer_city": "Frankfurt am Main",
+    "issuer_tax_id": "29/001/60002",
+    "destination_city": "FensunamMa",
+    "trip_segments": [
       {
-        "description": "RE V2 25 2211.202",
-        "quantity": 1,
-        "unit_price": 17.9,
-        "amount": 17.9
+        "segment_number": 1,
+        "departure_station": "Frankfurt am Main",
+        "departure_date": "22.11.2022",
+        "arrival_station": "FensunamMa",
+        "arrival_date": "02.01.2023"
       }
-    ],
-    "additional_info": {
-      "booking_date": "16.11.2022",
-      "booking_time": "16:22",
-      "payment_method": "Kreditkartenzahlung",
-      "payment_date": "16.11.2022"
-    }
+    ]
   },
-  "totals": {
-    "net": 17.9,
-    "vat": 1.17,
-    "gross": 19.07,
-    "total_amount": 17.9
+  "passenger_name": "Maximilian KlaBen",
+  "payment_method": "Kreditkarte",
+  "card_last_digits": "7775",
+  "total_amount": 17.9,
+  "currency": "EUR",
+  "taxes": {
+    "vat": 1.17
+  },
+  "additional_info": {
+    "bahncard_type": "PBC25",
+    "validity_period": "22.11.2022 to 02.01.2023",
+    "booking_date": "16.11.2022",
+    "booking_time": "16:22"
   }
 }

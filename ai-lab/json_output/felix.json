@@ -1,37 +1,40 @@
 {
   "receipt_type": "HOTEL",
   "issue_date": "08.04.2025",
-  "departure_date": "09.04.2025",
-  "arrival_date": "08.04.2025",
+  "total_amount": 118.04,
+  "currency": "EUR",
   "hotel_details": {
-    "name": "ANI IHGI HOTEL",
+    "name": "Garner Hotel Berlin Charlottenburg",
+    "address": "Franklinstrabe 22, 10587, Berlin, Germany",
+    "phone": "+49 30 1202400",
     "guest_name": "CONSBRUCH FELIX",
-    "address": "Sonnenstr. 5A, Rosenheim, Bayern, 83022, Germany",
-    "room_type": "2 Twin Standard",
-    "room_number": "Not specified",
     "check_in": "08.04.2025",
     "check_out": "09.04.2025"
   },
   "issuer": {
-    "name": "Garner",
-    "address": "Nymphenburgerstr. 13, Munchen, Bayern, 80335, Germany",
-    "tax_id": "DE4674702782"
+    "name": "Novum Hotels Berlin West GmbH",
+    "address": "Nymphenburgerstr. 13, Munchen Bayern 80335, DE",
+    "tax_id": "DE288656698",
+    "vat_id": "DE288656698",
+    "country": "Germany"
   },
-  "total_amount": 118.04,
-  "currency": "EUR",
-  "taxes": {
-    "total_without_vat": 118.04,
-    "vat": 0.0
-  },
-  "payment_details": {
-    "date": "08.04.2025",
-    "method": "Mastercard",
-    "transaction_id": "MASTER-9115"
-  },
-  "additional_info": {
-    "booking_reference": "IKMEO",
-    "iata_number": "Not specified",
-    "purchase_order": "Not specified"
-  },
-  "vat_id": "DE4674702782"
+  "charges": [
+    {
+      "description": "Master-9115",
+      "amount": 118.04,
+      "currency": "EUR"
+    }
+  ],
+  "taxes": [
+    {
+      "description": "Mehrwertsteuer",
+      "amount": 0.0,
+      "currency": "EUR"
+    }
+  ],
+  "saldo": 118.04,
+  "transaction_dates": [
+    "08.04.2025"
+  ],
+  "vat_id": "DE288656698"
 }

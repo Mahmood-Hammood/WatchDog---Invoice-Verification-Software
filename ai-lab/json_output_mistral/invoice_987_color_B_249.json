@@ -1,0 +1,71 @@
+{
+  "receipt_type": "OTHER",
+  "invoice_number": "66072896",
+  "issue_date": "04.06.2018",
+  "issuer_name": "Johnston Inc",
+  "issuer_address": "46480 Catherine Loaf Suite 636, Kennethbury, MI 22841",
+  "issuer_city": "Kennethbury",
+  "issuer_vat_id": "921-82-4626",
+  "issuer_iban": "GB72ZFZQ28378257011818",
+  "buyer_name": "Kelly Ltd",
+  "buyer_address": "46071 Nelson Valley, East Kathrynville, WV 84667",
+  "buyer_vat_id": "959-94-9562",
+  "items": [
+    {
+      "description": "handmade carpet rug vtg moroccan boucherouite wollen 9.4-3.5/288cm'107cm",
+      "quantity": 1,
+      "net_price": 318.99,
+      "vat_rate": 10,
+      "gross_price": 354.16
+    },
+    {
+      "description": "120cm*160cm Large Faux Rabbit Fur Carpet Soft Living Room Bedroom Warm Carpet",
+      "quantity": 4,
+      "net_price": 233.16,
+      "vat_rate": 10,
+      "gross_price": 257.72
+    },
+    {
+      "description": "Soft Sheepskin Mat Faux Fur Fake Rug Shaggy Non Slip Floor Carpet Black",
+      "quantity": 3,
+      "net_price": 289.99,
+      "vat_rate": 10,
+      "gross_price": 324.72
+    },
+    {
+      "description": "Rectangle Faux Fur Sheepskin Rug Fluffy Area Rug Floor Carpets Dark Pink",
+      "quantity": 2,
+      "net_price": 299.99,
+      "vat_rate": 10,
+      "gross_price": 331.96
+    },
+    {
+      "description": "3D Starry sky Carpet Child Play Area Rug Kids Room Carpets Mat for Living Room",
+      "quantity": 1,
+      "net_price": 12.86,
+      "vat_rate": 10,
+      "gross_price": 14.25
+    },
+    {
+      "description": "Cartoon Rabbit Printed Round Carpet Area Rug Children Play Tent Floor Mat Rug",
+      "quantity": 2,
+      "net_price": 17.82,
+      "vat_rate": 10,
+      "gross_price": 19.72
+    },
+    {
+      "description": "Yilong 1'x1.5' 400Lines Area Rug High Density Hand knotted Silk Carpet 221H",
+      "quantity": 3,
+      "net_price": 177.08,
+      "vat_rate": 10,
+      "gross_price": 197.22
+    }
+  ],
+  "totals": {
+    "net": 2577.22,
+    "vat": 257.72,
+    "gross": 2834.94
+  },
+  "currency_1": "$",
+  "currency_2": "$"
+}

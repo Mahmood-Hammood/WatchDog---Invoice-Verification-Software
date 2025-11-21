@@ -1,0 +1,132 @@
+{
+  "receipt_type": "FLIGHT",
+  "passenger_name": "KLASSEN, MAXIMILIANT Mr",
+  "booking_reference": "KHX6M6",
+  "ticket_number": "2202489795297",
+  "departure_date": "07.03.2023",
+  "arrival_date": "09.03.2023",
+  "flight_details": {
+    "trips": [
+      {
+        "from": "Munich/MUC",
+        "to": "Barcelona/BCN",
+        "flight_number": "LH1810",
+        "departure_date": "07.03.2023",
+        "departure_time": "09:00",
+        "status": "Confirmed",
+        "class": "W",
+        "baggage_allowance": "OPC",
+        "fare_basis": "WEULGTX2/DXEU"
+      },
+      {
+        "from": "Barcelona/BCN",
+        "to": "Munich/MUC",
+        "flight_number": "LH1809",
+        "departure_date": "09.03.2023",
+        "departure_time": "09:10",
+        "status": "Confirmed",
+        "class": "S",
+        "baggage_allowance": "OPC",
+        "fare_basis": "SEULGTX2/DXEU"
+      }
+    ]
+  },
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Strale 151-153, D-50672 Koln",
+  "issuer_city": "Koln",
+  "issue_date": "10.02.2023",
+  "place_of_issue": "Frankfurt, Germany",
+  "issuing_office": "23499221",
+  "payment_details": {
+    "net_amount": "212.78 EUR",
+    "vat": "0.00 EUR",
+    "gross_amount": "212.78 EUR",
+    "fare": "107.00 EUR",
+    "national_international_charge": "43.00 EUR",
+    "taxes_fees": [
+      {
+        "label": "QV",
+        "amount": "3.27 EUR"
+      },
+      {
+        "label": "DE",
+        "amount": "9.10 EUR"
+      },
+      {
+        "label": "OY",
+        "amount": "12.73 EUR"
+      },
+      {
+        "label": "RA",
+        "amount": "23.53 EUR"
+      },
+      {
+        "label": "JD",
+        "amount": "13.52 EUR"
+      },
+      {
+        "label": "OG",
+        "amount": "0.63 EUR"
+      }
+    ],
+    "total_amount": "212.78 EUR",
+    "grand_total": "212.78 EUR",
+    "form_of_payment": "MSIB"
+  },
+  "carriers_found": [
+    "Lufthansa"
+  ],
+  "validating_carrier": "Lufthansa",
+  "marketing_carrier": "Lufthansa",
+  "operating_carrier": "Lufthansa",
+  "tax_details": [
+    {
+      "label": "QV",
+      "rate": null,
+      "net": null,
+      "vat": 3.27,
+      "currency": "EUR"
+    },
+    {
+      "label": "DE",
+      "rate": null,
+      "net": null,
+      "vat": 9.1,
+      "currency": "EUR"
+    },
+    {
+      "label": "OY",
+      "rate": null,
+      "net": null,
+      "vat": 12.73,
+      "currency": "EUR"
+    },
+    {
+      "label": "RA",
+      "rate": null,
+      "net": null,
+      "vat": 23.53,
+      "currency": "EUR"
+    },
+    {
+      "label": "JD",
+      "rate": null,
+      "net": null,
+      "vat": 13.52,
+      "currency": "EUR"
+    },
+    {
+      "label": "OG",
+      "rate": null,
+      "net": null,
+      "vat": 0.63,
+      "currency": "EUR"
+    }
+  ],
+  "totals": {
+    "net": "212.78 EUR",
+    "vat": "0.00 EUR",
+    "gross": "212.78 EUR",
+    "total_amount": "212.78 EUR"
+  }
+}

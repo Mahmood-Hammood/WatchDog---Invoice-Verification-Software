@@ -1,46 +1,55 @@
-streamlit
+# Core tools
+streamlit==1.36.0
 openai
-requests
-pillow
-pdfplumber
-python-dotenv
-notebook
+requests==2.32.3
+pillow==10.4.0
+pdfplumber==0.11.0
+python-dotenv==1.0.1
+notebook==7.2.1
 
+# Image / OCR
 opencv-python==4.8.1.78
-matplotlib
-numpy
-pandas
+pandas==2.2.2
+matplotlib==3.9.1
 sqlalchemy
-python-doctr
+python-doctr==0.7.0
 pydantic
-torch==2.1.0
+rapidfuzz>=3.0.0,<4.0.0
+pdf2image==1.17.0
+tf2onnx==1.16.1
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.1.0+cpu
+tensorflow-cpu==2.15.0
+typing-extensions>=4.0,<5.0
+numpy
 
 
 
+# LangChain (pinned set to avoid backtracking)
+langchain==0.1.20
 
-# LangChain core + providers
-langchain
-langchain-core
-langchain-openai
-langchain_openai
-langchain-community
-langchain_text_splitters
-#langchain-experimental
-langchain_experimental
+langchain-core==0.1.52
+langchain-community==0.0.38
+langchain-openai==0.0.8
+langchain-text-splitters==0.0.2
+langchain-experimental==0.0.57
 
-
-# File parsing / unstructured inputs
+# File parsing / unstructured inputs (optional)
 # unstructured
 # unstructured[all-docs]
 
-# To use official EU VAT validation
-zeep
+# EU VAT validation
+zeep==4.2.1
 
 # PDF & document handling
-pikepdf                # Needed by unstructured for some PDFs
+pikepdf==9.1.0
 
 # DB connection
-psycopg2-binary        # For PostgreSQL
-pgvector
-# NLP tools (like NER, POS tagging)
-johnsnowlabs           # Requires license key for Spark NLP
+psycopg2-binary==2.9.9
+pgvector==0.2.4
+
+# NLP tools (Spark NLP - needs license)
+johnsnowlabs==5.3.0
+
+
+ipywidgets

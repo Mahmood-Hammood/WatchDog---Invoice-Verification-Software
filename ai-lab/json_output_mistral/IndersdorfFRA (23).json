@@ -1,0 +1,198 @@
+{
+  "receipt_type": "SUPERMARKET",
+  "supermarket_details": {
+    "items": [
+      {
+        "name": "HA-OBERSCHENKEL",
+        "quantity": 0.668,
+        "unit": "kg",
+        "price_per_unit": 1.99,
+        "total_price": 1.33
+      },
+      {
+        "name": "MINISALAMI BREZN",
+        "quantity": 0.068,
+        "unit": "kg",
+        "price_per_unit": 7.9,
+        "total_price": 0.54
+      },
+      {
+        "name": "LAUGENBROETCHEN",
+        "quantity": 2,
+        "unit": "Stk",
+        "price_per_unit": 1.25,
+        "total_price": 2.5
+      },
+      {
+        "name": "APFEL BRAEBURN",
+        "quantity": 2,
+        "unit": "Stk",
+        "price_per_unit": 1.39,
+        "total_price": 2.78
+      },
+      {
+        "name": "INGWER BIO",
+        "quantity": 2,
+        "unit": "Stk",
+        "price_per_unit": 2.49,
+        "total_price": 4.98
+      },
+      {
+        "name": "AVOCADO FEINE W.",
+        "quantity": 2,
+        "unit": "Stk",
+        "price_per_unit": 2.5,
+        "total_price": 5
+      },
+      {
+        "name": "SALAT BLUETENMIX",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 1.79,
+        "total_price": 1.79
+      },
+      {
+        "name": "ROMARISPENTOM.",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 1.99,
+        "total_price": 1.99
+      },
+      {
+        "name": "CHAMP. BRAUN BIO",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 4.29,
+        "total_price": 4.29
+      },
+      {
+        "name": "BIO FR.MILCH 3,8",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 2.49,
+        "total_price": 2.49
+      },
+      {
+        "name": "HEUMILCH JOGH.",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 1.39,
+        "total_price": 1.39
+      },
+      {
+        "name": "WH.TIGER GARNELE",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 9.78,
+        "total_price": 9.78
+      },
+      {
+        "name": "KINDER RIEGEL",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 1.39,
+        "total_price": 1.39
+      },
+      {
+        "name": "CELEBRATIONS",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 9.98,
+        "total_price": 9.98
+      },
+      {
+        "name": "KIND. SCHOKOBONS",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 6.99,
+        "total_price": 6.99
+      },
+      {
+        "name": "ABFLUSSSIEB-/VER",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 8.49,
+        "total_price": 8.49
+      },
+      {
+        "name": "BANANE",
+        "quantity": 1,
+        "unit": "Stk",
+        "price_per_unit": 0.98,
+        "total_price": 0.98
+      }
+    ]
+  },
+  "issuer_name": "REWE",
+  "issuer_address": "Gewerbestr. 6, 85229 Markt Indersdorf",
+  "issuer_city": "Markt Indersdorf",
+  "vat_id": "DE247871919",
+  "issue_date": "20.01.2025",
+  "transaction_dates": [
+    "20.01.2025 17:49",
+    "20.01.2025 17:50:02"
+  ],
+  "payment_method": "Visa Debit",
+  "payment_details": {
+    "card_number": "4556789973",
+    "terminal_id": "56022893",
+    "pos_info": "00 075 00",
+    "as_time": "20.01.2025 17:50",
+    "as_proc_code": "00 075 00",
+    "capt_ref": "0000",
+    "transaction_id": "3393 0000",
+    "trace_number": "621553",
+    "receipt_number": "3695",
+    "bon_number": "5150",
+    "cashier_id": "303030",
+    "cash_register_number": "2",
+    "market_number": "5858",
+    "cash_register_serial_number": "REWE:d8:5e:d3:6a:9b:d8:00"
+  },
+  "totals": {
+    "net": 66.32,
+    "vat": 11.63,
+    "gross": 77.95,
+    "total_amount": 77.95
+  },
+  "duplicates": {
+    "total_amount": [
+      77.95,
+      77.95
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "A",
+      "rate": 19.0,
+      "net": 66.32,
+      "gross": 77.95,
+      "vat": 11.63
+    },
+    {
+      "label": "B",
+      "rate": 7.0,
+      "net": 5.87,
+      "gross": 6.99,
+      "vat": 1.12
+    }
+  ],
+  "bonus_details": {
+    "collected": 1.84,
+    "current_balance": 9.29,
+    "coupons": [
+      {
+        "description": "10% on REWE Beste W",
+        "amount": 0.98
+      },
+      {
+        "description": "5% on Tiefkuehlkost",
+        "amount": 0.42
+      },
+      {
+        "description": "5% on Gemuese",
+        "amount": 0.44
+      }
+    ]
+  }
+}

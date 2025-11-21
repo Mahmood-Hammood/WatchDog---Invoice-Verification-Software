@@ -1,12 +1,13 @@
 import os
 from langchain_openai import AzureChatOpenAI  # or ChatOpenAI
-#from langchain import OpenAI, SQLDatabase
+from langchain import OpenAI, SQLDatabase
 from langchain_community.utilities import SQLDatabase
 from langchain_experimental.sql import SQLDatabaseChain
 from dotenv import load_dotenv
 import openai
 
-load_dotenv(dotenv_path="../.env")
+load_dotenv("/workspaces/watchdog/.env")
+#load_dotenv(dotenv_path="../.env")
 
 username = os.getenv("CC_DB_USER")
 password = os.getenv("CC_DB_PW")

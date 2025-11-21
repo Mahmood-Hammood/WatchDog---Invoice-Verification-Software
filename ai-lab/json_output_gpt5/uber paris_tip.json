@@ -1,0 +1,76 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issuer_name": "Uber",
+  "issue_date": "22.01.2025",
+  "vendor_payee": "QUATTRO CARS",
+  "customer_name": "Maximilian",
+  "currency_1": "EUR",
+  "country": "Frankreich",
+  "transport_details": {
+    "service_name": "UberX",
+    "distance_km": "9.34",
+    "duration": "40 min",
+    "driver_name": "Yannickg",
+    "start_time": "21:05",
+    "end_time": "21:45",
+    "start_address": "Place du 11 Novembre 1918 & Place Madeleine Braun, 75010 Paris",
+    "end_address": "Les Saisons, 1-8 Bd de Neuilly, 92400, Frankreich"
+  },
+  "payments": [
+    {
+      "payment_method": "VISA Trade Republic",
+      "card_last4": "6593",
+      "payment_date": "22.01.2025",
+      "payment_time": "21:45"
+    },
+    {
+      "payment_method": "VISA Trade Republic",
+      "card_last4": "6593",
+      "payment_date": "22.01.2025",
+      "payment_time": "21:58"
+    }
+  ],
+  "amounts": {
+    "total_amount": "23.95 €",
+    "fahrpreis": "21.95 €",
+    "zwischensumme": "21.95",
+    "trinkgeld": "6.00",
+    "additional_amounts": [
+      "21.95 €",
+      "2.00 €"
+    ]
+  },
+  "tip_amount": "6.00",
+  "transaction_dates": [
+    {
+      "label": "ride_start",
+      "transaction_begin_date": "22.01.2025",
+      "time": "21:05"
+    },
+    {
+      "label": "ride_end",
+      "transaction_end_date": "22.01.2025",
+      "time": "21:45"
+    },
+    {
+      "label": "payment_authorization",
+      "transaction_date": "22.01.2025",
+      "time": "21:45"
+    },
+    {
+      "label": "payment_capture",
+      "transaction_date": "22.01.2025",
+      "time": "21:58"
+    }
+  ],
+  "duplicates": {
+    "tip_amount": [
+      "6.00",
+      "2.00 €"
+    ],
+    "fahrpreis": [
+      "21.95 €",
+      "21.95"
+    ]
+  }
+}

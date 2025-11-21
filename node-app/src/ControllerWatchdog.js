@@ -33,7 +33,7 @@ module.exports = class ControllerWatchdog {
         console.log("CustName Einträge:",aCustNames);
 
         //debugger;
-        res.send('Hello '+aCustNames[0].Name+' from Watchdog AI App!');
+        res.send('Hello '+aCustNames[2].Name+' from Watchdog AI App!');
 
     }
 }

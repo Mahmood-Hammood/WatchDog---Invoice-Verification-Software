@@ -1,0 +1,69 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "21.05.2025",
+  "issuer_name": "Maritim Hotelgesellschaft mbH",
+  "issuer_city": "Ingolstadt",
+  "issuer_address": "Maritim Hotel Ingolstadt SchloBlande 24, 85049 Ingolstadt",
+  "issuer_phone": "0049 84188178220",
+  "issuer_email": "info.ING@maritim.de",
+  "issuer_website": "www.r maritim. de",
+  "issuer_vat_id": "DE70ING00000497095",
+  "issuer_tax_id": "5313/5729/0016",
+  "issuer_bank_account": "1001 0010 0834 9241 31",
+  "issuer_bank_bic": "PBNKDEFFXXX",
+  "invoice_number": "ING 77564",
+  "guest_name": "Herr Felix Consbruch",
+  "check_in": "19.05.2025",
+  "check_out": "21.05.2025",
+  "room_number": "527",
+  "transaction_dates": [
+    "21.02.2025",
+    "21.05.2025"
+  ],
+  "transaction_begin_date": "21.02.2025",
+  "transaction_end_date": "21.05.2025",
+  "transaction_time_begin": "10:29:54",
+  "transaction_time_end": "10:29:54",
+  "payment_method": "Mastercard",
+  "payment_card_expiry": "02/26",
+  "payment_card_approval_code": "9f1a4c78",
+  "payment_card_terminal_id": "KassenSichV",
+  "payment_card_tse": "TSE",
+  "payment_card_transaction_id": "900074093",
+  "currency_1": "€",
+  "items": [
+    {
+      "description": "Arrangement",
+      "date": "19.05.2025",
+      "debit": "141,00",
+      "credit": "0,00",
+      "vat": "3,35",
+      "netto": "137,65",
+      "brutto": "141,00"
+    },
+    {
+      "description": "Arrangement",
+      "date": "20.05.2025",
+      "debit": "141,00",
+      "credit": "0,00",
+      "vat": "17,07",
+      "netto": "126,28",
+      "brutto": "143,35"
+    }
+  ],
+  "totals": {
+    "net": "263,93",
+    "vat": "20,42",
+    "gross": "282,00",
+    "total_amount": "282,00"
+  },
+  "duplicates": {
+    "total_amount": [
+      "282,00",
+      "282,00"
+    ]
+  },
+  "employer_name": "conovum Rosenheim",
+  "employer_address": "Sonnenstr. 3, 83022 Rosenheim",
+  "employee_name": "Herr Felix Consbruch"
+}

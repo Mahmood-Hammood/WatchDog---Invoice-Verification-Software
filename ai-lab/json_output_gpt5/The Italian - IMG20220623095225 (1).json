@@ -1,0 +1,169 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "The Italian",
+  "issuer_phone": "+49",
+  "issuer_postal_code": "60549",
+  "invoice_number": "69496",
+  "receipt_number": "19",
+  "issue_date": "21.06.2022",
+  "issue_time": "21:02:03",
+  "currency": "EUR",
+  "server_name": "Levin",
+  "table_number": "72",
+  "customer_name": "Amelia Mary",
+  "payment_method": "card",
+  "payment_date": "21.06.2022",
+  "transaction_number": "249150",
+  "total_amount": 150.0,
+  "tip_amount": 15.3,
+  "vat_rates": [
+    {
+      "label": "A 19% Mwst"
+    },
+    {
+      "label": "B 7X Mwst"
+    },
+    {
+      "label": "COX Mwst"
+    }
+  ],
+  "vat_breakdown": [
+    {
+      "category": "A 19% Mwst",
+      "net": 35.13,
+      "vat": 6.67,
+      "gross": 41.8,
+      "currency": "EUR"
+    },
+    {
+      "category": "B 7X Mwst",
+      "net": 86.82,
+      "vat": 6.08,
+      "gross": 92.9,
+      "currency": "EUR"
+    },
+    {
+      "category": "COX Mwst",
+      "net": 15.3,
+      "vat": 0.0,
+      "gross": 15.3,
+      "currency": "EUR"
+    }
+  ],
+  "food_details": {
+    "items": [
+      {
+        "description": "Rhon Sprudel",
+        "quantity": 1,
+        "size": "0,75"
+      },
+      {
+        "description": "Cranberry",
+        "quantity": 1
+      },
+      {
+        "description": "Cranberry",
+        "quantity": 1,
+        "size": "0,5"
+      },
+      {
+        "description": "Radeberger",
+        "quantity": 2,
+        "size": "0,4"
+      },
+      {
+        "description": "Radler",
+        "quantity": 1,
+        "size": "0,4"
+      },
+      {
+        "description": "Kunstler Riesling",
+        "quantity": 1
+      },
+      {
+        "description": "0,21",
+        "quantity": 1
+      },
+      {
+        "description": "Blanc de Noir",
+        "quantity": 1
+      },
+      {
+        "description": "0,21",
+        "quantity": 1
+      },
+      {
+        "description": "Bruschetta Pomodoro B",
+        "quantity": 2
+      },
+      {
+        "description": "Insalta Avocado",
+        "quantity": 1
+      },
+      {
+        "description": "Italian Burger",
+        "quantity": 3
+      },
+      {
+        "description": "XR Risotto Funghi",
+        "quantity": 1
+      },
+      {
+        "description": "Pala Caprese",
+        "quantity": 1
+      },
+      {
+        "description": "TIP",
+        "quantity": 1
+      }
+    ]
+  },
+  "amounts_detected": [
+    6.1,
+    5.4,
+    8.6,
+    4.3,
+    10.2,
+    7.2,
+    12.2,
+    11.9,
+    41.7,
+    13.2,
+    13.9,
+    15.3,
+    150.0,
+    15.3,
+    41.8,
+    92.9,
+    15.3,
+    35.13,
+    86.82,
+    15.3,
+    6.67,
+    6.08,
+    0.0
+  ],
+  "transaction_dates": {
+    "raw": [
+      "2022-06-21121:02:19402",
+      "202-06-2121:02:1910200",
+      "202-06-2118:21:12/02:00"
+    ]
+  },
+  "security": {
+    "hash_algorithm": "ecdsa-plain-SHA384",
+    "sign_zahler": "531176",
+    "signature": "AERPPOLINV/ANNIBLZAGPUDID92100002101",
+    "additional_signature_data": "E010C51R0P0501FAR17DERSMUALGRG"
+  },
+  "labels": {
+    "steuersatz_block": "Steuersatz A 19% Mwst / B 7X Mwst / COX Mwst",
+    "rechnungsbetrag_label": "Rechnungsbetrag",
+    "kartenzahlung_label": "Kartenzahlung",
+    "trinkgeld_label": "Trinkgeld"
+  },
+  "notes": [
+    "Es bediente Sie Levin",
+    "Wir danken fur Ihren Besuch!"
+  ]
+}

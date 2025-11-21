@@ -1,0 +1,37 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "21.06.2023",
+  "total_amount": 79.0,
+  "currency": "EUR",
+  "hotel_details": {
+    "name": "HAMPTON BY HILTON FRANKFURT CITY CENTRE EAST",
+    "address": "Grusonstrasse 4, 60314 Frankfurt am Main, Germany",
+    "check_in": "21.06.2023",
+    "check_out": "22.06.2023"
+  },
+  "guest_name": "MAXIMILIAN KLAEN",
+  "room_number": "217 INUR",
+  "arrival_date": "21.06.2023",
+  "departure_date": "22.06.2023",
+  "payment_method": "Cash",
+  "tax_id": "DE299767575",
+  "issuer_name": "CONOVUM AG",
+  "issuer_address": "NYMPHENBURGER STRASSE 13, 80335 MONCHEN, GERMANY",
+  "issuer_vat_id": "DE299767575",
+  "transaction_dates": [
+    "21.06.2023",
+    "22.06.2023"
+  ],
+  "amounts": {
+    "net": 74.2,
+    "vat": 4.8,
+    "gross": 79.0,
+    "total_amount": 79.0
+  },
+  "totals": {
+    "net": 74.2,
+    "vat": 4.8,
+    "gross": 79.0,
+    "total_amount": 79.0
+  }
+}

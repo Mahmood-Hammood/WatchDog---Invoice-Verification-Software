@@ -1,0 +1,92 @@
+{
+  "receipt_type": "FOOD",
+  "issuer_name": "Gaststatte Mutter Ernst",
+  "issuer_address": "Rahmhofstr. 2-4, D-60313 Frankfurt",
+  "issuer_city": "Frankfurt",
+  "issuer_phone": "069 15341610",
+  "issuer_tax_id": "01487632829",
+  "invoice_number": "73882",
+  "issue_date": "06.05.2025",
+  "service": "Moni",
+  "items": [
+    {
+      "description": "Handkase",
+      "quantity": 1,
+      "price": "2"
+    },
+    {
+      "description": "Wildschw.brt. Krt/P",
+      "quantity": 1,
+      "price_per_unit": "16,50",
+      "total_price": "16,50"
+    },
+    {
+      "description": "Schnitzel GS KS",
+      "quantity": 2,
+      "price_per_unit": "20,50",
+      "total_price": "41,00"
+    },
+    {
+      "description": "Wasser still 0,75 l",
+      "quantity": 1,
+      "price_per_unit": "6,00",
+      "total_price": "6,00"
+    },
+    {
+      "description": "Pils",
+      "quantity": 1,
+      "size": "0,2"
+    },
+    {
+      "description": "Pils",
+      "quantity": 3,
+      "size": "0,4"
+    },
+    {
+      "description": "A-Wein sauer",
+      "quantity": 3,
+      "size": "0,25 l",
+      "price_per_unit": "3,00",
+      "total_price": "9,00"
+    },
+    {
+      "description": "Mispelchen",
+      "quantity": 5,
+      "size": "2cl",
+      "price_per_unit": "4,00",
+      "total_price": "20,00"
+    }
+  ],
+  "totals": {
+    "net": "98,99 EUR",
+    "vat": "18,81 EUR",
+    "gross": "117,80 EUR",
+    "total_amount": "117,80 EUR"
+  },
+  "payment_details": {
+    "payment_method": "Mastercard",
+    "payment_date": "06.05.2025",
+    "transaction_id": "69324203",
+    "authorization_number": "771982",
+    "card_number": "####*#######91",
+    "total_payment": "130,00 EUR"
+  },
+  "transaction_dates": [
+    {
+      "transaction_begin_date": "06.05.2025 19:16:40"
+    },
+    {
+      "transaction_end_date": "06.05.2025 21:40"
+    }
+  ],
+  "duplicates": {
+    "issuer_tax_id": [
+      "01487632829",
+      "01487632829"
+    ],
+    "total_amount": [
+      "117,80 EUR",
+      "117,80 EUR"
+    ]
+  }
+}

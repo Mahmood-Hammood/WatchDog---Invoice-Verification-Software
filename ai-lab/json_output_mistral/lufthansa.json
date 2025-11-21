@@ -1,0 +1,71 @@
+{
+  "receipt_type": "FLIGHT",
+  "flight_details": {
+    "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+    "ticket_number": "LH2443* 06NOV24",
+    "booking_reference": "2202212144479",
+    "departure_date": "04.11.2024",
+    "arrival_date": "06.11.2024",
+    "flights": [
+      {
+        "flight_number": "LH2440",
+        "departure_time": "11:00",
+        "departure_city": "Munich",
+        "departure_airport": "MUC",
+        "arrival_city": "Copenhagen",
+        "arrival_airport": "CPH",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX1/DXEU",
+        "valid_from": "04.11.2024",
+        "valid_until": "04.11.2024",
+        "operating_carrier": "LH",
+        "baggage_allowance": "Baggage Allowance"
+      },
+      {
+        "flight_number": "LH2443",
+        "departure_time": "18:15",
+        "departure_city": "Copenhagen",
+        "departure_airport": "CPH",
+        "arrival_city": "Munich",
+        "arrival_airport": "MUC",
+        "status": "Confirmed",
+        "class": "W",
+        "fare_basis": "WEULGTX1/DXEU",
+        "valid_from": "06.11.2024",
+        "valid_until": "06.11.2024",
+        "operating_carrier": "LH",
+        "baggage_allowance": "Baggage Allowance"
+      }
+    ]
+  },
+  "issuer_name": "Lufthansa",
+  "issuer_city": "Frankfurt",
+  "issue_date": "05.09.2024",
+  "transaction_dates": [
+    "05.09.2024"
+  ],
+  "totals": {
+    "net": 346.06,
+    "vat": 0,
+    "gross": 346.06,
+    "total_amount": 346.06
+  },
+  "duplicates": {
+    "net": [
+      346.06,
+      346.06
+    ],
+    "gross": [
+      346.06,
+      346.06
+    ]
+  },
+  "currency_1": "EUR",
+  "carriers_found": [
+    "LH"
+  ],
+  "payment_method": "CCVI",
+  "payment_date": "05.09.2024",
+  "destination_city": "Copenhagen"
+}

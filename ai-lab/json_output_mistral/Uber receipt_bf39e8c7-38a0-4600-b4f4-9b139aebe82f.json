@@ -1,0 +1,47 @@
+{
+  "receipt_type": "TRANSPORT",
+  "issuer_name": "Uber",
+  "issue_date": "14.01.2025",
+  "payment_details": [
+    {
+      "payment_method": "VISA Trade Republic",
+      "card_last_digits": "6593",
+      "payment_date": "14.01.2025 19:41",
+      "amount": "15.12 USD",
+      "converted_amount": "14.74 EUR",
+      "exchange_rate": "1 USD = 0.9751 EUR"
+    },
+    {
+      "payment_method": "VISA Trade Republic",
+      "card_last_digits": "6593",
+      "payment_date": "14.01.2025 19:45",
+      "amount": "1.50 USD",
+      "converted_amount": "1.46 EUR",
+      "exchange_rate": "1 USD = 0.9751 EUR"
+    }
+  ],
+  "transport_details": {
+    "pickup_address": "116 S 6th St, Minneapolis, MN 55402, US",
+    "dropoff_address": "1500 Park Place Blvd, Minneapolis, MN 55416, US",
+    "distance_km": "4.84 Meilen",
+    "duration": "10min",
+    "start_time": "19:31",
+    "end_time": "19:41"
+  },
+  "totals": {
+    "total_amount": "16.40 USD",
+    "fare": "13.13 USD",
+    "booking_fee": "1.77 USD",
+    "tip_amount": "1.50 USD",
+    "converted_total_amount": "15.99 EUR",
+    "converted_fare": "14.74 EUR",
+    "converted_tip_amount": "1.46 EUR"
+  },
+  "transaction_dates": [
+    "14.01.2025 19:41",
+    "14.01.2025 19:45"
+  ],
+  "passenger_name": "Maximilian",
+  "car_type": "UberX",
+  "driver_name": "Heyder"
+}

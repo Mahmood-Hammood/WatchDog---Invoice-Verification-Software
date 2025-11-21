@@ -1,0 +1,61 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "the niu FORM",
+  "issuer_address": "Leitzstraße 52, 70469 Stuttgart",
+  "issuer_city": "Stuttgart",
+  "issuer_email": "form@the.niu.de",
+  "issuer_phone": "+49 107114280",
+  "vat_id": null,
+  "guest_name": "CONSBRUCHI FELIX",
+  "issue_date": "05.05.2025",
+  "invoice_number": "141013074",
+  "confirmation_number": "83869077",
+  "room_number": "903",
+  "check_in": "05.05.2025",
+  "check_out": "06.05.2025",
+  "payment_details": {
+    "payment_method": "DKB Credit Contactless",
+    "card_last_four_digits": "9115",
+    "payment_date": "05.05.2025",
+    "transaction_reference": "633362",
+    "authorization_code": "250025",
+    "total_paid": "131.60 EUR"
+  },
+  "items": [
+    {
+      "description": "GUEST ROOM",
+      "amount": "111.60 EUR"
+    },
+    {
+      "description": "Parking",
+      "amount": "20.00 EUR"
+    }
+  ],
+  "totals": {
+    "net": "216.81 EUR",
+    "vat_19_percent": "3.19 EUR",
+    "vat_7_percent": "7.30 EUR",
+    "gross": "131.60 EUR",
+    "total_amount": "131.60 EUR"
+  },
+  "taxes_and_fees": [
+    {
+      "label": "MwSt19%",
+      "rate": "19%",
+      "net": "216.81 EUR",
+      "vat": "3.19 EUR"
+    },
+    {
+      "label": "MwSt7%",
+      "rate": "7%",
+      "net": "104.30 EUR",
+      "vat": "7.30 EUR"
+    }
+  ],
+  "transaction_dates": [
+    {
+      "transaction_begin_date": "05.05.2025",
+      "transaction_end_date": "05.05.2025"
+    }
+  ]
+}

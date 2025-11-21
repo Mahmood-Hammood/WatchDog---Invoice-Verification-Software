@@ -1,0 +1,188 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "issuer_name": "DOUBLETREE BY HILTON",
+    "issuer_city": "Minneapolis",
+    "guest_name": "KLASSEN, MAXIMILIAN",
+    "check_in": "14.01.2025",
+    "check_out": "19.01.2025",
+    "room_number": "DOVER #3621",
+    "confirmation_number": "83808007",
+    "items": [
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": 126.65,
+        "total_price": 126.65
+      },
+      {
+        "description": "STATE SALES TAX",
+        "quantity": 1,
+        "unit_price": 10.8,
+        "total_price": 10.8
+      },
+      {
+        "description": "OCCUPANCY TAX",
+        "quantity": 1,
+        "unit_price": 3.8,
+        "total_price": 3.8
+      },
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": 126.65,
+        "total_price": 126.65
+      },
+      {
+        "description": "STATE SALES TAX",
+        "quantity": 1,
+        "unit_price": 10.8,
+        "total_price": 10.8
+      },
+      {
+        "description": "OCCUPANCY TAX",
+        "quantity": 1,
+        "unit_price": 3.8,
+        "total_price": 3.8
+      },
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": 126.65,
+        "total_price": 126.65
+      },
+      {
+        "description": "STATE SALES TAX",
+        "quantity": 1,
+        "unit_price": 10.8,
+        "total_price": 10.8
+      },
+      {
+        "description": "OCCUPANCY TAX",
+        "quantity": 1,
+        "unit_price": 3.8,
+        "total_price": 3.8
+      },
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": 126.65,
+        "total_price": 126.65
+      },
+      {
+        "description": "STATE SALES TAX",
+        "quantity": 1,
+        "unit_price": 10.8,
+        "total_price": 10.8
+      },
+      {
+        "description": "OCCUPANCY TAX",
+        "quantity": 1,
+        "unit_price": 3.8,
+        "total_price": 3.8
+      },
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": 126.65,
+        "total_price": 126.65
+      },
+      {
+        "description": "STATE SALES TAX",
+        "quantity": 1,
+        "unit_price": 10.8,
+        "total_price": 10.8
+      },
+      {
+        "description": "OCCUPANCY TAX",
+        "quantity": 1,
+        "unit_price": 3.8,
+        "total_price": 3.8
+      },
+      {
+        "description": "GUEST ROOM",
+        "quantity": 1,
+        "unit_price": 126.65,
+        "total_price": 126.65
+      },
+      {
+        "description": "STATE SALES TAX",
+        "quantity": 1,
+        "unit_price": 10.8,
+        "total_price": 10.8
+      },
+      {
+        "description": "OCCUPANCY TAX",
+        "quantity": 1,
+        "unit_price": 3.8,
+        "total_price": 3.8
+      }
+    ]
+  },
+  "employee_details": {
+    "name": "KLASSEN, MAXIMILIAN",
+    "address": "NYMPHENBURGER STR. 13, 80335 MUNCHEN, GERMANY"
+  },
+  "employer_details": {
+    "name": "CONOVUM",
+    "address": "NYMPHENBURGER STR. 13, 80335 MUNCHEN, GERMANY"
+  },
+  "issuer_details": {
+    "name": "DOUBLETREE BY HILTON",
+    "address": "1500 PARK PLACE BLVD, MINNEAPOLIS, MN 55416, United States of America",
+    "phone": "952-542-8600",
+    "fax": "952-542-8068",
+    "website": "www.doubletree.com"
+  },
+  "transaction_dates": [
+    "14.01.2025",
+    "15.01.2025",
+    "16.01.2025",
+    "17.01.2025",
+    "18.01.2025",
+    "19.01.2025"
+  ],
+  "issue_date": "19.01.2025",
+  "payment_details": {
+    "payment_method": "Credit Card",
+    "card_number": "2331938247 BLUE",
+    "transaction_id": "5299945",
+    "merchant_id": "3221164858",
+    "exp_date": "12/28",
+    "transaction_type": "Sale"
+  },
+  "totals": {
+    "net": 807.24,
+    "vat": 109.65,
+    "gross": 916.89
+  },
+  "duplicates": {
+    "room_number": [
+      "DOVER #3528",
+      "DOVER #3565",
+      "DOVER #3564",
+      "DOVER #3587",
+      "DOVER #3621"
+    ],
+    "state_sales_tax": [
+      10.8,
+      10.8,
+      10.8,
+      10.8,
+      10.8,
+      10.8,
+      10.8,
+      10.8,
+      9.35
+    ],
+    "occupancy_tax": [
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.29
+    ]
+  }
+}

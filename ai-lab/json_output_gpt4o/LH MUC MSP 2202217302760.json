@@ -1,0 +1,78 @@
+{
+  "receipt_type": "FLIGHT",
+  "issue_date": "14.01.2025",
+  "total_amount": "EUR 3727.49",
+  "currency": "EUR",
+  "amounts": {
+    "net": "EUR 2644.00",
+    "taxes_and_fees": [
+      {
+        "label": "Taxes and Fees",
+        "amount": "EUR 830.00"
+      },
+      {
+        "label": "Taxes and Fees",
+        "amount": "EUR 3727.49"
+      }
+    ],
+    "gross": "EUR 3727.49"
+  },
+  "ticket_number": "11",
+  "passenger_name": "KLASSEN, MAXIMILIAN Mr",
+  "departure_date": "14.01.2025",
+  "arrival_date": "20.01.2025",
+  "departure_city": "Munich",
+  "destination_city": "Minneapolis",
+  "flight_details": {
+    "flights": [
+      {
+        "flight_number": "LH95",
+        "date": "14JAN25",
+        "departure_time": "08:00",
+        "from": "Munich/FRA",
+        "to": "Minneapolis/MSP"
+      },
+      {
+        "flight_number": "LH482",
+        "date": "14JAN25",
+        "departure_time": "11:15",
+        "from": "Frankfurt/FRA",
+        "to": "Minneapolis/MSP"
+      },
+      {
+        "flight_number": "LH483",
+        "date": "19JAN25",
+        "departure_time": "09:15",
+        "from": "Minneapolis/MSP",
+        "to": "Frankfurt/FRA"
+      },
+      {
+        "flight_number": "LH98",
+        "date": "20JAN25",
+        "departure_time": "15:45",
+        "from": "Frankfurt/FRA",
+        "to": "Munich/MUC"
+      }
+    ]
+  },
+  "issuer_name": "Deutsche Lufthansa AG",
+  "issuer_address": "Venloer Straße 151-153, D-50672 Köln",
+  "issuer_city": "Köln",
+  "vat_id": "DE23494332",
+  "payment_method": "CCAX",
+  "validating_data": "21.01.2025",
+  "additional_info": {
+    "booking_reference": "/Buchungscode",
+    "ticket_number": "11",
+    "fare_basis": "PNCT4",
+    "baggage_allowance": "2PC",
+    "fare": "EUR 2644.00",
+    "taxes_and_fees_amount": "EUR 830.00",
+    "total": "EUR 3727.49"
+  },
+  "transaction_dates": [
+    "14JAN25",
+    "19JAN25",
+    "20JAN25"
+  ]
+}

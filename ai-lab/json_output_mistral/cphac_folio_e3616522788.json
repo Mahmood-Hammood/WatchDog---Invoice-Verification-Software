@@ -1,0 +1,105 @@
+{
+  "receipt_type": "HOTEL",
+  "hotel_details": {
+    "guest_name": "Felix Consbruch",
+    "check_in": "03.11.2024",
+    "check_out": "06.11.2024",
+    "room_number": "1114",
+    "booking_number": "74520495",
+    "folio_number": "2714",
+    "voucher_number": "756366",
+    "cvr_vat_no": "37939838",
+    "ean_no": "Marriott Rewards XXXXX0386",
+    "issuer_name": "Sky Hotel Copenhagen AS",
+    "issuer_city": "Kobenhavns S",
+    "items": [
+      {
+        "description": "Accommodation",
+        "date": "03.11.2024",
+        "amount": "904.40 DKK"
+      },
+      {
+        "description": "Accommodation",
+        "date": "04.11.2024",
+        "amount": "1,388.90 DKK"
+      },
+      {
+        "description": "Accommodation",
+        "date": "05.11.2024",
+        "amount": "1,308.15 DKK"
+      },
+      {
+        "description": "Breakfast",
+        "date": "04.11.2024",
+        "amount": "195.00 DKK"
+      },
+      {
+        "description": "Breakfast",
+        "date": "05.11.2024",
+        "amount": "195.00 DKK"
+      },
+      {
+        "description": "Breakfast",
+        "date": "06.11.2024",
+        "amount": "195.00 DKK"
+      }
+    ]
+  },
+  "issue_date": "06.11.2024",
+  "transaction_dates": [
+    "03.11.2024",
+    "04.11.2024",
+    "05.11.2024",
+    "06.11.2024"
+  ],
+  "payment_details": {
+    "payment_method": "Master Card /E Euro Card",
+    "card_number": "XXXXXXXXXXXX5588",
+    "check_numbers": [
+      "1011005",
+      "1011075",
+      "1011121"
+    ]
+  },
+  "totals": {
+    "total_amount": "4,186.45 DKK",
+    "total_amount_excl_vat": "3,349.16 DKK",
+    "vat": "837.29 DKK",
+    "total_vat": "837.29 DKK"
+  },
+  "duplicates": {
+    "total_amount": [
+      "4,186.45 DKK",
+      "4,186.45 DKK"
+    ],
+    "total_amount_excl_vat": [
+      "3,349.16 DKK",
+      "3,349.16 DKK"
+    ],
+    "vat": [
+      "837.29 DKK",
+      "837.29 DKK"
+    ]
+  },
+  "taxes_and_fees": [
+    {
+      "label": "Food & Beverage VAT 25%",
+      "rate": "25%",
+      "net": "2,806.16 DKK",
+      "gross": "3,507.70 DKK",
+      "vat": "701.54 DKK"
+    },
+    {
+      "label": "Other services VAT 25%",
+      "rate": "25%",
+      "net": "468.00 DKK",
+      "gross": "585.00 DKK",
+      "vat": "117.00 DKK"
+    }
+  ],
+  "personal_information": {
+    "name": "Felix Consbruch",
+    "address": "Sonnenstrasse 5a, 83022 Rosenheim, Germany"
+  },
+  "vat_id": "DK37939834"
+}

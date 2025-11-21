@@ -1,0 +1,99 @@
+{
+  "receipt_type": "FOOD",
+  "food_details": {
+    "issuer_name": "Gaststatte Mutter Ernst",
+    "issuer_city": "Frankfurt",
+    "items": [
+      {
+        "name": "Handkase",
+        "quantity": 1,
+        "size": 2,
+        "price": 16.5
+      },
+      {
+        "name": "Wildschw.brt. Krt/P",
+        "quantity": 1,
+        "price": 16.5
+      },
+      {
+        "name": "Schnitzel GS KS",
+        "quantity": 2,
+        "price": 41.0
+      },
+      {
+        "name": "Wasser still",
+        "quantity": 1,
+        "size": 0.75,
+        "size_unit": "la",
+        "price": 6.0
+      },
+      {
+        "name": "Pils",
+        "quantity": 3,
+        "size": 0.4,
+        "size_unit": "l",
+        "price": 0.0
+      },
+      {
+        "name": "Pils",
+        "quantity": 1,
+        "size": 0.2,
+        "size_unit": "l",
+        "price": 0.0
+      },
+      {
+        "name": "A-Wein sauer",
+        "quantity": 3,
+        "size": 0.25,
+        "size_unit": "la",
+        "price": 9.0
+      },
+      {
+        "name": "Mispelchen",
+        "quantity": 5,
+        "size": 2,
+        "size_unit": "cl",
+        "price": 20.0
+      }
+    ]
+  },
+  "issue_date": "06.05.2025",
+  "transaction_dates": [
+    "06.05.2025",
+    "06.05.2025 19:16:40",
+    "06.05.2025 21:40"
+  ],
+  "service": "Moni",
+  "transaction_id": "69324203",
+  "payment_method": "Mastercard",
+  "card_number": "####*#######91 15 00",
+  "payment_date": "06.05.2025 21:40",
+  "vat_id": "DE1487632829",
+  "amounts": {
+    "netto": 98.99,
+    "mwst": 18.81,
+    "total_amount": 117.8,
+    "tip_amount": 15.6,
+    "service_charge": 7.0,
+    "service_charge_2": 2.7,
+    "total_amount_2": 130.0
+  },
+  "taxes_and_fees": [
+    {
+      "label": "MwSt.",
+      "rate": 19.0,
+      "net": 98.99,
+      "gross": 117.8,
+      "vat": 18.81
+    }
+  ],
+  "duplicates": {
+    "total_amount": 117.8,
+    "total_amount_2": 130.0
+  },
+  "issuer_address": "Rahmhofstr. 2-4, 60313 Frankfurt",
+  "issuer_phone": "+496915341610",
+  "issuer_email": "atinwtngft.DN@hgutr2N/IAMaNNaNg",
+  "issuer_website": "Mutter Ernst",
+  "issuer_tax_id": "01487632829"
+}

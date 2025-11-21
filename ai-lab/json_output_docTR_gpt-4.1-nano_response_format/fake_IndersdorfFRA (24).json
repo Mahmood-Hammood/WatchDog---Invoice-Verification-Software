@@ -1,0 +1,61 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "30.11.2022",
+  "departure_date": "01.12.2022",
+  "arrival_date": "01.12.2022",
+  "train_details": {
+    "origin": "Frankfurt am Main",
+    "destination": "Markt Indersdorf",
+    "train_numbers": [
+      "RB 59151",
+      "ICE 624"
+    ],
+    "departure_time": "01.12.2022 13:30",
+    "arrival_time": "01.12.2022 17:04",
+    "stops": [
+      {
+        "station": "Dachau Bahnhof",
+        "arrival_time": "01.12.2022 13:42",
+        "departure_time": "01.12.2022 13:51"
+      },
+      {
+        "station": "Munchen Hbf",
+        "arrival_time": "01.12.2022 13:25",
+        "departure_time": "01.12.2022 13:30"
+      }
+    ],
+    "destination_city": "Markt Indersdorf"
+  },
+  "passenger_name": "Maximilian Klaben",
+  "ticket_number": "531954XXXXXX775",
+  "issuer_name": "DB",
+  "issuer_address": "Europa-Allee 78 -84, 60486 Frankfurt am Main",
+  "payment_method": "Kreditkartenzahlung",
+  "total_amount": 79.85,
+  "currency": "EUR",
+  "amounts": {
+    "net": 100.85,
+    "vat_19": 19,
+    "vat_7": 7,
+    "total_amount": 79.85
+  },
+  "transaction_dates": [
+    "2022-11-30"
+  ],
+  "tax_id": null,
+  "vendor_payee": null,
+  "marketing_carrier": null,
+  "operating_carrier": null,
+  "validating_carrier": null,
+  "carriers_found": [
+    "DB"
+  ],
+  "distance_km": null,
+  "currency_1": "EUR",
+  "totals": {
+    "net": 100.85,
+    "vat": 24.22,
+    "gross": 115.07,
+    "total_amount": 79.85
+  }
+}

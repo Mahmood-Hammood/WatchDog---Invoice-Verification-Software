@@ -1,0 +1,64 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "25.01.2025",
+  "total_amount": 24.39,
+  "currency": "EUR",
+  "payment_details": {
+    "payment_method": "Credit Card",
+    "card_type": "VISA",
+    "card_last_digits": "77831",
+    "auth_no": "517377",
+    "auth_expiry": "2025/02/21"
+  },
+  "client": {
+    "name": "Mr Maximilian Klassen",
+    "address": "Nymphenburger Str. 13, Muenchen 80335, Germany"
+  },
+  "issuer": {
+    "name": "conovum AG",
+    "address": "Nymphenburger Str. 13, Muenchen 80335, Germany",
+    "vat_id": "DE129876543"
+  },
+  "reservation": {
+    "appartement": "0307",
+    "type": "Studio Deluxe with Balcony",
+    "check_in": "22.01.2025",
+    "check_out": "25.01.2025"
+  },
+  "charges": [
+    {
+      "date": "24.01.2025",
+      "description": "Breakfast France",
+      "quantity": 1,
+      "unit_price": 24.39,
+      "total_ht": 24.39,
+      "total_ttc": 24.39,
+      "vat": 0.25,
+      "taxes": {
+        "Paris Taxe additionnelle": 0.25,
+        "Paris Taxe de séjour": 2.5,
+        "Paris Taxe régionale": 5.38
+      }
+    }
+  ],
+  "taxes": {
+    "Paris Taxe additionnelle": 0.25,
+    "Paris Taxe de séjour": 2.5,
+    "Paris Taxe régionale": 5.38
+  },
+  "totals": {
+    "net": 17.0,
+    "vat": 0.25,
+    "gross": 24.39,
+    "total_amount": 24.39
+  },
+  "transaction_dates": [
+    "22.01.2025",
+    "24.01.2025"
+  ],
+  "additional_info": {
+    "vat_id": "FR56321263659",
+    "issuer_city": "Puteaux",
+    "issuer_name": "Citadines La Défense Paris"
+  }
+}

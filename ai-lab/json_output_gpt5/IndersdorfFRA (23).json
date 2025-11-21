@@ -1,0 +1,405 @@
+{
+  "receipt_type": "SUPERMARKET",
+  "issue_date": "20.01.2025",
+  "issuer_name": "REWE",
+  "vendor_payee": "REWE Leitenstorfer OHG",
+  "issuer_address": "Gewerbestr. 6, 85229 Markt Indersdorf",
+  "issuer_city": "Markt Indersdorf",
+  "target_city": "Markt Indersdorf",
+  "vat_id": "DE247871919",
+  "currency_1": "EUR",
+  "supermarket_details": {
+    "items": [
+      {
+        "description": "HA-OBERSCHENKEL"
+      },
+      {
+        "description": "MINISALAMI BREZN"
+      },
+      {
+        "description": "LAUGENBROETCHEN"
+      },
+      {
+        "description": "APFEL BRAEBURN"
+      },
+      {
+        "description": "INGWER BIO"
+      },
+      {
+        "description": "AVOCADO FEINE W."
+      },
+      {
+        "description": "SALAT BLUETENMIX"
+      },
+      {
+        "description": "ROMARISPENTOM."
+      },
+      {
+        "description": "CHAMP. BRAUN BIO"
+      },
+      {
+        "description": "BIO FR.MILCH 3,8"
+      },
+      {
+        "description": "HEUMILCH JOGH."
+      },
+      {
+        "description": "WH.TIGER GARNELE"
+      },
+      {
+        "description": "KINDER RIEGEL"
+      },
+      {
+        "description": "CELEBRATIONS"
+      },
+      {
+        "description": "KIND. SCHOKOBONS"
+      },
+      {
+        "description": "ABFLUSSSIEB-/VER"
+      },
+      {
+        "description": "BANANE"
+      }
+    ],
+    "unassigned_quantities": [
+      {
+        "quantity": 0.668,
+        "unit": "kg"
+      },
+      {
+        "quantity": 0.068,
+        "unit": "kg"
+      },
+      {
+        "quantity": 2,
+        "unit": "Stk"
+      },
+      {
+        "quantity": 2,
+        "unit": "Stk"
+      },
+      {
+        "quantity": 2,
+        "unit": "Stk"
+      },
+      {
+        "quantity": 2,
+        "unit": "Stk"
+      }
+    ],
+    "unassigned_unit_prices": [
+      {
+        "unit_price": 1.99,
+        "unit": "EUR/kg"
+      },
+      {
+        "unit_price": 7.9,
+        "unit": "EUR/kg"
+      }
+    ],
+    "tax_rates": [
+      {
+        "label": "A",
+        "rate_percent": 19.0
+      },
+      {
+        "label": "B",
+        "rate_percent": 7.0
+      }
+    ],
+    "vat_breakdown": [
+      {
+        "rate_label": "A",
+        "rate_percent": 19.0,
+        "net": 5.87,
+        "vat": 1.12,
+        "gross": 6.99,
+        "currency": "EUR"
+      },
+      {
+        "rate_label": "B",
+        "rate_percent": 7.0,
+        "net": 66.32,
+        "vat": 4.64,
+        "gross": 70.96,
+        "currency": "EUR"
+      }
+    ],
+    "totals": {
+      "net": 72.19,
+      "vat": 5.76,
+      "gross": 77.95,
+      "total_amount": 77.95,
+      "currency": "EUR"
+    }
+  },
+  "payment_details": {
+    "payment_method": "Visa Debit",
+    "payment_type": "Contactless",
+    "status": "APPROVED",
+    "amount": 77.95,
+    "currency": "EUR",
+    "card_masked": "############3393 0000",
+    "card_last4": "3393",
+    "beleg_nr": "3695",
+    "trace_nr": "621553",
+    "vu_nr": "4556789973",
+    "terminal_id": "56022893",
+    "pos_info": "00 075 00",
+    "as_proc_code": "00 075 00",
+    "capt_ref": "0000",
+    "as_zeit_date": "20.01.2025",
+    "as_zeit_time": "17:50"
+  },
+  "transaction_dates": {
+    "transaction_date": "20.01.2025",
+    "transaction_time": "17:50:02",
+    "transaction_begin_date": "20.01.2025",
+    "transaction_begin_time": "17:48:28.00",
+    "transaction_end_date": "20.01.2025",
+    "transaction_end_time_raw": "17:49-52.00",
+    "all": [
+      {
+        "label": "receipt",
+        "date": "20.01.2025",
+        "time": "17:50:02"
+      },
+      {
+        "label": "AS-Zeit",
+        "date": "20.01.2025",
+        "time": "17:50"
+      },
+      {
+        "label": "TSE-Start",
+        "date": "20.01.2025",
+        "time": "17:48:28.00",
+        "raw": "2025-01-2017:48:28.00"
+      },
+      {
+        "label": "TSE-Stop",
+        "date": "20.01.2025",
+        "time": "17:49-52.00",
+        "raw": "2025-01-2017:49-52.00"
+      }
+    ]
+  },
+  "store_info": {
+    "markt": "5858",
+    "kasse": "2",
+    "bon_nr": "5150",
+    "bed": "303030",
+    "register_serial": "REWE:d8:5e:d3:6a:9b:d8:00"
+  },
+  "security": {
+    "tse_signature": "wN2Jhnbns-s.Zr/gkBjc/nM2Mn396FBlyCc DELV/rrbikNKD45P*MMaPNDODXEhLUZX) pedsralyNiTV/M2U66Iels00Fheifssfv CUU7SKSFChIY6NRG-OMGUaUBqMUV",
+    "tse_signature_payer": "2382754",
+    "tse_transaction": "1130918",
+    "tse_start_raw": "2025-01-2017:48:28.00",
+    "tse_stop_raw": "2025-01-2017:49-52.00"
+  },
+  "bonuses": {
+    "earned_bonus_amount": 1.84,
+    "currency": "EUR",
+    "coupons": [
+      {
+        "label": "10% auf REWE Beste W",
+        "amount": 0.98,
+        "currency": "EUR"
+      },
+      {
+        "label": "5% auf Tiefkuehlkost",
+        "amount": 0.42,
+        "currency": "EUR"
+      },
+      {
+        "label": "5% auf Gemuese",
+        "amount": 0.44,
+        "currency": "EUR"
+      }
+    ],
+    "current_bonus_balance": 9.29
+  },
+  "amounts_captured": [
+    {
+      "amount": 9.08,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 3.15,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 0.39,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 1.33,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 1.79,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 0.54,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 2.79,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 1.99,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 4.29,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 2.49,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 2.5,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 1.39,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 8.49,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 9.78,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 10.98,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 9.98,
+      "currency": "EUR",
+      "vat_category": "B"
+    },
+    {
+      "amount": 6.99,
+      "currency": "EUR",
+      "vat_category": "A",
+      "flagged_no_discount": true
+    },
+    {
+      "amount": 77.95,
+      "currency": "EUR"
+    },
+    {
+      "amount": 77.95,
+      "currency": "EUR"
+    },
+    {
+      "amount": 1.25,
+      "currency": "EUR"
+    },
+    {
+      "amount": 4.89,
+      "currency": "EUR"
+    },
+    {
+      "amount": 5.49,
+      "currency": "EUR"
+    },
+    {
+      "amount": 4.99,
+      "currency": "EUR"
+    },
+    {
+      "amount": 6.99,
+      "currency": "EUR",
+      "label": "Brutto A"
+    },
+    {
+      "amount": 70.96,
+      "currency": "EUR",
+      "label": "Brutto B"
+    },
+    {
+      "amount": 5.87,
+      "currency": "EUR",
+      "label": "Netto A"
+    },
+    {
+      "amount": 66.32,
+      "currency": "EUR",
+      "label": "Netto B"
+    },
+    {
+      "amount": 1.12,
+      "currency": "EUR",
+      "label": "Steuer A"
+    },
+    {
+      "amount": 4.64,
+      "currency": "EUR",
+      "label": "Steuer B"
+    },
+    {
+      "amount": 72.19,
+      "currency": "EUR",
+      "label": "Netto Gesamt"
+    },
+    {
+      "amount": 5.76,
+      "currency": "EUR",
+      "label": "Steuer Gesamt"
+    },
+    {
+      "amount": 77.95,
+      "currency": "EUR",
+      "label": "Brutto Gesamt"
+    },
+    {
+      "amount": 1.84,
+      "currency": "EUR",
+      "label": "Bonus gesammelt"
+    },
+    {
+      "amount": 0.98,
+      "currency": "EUR",
+      "label": "Bonus-Coupon 10% auf REWE Beste W"
+    },
+    {
+      "amount": 0.42,
+      "currency": "EUR",
+      "label": "Bonus-Coupon 5% auf Tiefkuehlkost"
+    },
+    {
+      "amount": 0.44,
+      "currency": "EUR",
+      "label": "Bonus-Coupon 5% auf Gemuese"
+    },
+    {
+      "amount": 9.29,
+      "currency": "EUR",
+      "label": "Aktuelles Bonus-Guthaben"
+    }
+  ]
+}

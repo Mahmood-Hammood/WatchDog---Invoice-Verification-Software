@@ -1,87 +1,112 @@
 {
   "receipt_type": "OTHER",
+  "issue_date": "04.06.2018",
   "invoice_number": "66072896",
-  "issue_date": "2018-06-04",
-  "total_amount": 2834.94,
-  "currency": "USD",
   "seller": {
     "name": "Johnston Inc",
     "address": "46480 Catherine Loaf Suite 636, Kennethbury, MI 22841",
-    "tax_id": "DE921-82-4626"
+    "tax_id": "921-82-4626",
+    "iban": "GB72ZFZQ28378257011818"
   },
   "buyer": {
     "name": "Kelly Ltd",
     "address": "46071 Nelson Valley, East Kathrynville, WV 84667",
-    "tax_id": "DE959-94-9562"
+    "tax_id": "959-94-9562"
   },
   "items": [
     {
-      "description": "handmade carpet rug vtg moroccan boucherouite wollen 9.4*3.5 / 288cm*107cm",
+      "description": "handmade carpet rug vtg moroccan boucherouite wollen",
       "quantity": 1,
       "unit": "each",
-      "net_price": 289.99,
-      "net_worth": 289.99,
+      "net_price": 318.99,
+      "net_worth": 318.99,
       "vat_percentage": 10,
-      "gross_worth": 318.99
+      "vat_amount": 32.47,
+      "gross_worth": 351.46
     },
     {
       "description": "120cm*160cm Large Faux Rabbit Fur Carpet Soft Living Room Bedroom Warm Carpet",
       "quantity": 4,
       "unit": "each",
-      "net_price": 52.99,
-      "net_worth": 211.96,
+      "net_price": 233.16,
+      "net_worth": 932.64,
       "vat_percentage": 10,
-      "gross_worth": 233.16
+      "vat_amount": 23.32,
+      "gross_worth": 956.96
     },
     {
       "description": "Soft Sheepskin Mat Faux Fur Fake Rug Shaggy Non Slip Floor Carpet Black",
       "quantity": 3,
       "unit": "each",
-      "net_price": 9.84,
-      "net_worth": 29.52,
+      "net_price": 32.47,
+      "net_worth": 97.41,
       "vat_percentage": 10,
-      "gross_worth": 32.47
+      "vat_amount": 3.25,
+      "gross_worth": 100.66
     },
     {
       "description": "Rectangle Faux Fur Sheepskin Rug Fluffy Area Rug Floor Carpets Dark Pink",
       "quantity": 2,
       "unit": "each",
-      "net_price": 29.95,
-      "net_worth": 59.9,
+      "net_price": 65.89,
+      "net_worth": 131.78,
       "vat_percentage": 10,
-      "gross_worth": 65.89
+      "vat_amount": 6.59,
+      "gross_worth": 138.37
     },
     {
-      "description": "3D Starry sky Carpet Child Play Areal Rug Kids Room Carpets Mat for Living Room",
+      "description": "3D Starry sky Carpet Child Play Area Rug Kids Room Carpets Mat for Living Room",
       "quantity": 1,
       "unit": "each",
-      "net_price": 11.69,
-      "net_worth": 11.69,
+      "net_price": 12.86,
+      "net_worth": 12.86,
       "vat_percentage": 10,
-      "gross_worth": 12.86
+      "vat_amount": 1.29,
+      "gross_worth": 14.15
     },
     {
       "description": "Cartoon Rabbit Printed Round Carpet Area Rug Children Play Tent Floor Mat Rug",
       "quantity": 2,
       "unit": "each",
-      "net_price": 177.08,
-      "net_worth": 354.16,
+      "net_price": 389.58,
+      "net_worth": 779.16,
       "vat_percentage": 10,
-      "gross_worth": 389.58
+      "vat_amount": 38.96,
+      "gross_worth": 818.12
     },
     {
       "description": "Yilong 1'x1.5' 400Lines Area Rug High Density Hand knotted Silk Carpet 221H",
       "quantity": 3,
       "unit": "each",
-      "net_price": 540.0,
-      "net_worth": 1620.0,
+      "net_price": 1782.0,
+      "net_worth": 5346.0,
       "vat_percentage": 10,
-      "gross_worth": 1782.0
+      "vat_amount": 534.6,
+      "gross_worth": 5880.6
     }
   ],
   "summary": {
     "net_worth": 2577.22,
     "vat": 257.72,
-    "gross_worth": 2834.94
-  }
+    "gross_worth": 2834.94,
+    "total": 2834.94
+  },
+  "totals": {
+    "net": 2577.22,
+    "vat": 257.72,
+    "gross": 2834.94,
+    "total_amount": 2834.94
+  },
+  "taxes_and_fees": [
+    {
+      "label": "VAT",
+      "rate": "10%",
+      "net": 2577.22,
+      "gross": 2834.94,
+      "vat": 257.72
+    }
+  ],
+  "transaction_dates": [
+    "04.06.2018"
+  ]
 }

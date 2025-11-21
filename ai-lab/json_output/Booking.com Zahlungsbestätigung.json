@@ -1,0 +1,20 @@
+{
+  "receipt_type": "HOTEL",
+  "issuer_name": "Booking.com",
+  "booking_number": "4493643031",
+  "guest_name": "Maximilian Klassen",
+  "guest_email": "maximilan.slassen@conovum.de",
+  "issue_date": "20.12.2024",
+  "hotel_details": {
+    "hotel_name": "Citadines La Défense Paris",
+    "hotel_address": "81 Boulevard De Neuilly, La Défense 1, Courbevole, France, 92400",
+    "check_in": "22.01.2025",
+    "check_out": "25.01.2025"
+  },
+  "payment_details": {
+    "amount_paid": 535,
+    "currency": "EUR",
+    "payment_date": "20.12.2024"
+  },
+  "notes": "This is a transaction receipt and cannot be used to claim VAT. Only the accommodation can issue a valid invoice for tax purposes."
+}

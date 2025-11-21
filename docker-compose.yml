@@ -25,20 +25,25 @@ services:
       - "8888:8888"   # Jupyter 
     volumes:
       - ./ai-lab:/home/jupyter
+      - .:/workspaces/watchdog
+      - doctr_cache:/root/.cache/doctr
       #- ./node-app/.env:/home/jupyter/.env   #  mount the .env file
-    restart: unless-stopped
-      
-  
-
-  
-  ollama:
-    build:
-      context: ./ollama-lab
-    ports:
-      - "11434:11434"
-    volumes:                    #  used to mount a Docker volume into the container.
-      - ollama_data:/root/.ollama  # 🧠 Stores your models/data
+    working_dir: /workspaces/watchdog   
     restart: unless-stopped
 
-volumes:           #used to define that named volume (ollama_data) so Docker knows to create it.
-      ollama_data:
+volumes:
+  doctr_cache:
+
+  
+  # ollama:
+  #   build:
+  #     context: ./ollama-lab
+  #   ports:
+  #     - "11434:11434"
+  #   volumes:                    #  used to mount a Docker volume into the container.
+  #     - ollama_data:/root/.ollama  #  Stores your models/data
+  #   restart: unless-stopped
+
+
+# volumes:           #used to define that named volume (ollama_data) so Docker knows to create it.
+#   ollama_data:

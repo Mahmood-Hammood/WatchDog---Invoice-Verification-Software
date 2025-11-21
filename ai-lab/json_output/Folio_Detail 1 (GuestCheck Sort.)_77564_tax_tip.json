@@ -1,0 +1,63 @@
+{
+  "receipt_type": "HOTEL",
+  "issue_date": "21.05.2025",
+  "invoice_number": "ING 77564",
+  "seller": {
+    "name": "Maritim Hotel Ingolstadt",
+    "address": "SchloBlande 24, 85049 Ingolstadt",
+    "phone": "0049 84188178220",
+    "fax": "004984188178555",
+    "email": "info.ING@maritim.de",
+    "website": "www.r maritim. de"
+  },
+  "buyer": {
+    "name": "Herr Felix Consbruch"
+  },
+  "hotel_details": {
+    "guest_name": "Herr Felix Consbruch",
+    "check_in": "19.05.2025",
+    "check_out": "21.05.2025",
+    "room_number": "527"
+  },
+  "charges": {
+    "description": "Arrangement",
+    "date": "19.05.2025",
+    "amounts": {
+      "debit": 141.0,
+      "credit": 282.0,
+      "total": 282.0
+    },
+    "taxes_and_fees": [
+      {
+        "label": "MWST",
+        "rate": "25%",
+        "net": 17.65,
+        "gross": 32.0,
+        "vat": 3.35
+      },
+      {
+        "label": "MWST",
+        "rate": "7%",
+        "net": 243.93,
+        "gross": 261.0,
+        "vat": 17.07
+      }
+    ],
+    "total_amount": 282.0,
+    "tip_amount": 0.0
+  },
+  "payment": {
+    "method": "Mastercard online",
+    "transaction_date": "21.05.2025 16:09:43",
+    "transaction_begin_date": "21.05.2025 10:29:54",
+    "transaction_end_date": "21.05.2025 10:29:54",
+    "approval_code": "900074093",
+    "terminal_id": "69237900",
+    "expy_date": "02/26"
+  },
+  "transaction_dates": [
+    "21.05.2025 10:29:54",
+    "21.05.2025 16:09:43"
+  ],
+  "vat_id": "DE70ING00000497095"
+}

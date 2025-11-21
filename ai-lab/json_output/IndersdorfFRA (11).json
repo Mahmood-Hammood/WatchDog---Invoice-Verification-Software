@@ -1,0 +1,59 @@
+{
+  "receipt_type": "TRAIN",
+  "issue_date": "16.11.2022",
+  "departure_date": "23.11.2022",
+  "arrival_date": "23.11.2022",
+  "train_details": {
+    "origin": "Frankfurt am Main, Flughafen Fernbf",
+    "destination": "Munchen Hbf",
+    "train_number": "ICE 1123",
+    "class": "2",
+    "reservation_number": "8066 1014 690755",
+    "seat": "1 Sitzplatz, Wg. 22, PI.31, 1 Fenster, Tisch",
+    "departure_time": "23.11.2022 17:19",
+    "arrival_time": "23.11.2022 20:24",
+    "stops": [
+      {
+        "station": "Frankfurt am Main, Flughafen Fernbf",
+        "date": "23.11.2022",
+        "time": "17:19"
+      },
+      {
+        "station": "Markt Indersdorf",
+        "date": "23.11.2022",
+        "time": "21:52"
+      }
+    ],
+    "origin_city": "Frankfurt am Main",
+    "destination_city": "Munchen Hbf"
+  },
+  "amounts": {
+    "total_amount": "68.15",
+    "currency": "€",
+    "taxes_and_fees": [
+      {
+        "label": "MwSt (D) 19%",
+        "rate": "19%",
+        "net": "63.65",
+        "vat": "4.16"
+      },
+      {
+        "label": "MwSt (D) 7%",
+        "rate": "7%",
+        "net": "4.50",
+        "vat": "0.29"
+      }
+    ],
+    "payment_method": "Kreditkartenzahlung",
+    "payment_date": "16.11.2022"
+  },
+  "transaction_dates": [
+    "16.11.2022"
+  ],
+  "issuer_name": "DB Fernverkehr AG",
+  "issuer_address": "Europa-Allee 78-84, 60486 Frankfurt am Main",
+  "vendor_payee": "DB Fernverkehr AG",
+  "ticket_number": "SSPX0477",
+  "passenger_name": "Herr Maximilian Klalen",
+  "reservation_number": "8066 1014 690755"
+}
